@@ -1,0 +1,1312 @@
+﻿page,route_code,route_name,stop_order,stop_name_en,stop_name_bn,distance_km
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,0,Kalshi,কালশী,0.0
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,1,Mirpur-12,মিরপুর-১২,2.2
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,2,Mirpur-10,মিরপুর-১০,4.7
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,3,Kazipara,কাজীপাড়া,6.1
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,4,Shewrapara,শেওড়াপাড়া,6.8
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,5,Farmgate,ফার্মগেট,11.4
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,6,Shahbag,শাহবাগ,13.7
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,7,Palton,পল্টন,15.6
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,8,Gulistan,গুলিস্তান,16.6
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,9,Tikatuli,টিকাটুলি,17.8
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,10,Sayedabad,সায়দাবাদ,18.9
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,11,Jatrabari,যাত্রাবাড়ী,19.9
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,12,Signboard,সাইনবোর্ড,24.8
+1,A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,13,Kanchpur Bridge,কাঁচপুরব্রীজ,28.8
+2,A-102 No.,Pallabi to Sadarghat,0,Pallabi (Mirpur-12),পল্লবী (মিরপুর-১২),0.0
+2,A-102 No.,Pallabi to Sadarghat,1,Mirpur-11 1/2,মিরপুর-১১ ১/২,0.4
+2,A-102 No.,Pallabi to Sadarghat,2,Baikali Hotel,বৈকালী হোটেল,0.7
+2,A-102 No.,Pallabi to Sadarghat,3,Mirpur-11,মিরপুর-১১,1.4
+2,A-102 No.,Pallabi to Sadarghat,4,Mirpur-10,মিরপুর-১০,2.3
+2,A-102 No.,Pallabi to Sadarghat,5,Kazipara,কাজীপাড়া,3.7
+2,A-102 No.,Pallabi to Sadarghat,6,Farmgate,ফার্মগেট,9.0
+2,A-102 No.,Pallabi to Sadarghat,7,Press Club,প্রেসক্লাব,13.2
+2,A-102 No.,Pallabi to Sadarghat,8,T&T,টিএন্ডটি,14.7
+2,A-102 No.,Pallabi to Sadarghat,9,Raysaheb Bazar,রায়সাহেব বাজার,15.7
+2,A-102 No.,Pallabi to Sadarghat,10,Victoria Park,ভিক্টোরিয়া পার্ক,16.9
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,0,Duyaripara,দুয়ারীপাড়া,0.0
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,1,Mirpur-12,মিরপুর-১২,0.9
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,2,Mirpur Sade 11,মিরপুর সাড়ে ১১,1.3
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,3,Baikali Hotel,বৈকালী হোটেল,1.8
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,4,Mirpur-11,মিরপুর-১১,2.3
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,5,Mirpur-10,মিরপুর-১০,3.2
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,6,Kazipara,কাজীপাড়া,4.6
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,7,Shewrapara,শেওড়াপাড়া,5.3
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,8,Agargaon,আগারগাঁও,7.0
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,9,Khanmondol,খানমন্ডল,10.6
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,10,Shukrabad,শুক্রাবাদ,11.1
+3,A-103 No.,Pallabi (Duyaripara) to Dhakeswari,11,Dhakeswari Mandir,ঢাকেশ্বরী মন্দির,15.1
+4,A-110 No.,Duyaripara to Gulistan,0,Duyaripara,দুয়ারীপাড়া,0.0
+4,A-110 No.,Duyaripara to Gulistan,1,Prashika,প্রশিকা,2.0
+4,A-110 No.,Duyaripara to Gulistan,2,Mirpur Thana,মিরপুর থানা,2.4
+4,A-110 No.,Duyaripara to Gulistan,3,Mirpur-1,মিরপুর-১,3.7
+4,A-110 No.,Duyaripara to Gulistan,4,Ansar Camp,আনসারক্যাম্প,4.6
+4,A-110 No.,Duyaripara to Gulistan,5,Technical,টেকনিক্যাল,5.5
+4,A-110 No.,Duyaripara to Gulistan,6,Asad Gate,আসাদগেট,8.1
+4,A-110 No.,Duyaripara to Gulistan,7,Science Lab,সায়েন্সল্যাব,11.8
+4,A-110 No.,Duyaripara to Gulistan,8,BUET,বুয়েট,14.9
+4,A-110 No.,Duyaripara to Gulistan,9,Gulistan,গুলিস্তান,16.7
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],0,Pallabi (Ceramic),পল্লবী (সিরামিক),0.0
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],1,Mirpur-11 1/2,মিরপুর-১১ ১/২,0.7
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],2,Baikali Hotel,বৈকালী হোটেল,1.1
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],3,Mirpur-11,মিরপুর-১১,1.5
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],4,Mirpur-10,মিরপুর-১০,2.6
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],5,Kazipara,কাজীপাড়া,3.7
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],6,Farmgate,ফার্মগেট,9.0
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],7,Palton,পল্টন,13.5
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],8,Stadium,স্টেডিয়াম,13.8
+5,A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],9,Notre Dame College,নটরড্যাম কলেজ,17.0
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,0,Zoo,চিড়িয়াখানা,0.0
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,1,Mirpur-1,মিরপুর-১,1.8
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,2,Ansar Camp,আনসারক্যাম্প,2.7
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,3,Darussalam,দারুসসালাম,3.8
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,4,Kalyanpur,কল্যাণপুর,5.0
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,5,Shyamoli,শ্যামলী,5.4
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,6,College Gate,কলেজগেট,6.3
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,7,Asad Gate,আসাদগেট,7.2
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,8,Farmgate,ফার্মগেট,9.0
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,9,Kawran Bazar,কাওরানবাজার,10.0
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,10,Shahbag,শাহবাগ,11.4
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,11,Press Club,প্রেসক্লাব,13.1
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,12,Stadium,স্টেডিয়াম,14.1
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,13,Intefak,ইন্তেফাক,17.2
+6,A-114 No.,Mirpur (Zoo) to Sayedabad,14,Sayedabad,সায়েদাবাদ,18.3
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,0,Mirpur-1,মিরপুর-১,0.0
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,1,Ansar Camp,আনসার ক্যাম্প,1.0
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,2,Technical,টেকনিক্যাল,2.2
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,3,Kalyanpur,কল্যাণপুর,3.2
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,4,Shyamoli,শ্যামলী,3.9
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,5,College Gate,কলেজগেট,4.6
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,6,Shukrabad,শুক্রাবাদ,6.8
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,7,Kalabagan,কলাবাগান,7.4
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,8,Science Lab,সায়েন্সল্যাব,8.4
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,9,Katabon,কাটাবন,9.3
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,10,Shahbag,শাহবাগ,9.7
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,11,Press Club,প্রেসক্লাব,11.5
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,12,Gulistan Morh,গুলিস্তান মোড়,12.5
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,13,Bangladesh Bank,বাংলাদেশ ব্যাংক,13.8
+7,A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,14,Jatrabari,যাত্রাবাড়ী,17.6
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,0,Mirpur-12,মিরপুর-১২,0.0
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,1,ECB Morh,ইসিবি মোড়,4.4
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,2,Mirpur-10,মিরপুর-১০,8.9
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,3,Kazipara,কাজীপাড়া,10.3
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,4,Shewrapara,শেওড়াপাড়া,11.0
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,5,Agargaon,আগারগাঁও,12.7
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,6,Shishumela,শিশুমেলা,14.0
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,7,College Gate,কলেজগেট,14.5
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,8,Manikmia Avenue,মানিকমিয়া এভিনিউ,15.9
+8,A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,9,Azimpur,আজিমপুর,22.0
+9,A-127 No.,Mirpur Mazar Road to Azimpur,0,Mirpur Mazar Road,মিরপুর মাজার রোড,0.0
+9,A-127 No.,Mirpur Mazar Road to Azimpur,1,Mirpur-1,মিরপুর-১,1.0
+9,A-127 No.,Mirpur Mazar Road to Azimpur,2,Shyamoli,শ্যামলী,4.6
+9,A-127 No.,Mirpur Mazar Road to Azimpur,3,Asad Gate,আসাদগেট,6.6
+9,A-127 No.,Mirpur Mazar Road to Azimpur,4,Russell Square,রাসেল স্কয়ার,8.6
+9,A-127 No.,Mirpur Mazar Road to Azimpur,5,Kalabagan,কলাবাগান,9.0
+9,A-127 No.,Mirpur Mazar Road to Azimpur,6,Science Lab,সায়েন্সল্যাব,10.0
+9,A-127 No.,Mirpur Mazar Road to Azimpur,7,New Market,নিউমার্কেট,10.6
+9,A-127 No.,Mirpur Mazar Road to Azimpur,8,Nilkhet,নীলক্ষেত,10.8
+9,A-127 No.,Mirpur Mazar Road to Azimpur,9,Azimpur,আজিমপুর,12.0
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,0,Mirpur(14),মিরপুর(১৪),0.0
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,1,Mirpur(10),মিরপুর(১০),2.1
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,2,Mirpur(1),মিরপুর(১),3.6
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,3,Bangla College,বাংলা কলেজ,5.3
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,4,Shyamoli,শ্যামলী,7.4
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,5,Asad Gate,আসাদগেট,8.9
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,6,Shukrabad,শুক্রাবাদ,9.4
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,7,Kalabagan,কলাবাগান,10.1
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,8,Science Lab,সাইন্সল্যাব,11.9
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,9,Shahbag,শাহবাগ,13.1
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,10,Press Club,প্রেসক্লাব,14.7
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,11,Shapla Chattar,শাপলা চত্বর,17.1
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,12,Kamalapur,কমলাপুর,18.1
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,13,Basabo,বাসাবো,20.9
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,14,Khilgaon Rail Gate,খিলগাঁও রেলগেট,23.3
+10,A-129 No.,Mirpur-14 to Khilgaon Taltala,15,Khilgaon Taltala,খিলগাঁও তালতলা,25.7
+11,A-131 No.,Mirpur Zoo to Sadarghat,0,Zoo,চিড়িয়াখানা,0.0
+11,A-131 No.,Mirpur Zoo to Sadarghat,1,Mirpur-1,মিরপুর-১,1.8
+11,A-131 No.,Mirpur Zoo to Sadarghat,2,Darussalam,দারুসসালাম,3.8
+11,A-131 No.,Mirpur Zoo to Sadarghat,3,Shyamoli,শ্যামলী,5.4
+11,A-131 No.,Mirpur Zoo to Sadarghat,4,Asad Gate,আসাদগেট,7.2
+11,A-131 No.,Mirpur Zoo to Sadarghat,5,Farmgate,ফার্মগেট,9.0
+11,A-131 No.,Mirpur Zoo to Sadarghat,6,Press Club,প্রেসক্লাব,12.6
+11,A-131 No.,Mirpur Zoo to Sadarghat,7,Gulistan,গুলিস্তান,13.7
+11,A-131 No.,Mirpur Zoo to Sadarghat,8,Victoria Park,ভিক্টোরিয়া পার্ক,16.0
+12,A-132 No.,Baipail to Keraniganj (New Jail),0,Baipail,বাইপাইল,0.0
+12,A-132 No.,Baipail to Keraniganj (New Jail),1,Kamarpara,কামারপাড়া,15.5
+12,A-132 No.,Baipail to Keraniganj (New Jail),2,Abdullahpur,আব্দুল্লাহপুর,17.7
+12,A-132 No.,Baipail to Keraniganj (New Jail),3,Azimpur,আজমপুর,18.4
+12,A-132 No.,Baipail to Keraniganj (New Jail),4,Airport,এয়ারপোর্ট,20.7
+12,A-132 No.,Baipail to Keraniganj (New Jail),5,Khilkhet,খিলক্ষেত,23.5
+12,A-132 No.,Baipail to Keraniganj (New Jail),6,Bishwo Road,বিশ্বরোড,24.4
+12,A-132 No.,Baipail to Keraniganj (New Jail),7,Staff Road,স্টাফরোড,26.4
+12,A-132 No.,Baipail to Keraniganj (New Jail),8,Kakoli,কাকলি,28.4
+12,A-132 No.,Baipail to Keraniganj (New Jail),9,Mohakhali,মহাখালী,30.2
+12,A-132 No.,Baipail to Keraniganj (New Jail),10,Farmgate,ফার্মগেট,33.1
+12,A-132 No.,Baipail to Keraniganj (New Jail),11,Shahbag,শাহবাগ,35.5
+12,A-132 No.,Baipail to Keraniganj (New Jail),12,Press Club,প্রেসক্লাব,37.3
+12,A-132 No.,Baipail to Keraniganj (New Jail),13,Fulbaria,ফুলবাড়িয়া,38.8
+12,A-132 No.,Baipail to Keraniganj (New Jail),14,Babu Bazar Bridge,বাবু বাজার ব্রীজ,40.2
+12,A-132 No.,Baipail to Keraniganj (New Jail),15,Keraniganj (New Jail),কেরানীগঞ্জ (নতুন জেলখানা),47.5
+13,A-137 No.,Balughat to Sayedabad,0,Sayedabad,সায়েদাবাদ,0.0
+13,A-137 No.,Balughat to Sayedabad,1,Bangladesh Bank,বাংলাদেশ ব্যাংক,2.3
+13,A-137 No.,Balughat to Sayedabad,2,UBL,ইউবিএল,3.4
+13,A-137 No.,Balughat to Sayedabad,3,Press Club,প্রেসক্লাব,4.0
+13,A-137 No.,Balughat to Sayedabad,4,Shahbag,শাহবাগ,5.2
+13,A-137 No.,Balughat to Sayedabad,5,Farmgate,ফার্মগেট,7.5
+13,A-137 No.,Balughat to Sayedabad,6,Balughat,বালুঘাট,14.6
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,0,Uttara (Raniganj),উত্তরা (রানীগঞ্জ),0.0
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,1,Natun Bazar,নতুন বাজার,11.8
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,2,Rampura TV Center,রামপুরা টিভি সেন্টার,15.2
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,3,Malibagh,মালিবাগ,18.5
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,4,Kakrail,কাকরাইল,19.3
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,5,Bangabandhu Avenue,বঙ্গবন্ধু এভিনিউ,21.0
+14,A-138 No.,Uttara (Raniganj) to Sadarghat,6,Victoria Park,ভিক্টোরিয়া পার্ক,23.3
+15,A-141 No.,Bonoshri to Mohammadpur Shia Mosque,0,Bonoshri,বনশ্রী,0.0
+15,A-141 No.,Bonoshri to Mohammadpur Shia Mosque,1,Rampura,রামপুরা,2.5
+15,A-141 No.,Bonoshri to Mohammadpur Shia Mosque,2,Mohakhali,মহাখালী,10.2
+15,A-141 No.,Bonoshri to Mohammadpur Shia Mosque,3,Agargaon,আগারগাঁও,14.1
+15,A-141 No.,Bonoshri to Mohammadpur Shia Mosque,4,Shyamoli Ring Road,শ্যামলী রিং রোড,16.7
+15,A-141 No.,Bonoshri to Mohammadpur Shia Mosque,5,Mohammadpur Shia Mosque,মোহাম্মদপুর শিয়া মসজিদ,18.2
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,0,Pirjangi Mazar,পীরজঙ্গী মাজার,0.0
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,1,Kamalapur Station,কমলাপুর স্টেশন,0.5
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,2,Bangladesh Bank,বাংলাদেশ ব্যাংক,1.5
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,3,Stadium,স্টেডিয়াম,2.8
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,4,Palton,পল্টন,3.5
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,5,Kakrail,কাকরাইল,5.0
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,6,Malibagh,মালিবাগ,5.9
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,7,Magbazar,মগবাজার,7.2
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,8,Bangla Motor,বাংলা মোটর,8.2
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,9,Farmgate,ফার্মগেট,9.7
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,10,Mohakhali,মহাখালী,12.6
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,11,Gulshan-1,গুলশান-১,14.5
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,12,Gulshan-2,গুলশান-২,16.1
+16,A-142 No.,Pirjangi Mazar to Natun Bazar,13,Natun Bazar,নতুন বাজার,16.7
+17,A-154 No.,Mirpur-14 to Signboard,0,Zoo,চিড়িয়াখানা,0.0
+17,A-154 No.,Mirpur-14 to Signboard,1,Mirpur-1,মিরপুর-১,2.0
+17,A-154 No.,Mirpur-14 to Signboard,2,Technical,টেকনিক্যাল,4.0
+17,A-154 No.,Mirpur-14 to Signboard,3,Shyamoli,শ্যামলী,5.8
+17,A-154 No.,Mirpur-14 to Signboard,4,Asad Gate,আসাদগেট,7.3
+17,A-154 No.,Mirpur-14 to Signboard,5,Kalabagan,কলাবাগান,8.5
+17,A-154 No.,Mirpur-14 to Signboard,6,Science Lab,সায়েন্সল্যাব,10.3
+17,A-154 No.,Mirpur-14 to Signboard,7,Shahbag,শাহবাগ,11.5
+17,A-154 No.,Mirpur-14 to Signboard,8,Press Club,প্রেসক্লাব,12.6
+17,A-154 No.,Mirpur-14 to Signboard,9,Gulistan,গুলিস্তান,13.7
+17,A-154 No.,Mirpur-14 to Signboard,10,Motijheel (Shapla Chattar),মতিঝিল (শাপলা চত্বর),14.7
+17,A-154 No.,Mirpur-14 to Signboard,11,Kamalapur,কমলাপুর,15.7
+17,A-154 No.,Mirpur-14 to Signboard,12,Tikatapara,টিকটাপাড়া,16.7
+17,A-154 No.,Mirpur-14 to Signboard,13,Sayedabad,সায়েদাবাদ,18.7
+17,A-154 No.,Mirpur-14 to Signboard,14,Jatrabari,যাত্রাবাড়ী,19.7
+17,A-154 No.,Mirpur-14 to Signboard,15,Shanir Akhra,শনির আখড়া,20.7
+17,A-154 No.,Mirpur-14 to Signboard,16,Signboard,সাইনবোর্ড,26.5
+18,A-157 No.,Bonoshri to Mohammadpur,0,Bonoshri,বনশ্রী,0.0
+18,A-157 No.,Bonoshri to Mohammadpur,1,Mouchak,মৌচাক,5.8
+18,A-157 No.,Bonoshri to Mohammadpur,2,Kakrail,কাকরাইল,6.7
+18,A-157 No.,Bonoshri to Mohammadpur,3,Shahbag,শাহবাগ,8.8
+18,A-157 No.,Bonoshri to Mohammadpur,4,Science Lab,সাইন্সল্যাব,10.0
+18,A-157 No.,Bonoshri to Mohammadpur,5,Jigatola,জিগাতলা,11.1
+18,A-157 No.,Bonoshri to Mohammadpur,6,Mohammadpur (Asad Avenue),মোহাম্মদপুর (আসাদ এভিনিউ),14.0
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,0,Mohammadpur (Japan Garden City),মোহাম্মদপুর (জাপান গার্ডেন সিটি),0.0
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,1,Shyamoli,শ্যামলী,2.8
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,2,Asad Gate,আসাদগেট,4.4
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,3,Science Lab,সাইন্সল্যাব,7.1
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,4,Shahbag,শাহবাগ,8.6
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,5,Kakrail,কাকরাইল,10.1
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,6,Fakirapool,ফকিরাপুল,11.3
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,7,Bangladesh Bank,বাংলাদেশ ব্যাংক,12.4
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,8,Dayaganj Road,দয়াগঞ্জ রোড,13.9
+19,A-160 No.,Mohammadpur (Japan Garden City) to Postgola,9,Postgola,পোস্তগোলা,16.2
+20,A-161 No.,Ghatarchar to Dhupkhola,0,Ghatarchar,ঘাটারচর,0.0
+20,A-161 No.,Ghatarchar to Dhupkhola,1,Mohammadpur,মোঃপুর,6.0
+20,A-161 No.,Ghatarchar to Dhupkhola,2,Shankar,শঙ্কর,6.9
+20,A-161 No.,Ghatarchar to Dhupkhola,3,Dhanmondi-15,ধানমন্ডি-১৫,7.7
+20,A-161 No.,Ghatarchar to Dhupkhola,4,Jigatola,জিগাতলা,8.4
+20,A-161 No.,Ghatarchar to Dhupkhola,5,Dhaka City College,ঢাকা সিটি কলেজ,9.2
+20,A-161 No.,Ghatarchar to Dhupkhola,6,Science Lab,সাইন্সল্যাব,9.6
+20,A-161 No.,Ghatarchar to Dhupkhola,7,Dhaka College,ঢাকা কলেজ,9.8
+20,A-161 No.,Ghatarchar to Dhupkhola,8,New Market,নিউ মার্কেট,10.2
+20,A-161 No.,Ghatarchar to Dhupkhola,9,Azimpur,আজিমপুর,10.9
+20,A-161 No.,Ghatarchar to Dhupkhola,10,Nilkhet,নীলক্ষেত,11.9
+20,A-161 No.,Ghatarchar to Dhupkhola,11,Dhupkhola,ধোপখোলা,20.5
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,0,Mohammadpur,মোহাম্মদপুর,0.0
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,1,Town Hall,টাউন হল,1.4
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,2,Asad Gate,আসাদগেট,2.4
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,3,Farmgate,ফার্মগেট,3.9
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,4,Mohakhali,মহাখালী,7.0
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,5,Titumir College,তিতুমীর কলেজ,7.8
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,6,Gulshan-1,গুলশান-১,8.8
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,7,Middle Badda,মধ্য বাড্ডা,9.7
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,8,Uttar Badda,উত্তর বাড্ডা,10.9
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,9,Natun Bazar,নতুন বাজার,11.1
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,10,Bashundhara,বসুন্ধরা,13.0
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,11,Norda,নর্দা,13.6
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,12,Kuril Bishwa Road,কুড়িল বিশ্বরোড,14.1
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,13,Khilkhet,খিলক্ষেত,14.6
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,14,New Airport,নিউ এয়ারপোর্ট,17.2
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,15,Rajlaxmi,রাজলক্ষ্মী,18.7
+21,A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,16,House Building,হাউজ বিল্ডিং,20.5
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,0,Babu Bazar Bridge,বাবু বাজার ব্রীজ,0.0
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,1,Fulbaria,ফুলবাড়িয়া,3.0
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,2,Palton,পল্টন,4.0
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,3,Rajmoni,রাজমনি,5.0
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,4,Malibagh,মালিবাগ,6.2
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,5,Mouchak,মৌচাক,6.6
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,6,Abul Hotel,আবুল হোটেল,7.6
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,7,TV Center,টিভি সেন্টার,8.6
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,8,Middle Badda,মধ্য বাড্ডা,10.6
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,9,Natun Bazar,নতুন বাজার,12.6
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,10,Kuril Bishwa Road,কুড়িল বিশ্বরোড,15.1
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,11,Airport,এয়ারপোর্ট,18.7
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,12,Azimpur,আজমপুর,21.2
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,13,Abdullahpur,আব্দুল্লাহপুর,22.2
+22,A-173 No.,Babu Bazar Bridge to Dhowr Bridge,14,Dhowr Bridge,ধওর ব্রীজ,25.2
+23,A-181 No.,Savar to Badda Natun Bazar,0,Savar,সাভার,0.0
+23,A-181 No.,Savar to Badda Natun Bazar,1,Hemayetpur,হেমায়েতপুর,6.7
+23,A-181 No.,Savar to Badda Natun Bazar,2,Gabtoli,গাবতলী,14.3
+23,A-181 No.,Savar to Badda Natun Bazar,3,Technical,টেকনিক্যাল,15.3
+23,A-181 No.,Savar to Badda Natun Bazar,4,Mohakhali,মহাখালী,23.0
+23,A-181 No.,Savar to Badda Natun Bazar,5,Gulshan-1,গুলশান-১,25.6
+23,A-181 No.,Savar to Badda Natun Bazar,6,Natun Bazar,নতুন বাজার,27.8
+24,A-182 No.,Mirpur-14 to Chandra,0,Mirpur-14,মিরপুর-১৪,0.0
+24,A-182 No.,Mirpur-14 to Chandra,1,Mirpur-10,মিরপুর-১০,2.3
+24,A-182 No.,Mirpur-14 to Chandra,2,Mirpur-1,মিরপুর-১,4.2
+24,A-182 No.,Mirpur-14 to Chandra,3,Priyangan Gate,প্রিয়ঙ্গন গেট,4.8
+24,A-182 No.,Mirpur-14 to Chandra,4,Eastern Housing,ইস্টার্ন হাউজিং,9.0
+24,A-182 No.,Mirpur-14 to Chandra,5,Dhowr,ধওর,17.5
+24,A-182 No.,Mirpur-14 to Chandra,6,Zirab,জিরাব,23.0
+24,A-182 No.,Mirpur-14 to Chandra,7,Fantasy,ফ্যান্টাসী,27.2
+24,A-182 No.,Mirpur-14 to Chandra,8,Baipail,বাইপাইল,29.5
+24,A-182 No.,Mirpur-14 to Chandra,9,EPZ,ইপিজেড,31.0
+24,A-182 No.,Mirpur-14 to Chandra,10,Zirani,জিরানী,36.0
+24,A-182 No.,Mirpur-14 to Chandra,11,Nandan Park,নন্দনপার্ক,40.0
+24,A-182 No.,Mirpur-14 to Chandra,12,Chandra,চন্দ্রা,42.5
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,0,EPZ,ইপিজেড,0.0
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,1,Gabtoli,গাবতলী,25.9
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,2,Kalyanpur,কল্যাণপুর,28.3
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,3,College Gate,কলেজগেট,29.6
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,4,Farmgate,ফার্মগেট,32.4
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,5,Bangladesh Bank,বাংলাদেশ ব্যাংক,38.0
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,6,Sayedabad,সায়েদাবাদ,40.0
+25,A-190 No.,Savar EPZ to Narayanganj Link Road,7,Link Road,লিংক রোড,46.2
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,0,EPZ,ইপিজেড,0.0
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,1,Savar,সাভার,12.8
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,2,Gabtoli,গাবতলী,25.9
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,3,Kalyanpur,কল্যাণপুর,28.3
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,4,College Gate,কলেজগেট,29.6
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,5,Farmgate,ফার্মগেট,32.4
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,6,Bangla Motor,বাংলামটর,34.0
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,7,Magbazar,মগবাজার,35.3
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,8,Malibagh,মালিবাগ,36.3
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,9,Basabo,বাসাবো,38.7
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,10,Jonopoth,জনপথ,41.7
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,11,Jatrabari,যাত্রাবাড়ী,42.3
+26,A-192 No.,Savar EPZ to Narayanganj Link Road,12,Narayanganj Link Road,নারাংগঞ্জ লিংক রোড,47.5
+27,A-202 No.,Savar to Amulia Staff Quarter,0,Savar,সাভার,0.0
+27,A-202 No.,Savar to Amulia Staff Quarter,1,Gabtoli,গাবতলী,13.8
+27,A-202 No.,Savar to Amulia Staff Quarter,2,Mirpur-1,মিরপুর-১,16.9
+27,A-202 No.,Savar to Amulia Staff Quarter,3,Mirpur-10,মিরপুর-১০,18.8
+27,A-202 No.,Savar to Amulia Staff Quarter,4,Mohakhali,মহাখালী,26.3
+27,A-202 No.,Savar to Amulia Staff Quarter,5,Gulshan-1,গুলশান-১,28.7
+27,A-202 No.,Savar to Amulia Staff Quarter,6,Bonoshri,বনশ্রী,35.0
+27,A-202 No.,Savar to Amulia Staff Quarter,7,Amulia Staff Quarter,আমুলিয়া স্টাফ কোয়ার্টার,43.0
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,0,Tongi,টঙ্গী,0.0
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,1,Azampur,আজমপুর,7.4
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,2,Mohakhali,মহাখালী,19.0
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,3,Farmgate,ফার্মগেট,21.5
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,4,Manik Mia,মানিক মিয়া,23.3
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,5,City College,সিটি কলেজ,25.4
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,6,Nilkhet,নীলক্ষেত,26.5
+28,A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,7,Dhakeshwari Etimkhana,ঢাকেশ্বরী এতিমখানা,28.0
+29,A-219 No.,Fulbaria to Kapasia,0,Fulbaria,ফুলবাড়িয়া,0.0
+29,A-219 No.,Fulbaria to Kapasia,1,Magbazar,মগবাজার,4.2
+29,A-219 No.,Fulbaria to Kapasia,2,Nabisco,নাবিস্কো,8.4
+29,A-219 No.,Fulbaria to Kapasia,3,Mohakhali,মহাখালী,9.4
+29,A-219 No.,Fulbaria to Kapasia,4,Banani,বনানী,11.1
+29,A-219 No.,Fulbaria to Kapasia,5,Airport,এয়ারপোর্ট,19.8
+29,A-219 No.,Fulbaria to Kapasia,6,Tongi,টঙ্গী,25.0
+29,A-219 No.,Fulbaria to Kapasia,7,Gazipur Crossroad,গাজীপুর চৌরাস্তা,36.5
+29,A-219 No.,Fulbaria to Kapasia,8,Rajendrapur,রাজেন্দ্রপুর,48.6
+29,A-219 No.,Fulbaria to Kapasia,9,Rajendrapur Bazar,রাজেন্দ্রপুর বাজার,54.0
+29,A-219 No.,Fulbaria to Kapasia,10,Rajabari,রাজাবাড়ী,58.8
+29,A-219 No.,Fulbaria to Kapasia,11,Kapasia,কাপাসিয়া,66.0
+30,A-220 No.,Fulbaria to Sreepur,0,Fulbaria,ফুলবাড়িয়া,0.0
+30,A-220 No.,Fulbaria to Sreepur,1,Magbazar,মগবাজার,4.2
+30,A-220 No.,Fulbaria to Sreepur,2,Nabisco,নাবিস্কো,8.4
+30,A-220 No.,Fulbaria to Sreepur,3,Mohakhali,মহাখালী,9.4
+30,A-220 No.,Fulbaria to Sreepur,4,Banani,বনানী,11.1
+30,A-220 No.,Fulbaria to Sreepur,5,Airport,এয়ারপোর্ট,19.8
+30,A-220 No.,Fulbaria to Sreepur,6,Tongi,টঙ্গী,25.0
+30,A-220 No.,Fulbaria to Sreepur,7,Gazipur Crossroad,গাজীপুর চৌরাস্তা,36.5
+30,A-220 No.,Fulbaria to Sreepur,8,Rajendrapur Crossroad,রাজেন্দ্রপুর চৌরাস্তা,48.6
+30,A-220 No.,Fulbaria to Sreepur,9,Hota Para,হোতা পাড়া,52.3
+30,A-220 No.,Fulbaria to Sreepur,10,Bagher Bazar,বাঘের বাজার,57.3
+30,A-220 No.,Fulbaria to Sreepur,11,Manda Crossroad,মান্ডা চৌরাস্তা,60.3
+30,A-220 No.,Fulbaria to Sreepur,12,Sreepur,শ্রীপুর,70.6
+30,A-220 No.,Fulbaria to Sreepur,13,Bomi,বমী,77.5
+31,A-222 No.,Fulbaria to Gazipur,0,Fulbaria,ফুলবাড়িয়া,0.0
+31,A-222 No.,Fulbaria to Gazipur,1,Kazlail,কাজলাইল,2.0
+31,A-222 No.,Fulbaria to Gazipur,2,Magbazar,মগবাজার,4.2
+31,A-222 No.,Fulbaria to Gazipur,3,Mohakhali,মহাখালী,9.4
+31,A-222 No.,Fulbaria to Gazipur,4,Kajli,কাজলি,11.1
+31,A-222 No.,Fulbaria to Gazipur,5,Airport,এয়ারপোর্ট,19.8
+31,A-222 No.,Fulbaria to Gazipur,6,Tongi,টঙ্গী,25.0
+31,A-222 No.,Fulbaria to Gazipur,7,Gazipur Crossroad,গাজীপুর চৌরাস্তা,36.5
+31,A-222 No.,Fulbaria to Gazipur,8,Gazipur,গাজীপুর,41.5
+32,A-224 No.,Fulbaria to Paturia,0,Fulbaria,ফুলবাড়িয়া,0.0
+32,A-224 No.,Fulbaria to Paturia,1,High Court,হাইকোর্ট,0.7
+32,A-224 No.,Fulbaria to Paturia,2,Matsya Bhaban,মৎসভবন,1.2
+32,A-224 No.,Fulbaria to Paturia,3,Shahbag,শাহবাগ,3.4
+32,A-224 No.,Fulbaria to Paturia,4,Science Lab,সাইন্সল্যাব,4.9
+32,A-224 No.,Fulbaria to Paturia,5,Kalabagan,কলাবাগান,6.7
+32,A-224 No.,Fulbaria to Paturia,6,Asad Gate,আসাদগেট,8.3
+32,A-224 No.,Fulbaria to Paturia,7,Technical,টেকনিক্যাল,11.3
+32,A-224 No.,Fulbaria to Paturia,8,Gabtoli,গাবতলী,12.3
+32,A-224 No.,Fulbaria to Paturia,9,Manikganj,মানিকগঞ্জ,65.0
+32,A-224 No.,Fulbaria to Paturia,10,Paturia,পাটুরিয়া,92.3
+33,A-225 No.,Sayedabad to Gazipur,0,Sayedabad,সায়েদাবাদ,0.0
+33,A-225 No.,Sayedabad to Gazipur,1,Malibagh,মালিবাগ,4.0
+33,A-225 No.,Sayedabad to Gazipur,2,Satrasta,সাতরাস্তা,8.0
+33,A-225 No.,Sayedabad to Gazipur,3,Mohakhali,মহাখালী,12.0
+33,A-225 No.,Sayedabad to Gazipur,4,Airport,এয়ারপোর্ট,20.0
+33,A-225 No.,Sayedabad to Gazipur,5,Tongi Bazar,টঙ্গীবাজার,24.0
+33,A-225 No.,Sayedabad to Gazipur,6,Cherag Ali,চেরাগআলী,27.0
+33,A-225 No.,Sayedabad to Gazipur,7,Board Bazar,বোর্ড বাজার,31.0
+33,A-225 No.,Sayedabad to Gazipur,8,Chourasta,চৌরাস্তা,37.0
+33,A-225 No.,Sayedabad to Gazipur,9,Gazipur,গাজীপুর,42.0
+34,A-228 No.,Sayedabad to Narayanganj,0,Sayedabad,সায়েদাবাদ,0.0
+34,A-228 No.,Sayedabad to Narayanganj,1,Jatrabari,যাত্রাবাড়ী,1.0
+34,A-228 No.,Sayedabad to Narayanganj,2,Jurain,জুরাইন,3.0
+34,A-228 No.,Sayedabad to Narayanganj,3,Postgola,পোস্তগোলা,3.5
+34,A-228 No.,Sayedabad to Narayanganj,4,Narayanganj,নারায়ণগঞ্জ,15.8
+35,A-234 No.,Madanganj to Azimpur,0,Madanganj,মদনগঞ্জ,0.0
+35,A-234 No.,Madanganj to Azimpur,1,Sayedabad,সায়েদাবাদ,25.9
+35,A-234 No.,Madanganj to Azimpur,2,Gulistan,গুলিস্তান,27.9
+35,A-234 No.,Madanganj to Azimpur,3,Press Club,প্রেসক্লাব,28.9
+35,A-234 No.,Madanganj to Azimpur,4,Shahbag,শাহবাগ,30.6
+35,A-234 No.,Madanganj to Azimpur,5,Nilkhet,নীলক্ষেত,32.5
+35,A-234 No.,Madanganj to Azimpur,6,Azimpur,আজিমপুর,33.1
+36,A-236 No.,Sayedabad to Narayanganj,0,Sayedabad,সায়েদাবাদ,0.0
+36,A-236 No.,Sayedabad to Narayanganj,1,Jatrabari,যাত্রাবাড়ী,0.8
+36,A-236 No.,Sayedabad to Narayanganj,2,Shanir Akhra,শনিরআখড়া,2.6
+36,A-236 No.,Sayedabad to Narayanganj,3,Rayerbag,রায়েরবাগ,3.5
+36,A-236 No.,Sayedabad to Narayanganj,4,Link Road,লিংক রোড,6.0
+36,A-236 No.,Sayedabad to Narayanganj,5,Narayanganj,নারায়ণগঞ্জ,16.2
+37,A-240 No.,Kanchpur to Tongi Bastuhara,0,Kanchpur,কাঁচপুর,0.0
+37,A-240 No.,Kanchpur to Tongi Bastuhara,1,Sayedabad,সায়েদাবাদ,9.0
+37,A-240 No.,Kanchpur to Tongi Bastuhara,2,Malibagh,মালিবাগ,14.9
+37,A-240 No.,Kanchpur to Tongi Bastuhara,3,Notun Bazar,নতুন বাজার,20.8
+37,A-240 No.,Kanchpur to Tongi Bastuhara,4,Airport,এয়ারপোর্ট,27.3
+37,A-240 No.,Kanchpur to Tongi Bastuhara,5,Tongi,টঙ্গী,31.4
+37,A-240 No.,Kanchpur to Tongi Bastuhara,6,Tongi Bastuhara,টঙ্গী বাস্তহারা,36.0
+38,A-243 No.,Dhaleswar to Tongi (Bastuhara),0,Dhaleswar,ধলেশ্বর,0.0
+38,A-243 No.,Dhaleswar to Tongi (Bastuhara),1,Jatrabari,যাত্রাবাড়ী,4.5
+38,A-243 No.,Dhaleswar to Tongi (Bastuhara),2,Malibagh,মালিবাগ,10.6
+38,A-243 No.,Dhaleswar to Tongi (Bastuhara),3,Progati Sarani,প্রগতি সরণী,15.9
+38,A-243 No.,Dhaleswar to Tongi (Bastuhara),4,Abdullahpur,আব্দুল্লাহপুর,26.6
+38,A-243 No.,Dhaleswar to Tongi (Bastuhara),5,Tongi (Bastuhara),টঙ্গী (বাস্তহারা),31.7
+39,A-245 No.,Madanpur to Abdullahpur,0,Madanpur,মদনপুর,0.0
+39,A-245 No.,Madanpur to Abdullahpur,1,Motijheel,মতিঝিল,16.1
+39,A-245 No.,Madanpur to Abdullahpur,2,Malibagh,মালিবাগ,18.7
+39,A-245 No.,Madanpur to Abdullahpur,3,Magbazar,মগবাজার,19.9
+39,A-245 No.,Madanpur to Abdullahpur,4,Mohakhali,মহাখালী,23.4
+39,A-245 No.,Madanpur to Abdullahpur,5,Kajli,কাজলী,25.2
+39,A-245 No.,Madanpur to Abdullahpur,6,Abdullahpur,আব্দুল্লাহপুর,36.5
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,0,Fulbaria,ফুলবাড়িয়া,0.0
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,1,Nayabazar,নয়াবাজার,1.4
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,2,Jinjira,জিঞ্জিরা,4.0
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,3,Koshailya Bazar,কোশাইল্যা বাজার,8.6
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,4,Ramer Kanda,রামের কান্দা,12.5
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,5,Sayedpur,সৈয়দপুর,16.0
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,6,Kharshur,খারশুর,23.5
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,7,Tikarpur,টিকরপুর,28.0
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,8,Apla Bazar,আপলা বাজার,29.2
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,9,Bangonagar,বঙ্গনগর,33.3
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,10,Shurganj,শুরগঞ্জ,34.8
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,11,Bagmara,বাগমারা,35.2
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,12,Nawabganj,নবাবগঞ্জ,36.1
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,13,Majhir Kanda,মাঝির কান্দা,39.4
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,14,Bandura,বান্দুরা,42.0
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,15,Baruakhali,বারুয়াখালী,47.8
+40,A-249 No.,Fulbaria to Khasiakhali Beribadh,16,Khasiakhali Beribadh,খাসিয়াখালী বেড়িবাঁধ,52.5
+41,A-252 No.,Bhulta to Science Lab,0,Bhulta,ভুলতা,0.0
+41,A-252 No.,Bhulta to Science Lab,1,Jatrabari,যাত্রাবাড়ী,21.1
+41,A-252 No.,Bhulta to Science Lab,2,Gulistan,গুলিস্তান,24.2
+41,A-252 No.,Bhulta to Science Lab,3,Shahbag,শাহবাগ,26.9
+41,A-252 No.,Bhulta to Science Lab,4,Kalabagan,কলাবাগান,30.4
+41,A-252 No.,Bhulta to Science Lab,5,Science Lab,সাইন্সল্যাব,31.3
+42,A-256 No.,Chancharpul to Meghna Ghat,0,Chancharpul,চাঁনখারপুল,0.0
+42,A-256 No.,Chancharpul to Meghna Ghat,1,Gulistan,গুলিস্তান,2.0
+42,A-256 No.,Chancharpul to Meghna Ghat,2,Jatrabari,যাত্রাবাড়ী,5.4
+42,A-256 No.,Chancharpul to Meghna Ghat,3,Kanchpur,কাঁচপুর,14.8
+42,A-256 No.,Chancharpul to Meghna Ghat,4,Madanpur,মদনপুর,18.0
+42,A-256 No.,Chancharpul to Meghna Ghat,5,Sonargaon Mogra Para,সোনারগাঁও মোগড়া পাড়া,25.8
+42,A-256 No.,Chancharpul to Meghna Ghat,6,Meghna Ghat,মেঘনা ঘাট,29.3
+43,A-257 No.,Kanchpur Bridge to Board Bazar,0,Kanchpur Bridge,কাঁচপুর ব্রীজ,0.0
+43,A-257 No.,Kanchpur Bridge to Board Bazar,1,Motijheel,মতিঝিল,13.4
+43,A-257 No.,Kanchpur Bridge to Board Bazar,2,Malibagh,মালিবাগ,16.4
+43,A-257 No.,Kanchpur Bridge to Board Bazar,3,Progati Sarani,প্রগতি সরণী,22.4
+43,A-257 No.,Kanchpur Bridge to Board Bazar,4,Airport,এয়ারপোর্ট,29.5
+43,A-257 No.,Kanchpur Bridge to Board Bazar,5,Abdullahpur,আব্দুল্লাহপুর,33.1
+43,A-257 No.,Kanchpur Bridge to Board Bazar,6,Board Bazar,বোর্ড বাজার,40.9
+44,A-259 No.,Palashi to Meghnaghat,0,Palashi,পলাশী,0.0
+44,A-259 No.,Palashi to Meghnaghat,1,Eden College,ইডেন কলেজ,0.9
+44,A-259 No.,Palashi to Meghnaghat,2,Shahbag,শাহবাগ,3.4
+44,A-259 No.,Palashi to Meghnaghat,3,Gulistan,গুলিস্তান,6.1
+44,A-259 No.,Palashi to Meghnaghat,4,Jatrabari,যাত্রাবাড়ী,9.4
+44,A-259 No.,Palashi to Meghnaghat,5,Shanir Akhra,শনিরআখড়া,11.0
+44,A-259 No.,Palashi to Meghnaghat,6,Meghnaghat,মেঘনাঘাট,33.4
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,0,Fulbaria,ফুলবাড়ীয়া,0.0
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,1,Chancharpul,চানখারপুল,1.5
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,2,Azimpur,আজিমপুর,5.1
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,3,Asad Gate,আসাদগেট,8.0
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,4,Technical,টেকনিক্যাল,11.0
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,5,Gabtoli,গাবতলী,12.0
+45,A-260 No.,Fulbaria Path Hospital to Dhamrai,6,Dhamrai,ধামরাই,42.0
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,0,Mirpur (Zoo),মিরপুর (চিড়িয়াখানা),0.0
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,1,Mirpur-1,মিরপুর-১,1.8
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,2,Ansar Camp,আনসারক্যাম্প,2.7
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,3,Farmgate,ফার্মগেট,9.0
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,4,Golapshah Mazar (Fulbaria),গোলাপশাহ মাজার (ফুলবাড়ীয়া),14.2
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,5,Nayabazar (No. 2 Buriganga Bridge),নয়াবাজার (২নং বুড়িগঙ্গা সেতু),15.7
+46,A-264 No.,Mirpur (Zoo) to Keraniganj,6,Keraniganj,কেরানীগঞ্জ,17.2
+47,A-265 No.,Jagannath University to Chandra,0,Jagannath University,জগন্নাথ বিশ্ববিদ্যালয়,0.0
+47,A-265 No.,Jagannath University to Chandra,1,Fulbaria,ফুলবাড়িয়া,2.0
+47,A-265 No.,Jagannath University to Chandra,2,Paltan,পল্টন,3.2
+47,A-265 No.,Jagannath University to Chandra,3,Kakrail,কাকরাইল,4.5
+47,A-265 No.,Jagannath University to Chandra,4,Magbazar,মগবাজার,7.0
+47,A-265 No.,Jagannath University to Chandra,5,Mohakhali,মহাখালী,11.0
+47,A-265 No.,Jagannath University to Chandra,6,Airport,এয়ারপোর্ট,20.0
+47,A-265 No.,Jagannath University to Chandra,7,Tongi,টঙ্গী,27.0
+47,A-265 No.,Jagannath University to Chandra,8,Gazipur,গাজীপুর,38.0
+47,A-265 No.,Jagannath University to Chandra,9,Konabari,কোনাবাড়ী,45.0
+47,A-265 No.,Jagannath University to Chandra,10,Safipur,সফিপুর,51.0
+47,A-265 No.,Jagannath University to Chandra,11,Chandra,চন্দ্রা,55.3
+48,A-266 No.,Jagannath University to Chandra,0,Jagannath University,জগন্নাথ বিশ্ববিদ্যালয়,0.0
+48,A-266 No.,Jagannath University to Chandra,1,Fulbaria,ফুলবাড়িয়া,2.0
+48,A-266 No.,Jagannath University to Chandra,2,Paltan,পল্টন,3.2
+48,A-266 No.,Jagannath University to Chandra,3,Kakrail,কাকরাইল,4.5
+48,A-266 No.,Jagannath University to Chandra,4,Magbazar,মগবাজার,7.0
+48,A-266 No.,Jagannath University to Chandra,5,Mohakhali,মহাখালী,11.0
+48,A-266 No.,Jagannath University to Chandra,6,Airport,এয়ারপোর্ট,20.0
+48,A-266 No.,Jagannath University to Chandra,7,Tongi,টঙ্গী,27.0
+48,A-266 No.,Jagannath University to Chandra,8,Gazipur,গাজীপুর,38.0
+48,A-266 No.,Jagannath University to Chandra,9,Konabari,কোনাবাড়ী,45.0
+48,A-266 No.,Jagannath University to Chandra,10,Safipur,সফিপুর,51.0
+48,A-266 No.,Jagannath University to Chandra,11,Chandra,চন্দ্রা,55.3
+49,A-270 No.,Basila to Kamarpada,0,Basila,বসিলা,0.0
+49,A-270 No.,Basila to Kamarpada,1,Asad Avenue,আসাদ এভিনিউ,3.0
+49,A-270 No.,Basila to Kamarpada,2,Shyamoli,শ্যামলী,4.8
+49,A-270 No.,Basila to Kamarpada,3,Kalyanpur,কল্যাণপুর,5.13
+49,A-270 No.,Basila to Kamarpada,4,Technical,টেকনিক্যাল,6.05
+49,A-270 No.,Basila to Kamarpada,5,Mirpur-1,মিরপুর-১,8.5
+49,A-270 No.,Basila to Kamarpada,6,Mirpur-2,মিরপুর-২,9.8
+49,A-270 No.,Basila to Kamarpada,7,Mirpur-10,মিরপুর-১০,10.3
+49,A-270 No.,Basila to Kamarpada,8,Mirpur-11,মিরপুর-১১,11.3
+49,A-270 No.,Basila to Kamarpada,9,Purabi,পূরবী,11.8
+49,A-270 No.,Basila to Kamarpada,10,Kashi,কাশী,15.0
+49,A-270 No.,Basila to Kamarpada,11,Sheora Bazar,শেওড়া বাজার,19.4
+49,A-270 No.,Basila to Kamarpada,12,Airport,এয়ারপোর্ট,23.4
+49,A-270 No.,Basila to Kamarpada,13,Jasimuddin,জসমউদ্দিন,24.6
+49,A-270 No.,Basila to Kamarpada,14,Abdullahpur,আব্দুল্লাহপুর,27.1
+49,A-270 No.,Basila to Kamarpada,15,Kamarpada,কামারপাড়া,29.2
+50,A-271 No.,Gabtoli to Gazipur,0,Gabtoli Bridge Par,গাবতলী ব্রীজ পাড়,0.0
+50,A-271 No.,Gabtoli to Gazipur,1,Mirpur-1,মিরপুর-১,2.0
+50,A-271 No.,Gabtoli to Gazipur,2,Mirpur-2,মিরপুর-২,3.8
+50,A-271 No.,Gabtoli to Gazipur,3,Mirpur-10,মিরপুর-১০,4.8
+50,A-271 No.,Gabtoli to Gazipur,4,Kalshir Mor,কালশীর মোড়,9.5
+50,A-271 No.,Gabtoli to Gazipur,5,Khilkhet,খিলক্ষেত,15.0
+50,A-271 No.,Gabtoli to Gazipur,6,Airport,এয়ারপোর্ট,18.0
+50,A-271 No.,Gabtoli to Gazipur,7,Abdullahpur,আব্দুল্লাহপুর,21.7
+50,A-271 No.,Gabtoli to Gazipur,8,Gazipur,গাজীপুর,36.7
+51,A-273 No.,Gabtoli to Rampura,0,Gabtoli Bridge Par,গাবতলী ব্রীজ পাড়,0.0
+51,A-273 No.,Gabtoli to Rampura,1,Technical,টেকনিক্যাল,1.8
+51,A-273 No.,Gabtoli to Rampura,2,Mirpur-1,মিরপুর-১,3.6
+51,A-273 No.,Gabtoli to Rampura,3,Mirpur-2,মিরপুর-২,4.9
+51,A-273 No.,Gabtoli to Rampura,4,Mirpur-10,মিরপুর-১০,5.4
+51,A-273 No.,Gabtoli to Rampura,5,Mirpur-11,মিরপুর-১১,6.4
+51,A-273 No.,Gabtoli to Rampura,6,Purbi,পুরবী,6.9
+51,A-273 No.,Gabtoli to Rampura,7,Kalshi,কালশী,9.9
+51,A-273 No.,Gabtoli to Rampura,8,ECB Chattar,ইসিবি চত্বর,11.7
+51,A-273 No.,Gabtoli to Rampura,9,Kakoli,কাকলী,15.6
+51,A-273 No.,Gabtoli to Rampura,10,Mohakhali Amtoli,মহাখালী আমতলী,17.1
+51,A-273 No.,Gabtoli to Rampura,11,Gulshan-1,গুলশান-১,18.9
+51,A-273 No.,Gabtoli to Rampura,12,Badda Link Road/Madhy Badda,বাড্ডা লিংক রোড/মধ্য বাড্ডা,21.4
+51,A-273 No.,Gabtoli to Rampura,13,Meradia Bazar,মেরাদিয়া বাজার,26.5
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,0,Mirpur-1,মিরপুর-১,0.0
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,1,Mirpur-2,মিরপুর-২,1.3
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,2,Kochukshet,কচুক্ষেত,6.0
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,3,Sainik Club,সৈনিক ক্লাব,7.2
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,4,Banani,বনানী,8.0
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,5,Mohakhali Amtali,মহাখালী আমতলী,10.5
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,6,Gulshan-1,গুলশান-১,12.2
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,7,Badda Link Road,বাড্ডা লিংক রোড,13.7
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,8,Notun Bazar,নতুন বাজার,15.0
+52,A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,9,Beraid,বেরাইদ,21.0
+53,A-280 No.,Mirpur DOHS to Motijheel,0,Mirpur DOHS,মিরপুর ডিওএইচ এস,0.0
+53,A-280 No.,Mirpur DOHS to Motijheel,1,Kalashi Mor,কালাশি মোড়,3.0
+53,A-280 No.,Mirpur DOHS to Motijheel,2,ECB Chattar,ইসিবি চত্বর,4.0
+53,A-280 No.,Mirpur DOHS to Motijheel,3,Cantonment Signal Gate,ক্যান্টনমেন্ট সিগন্যাল গেট,6.0
+53,A-280 No.,Mirpur DOHS to Motijheel,4,Work Shop,ওয়ার্ক সপ,8.0
+53,A-280 No.,Mirpur DOHS to Motijheel,5,Farmgate,ফার্মগেট,12.0
+53,A-280 No.,Mirpur DOHS to Motijheel,6,Shahbag,শাহবাগ,14.3
+53,A-280 No.,Mirpur DOHS to Motijheel,7,Gulistan,গুলিস্তান,17.1
+53,A-280 No.,Mirpur DOHS to Motijheel,8,Motijheel,মতিঝিল,18.9
+54,A-285 No.,Zoo to Keraniganj (New Jail),0,Zoo,চিড়িয়াখানা,0.0
+54,A-285 No.,Zoo to Keraniganj (New Jail),1,Mirpur-1,মিরপুর-১,1.8
+54,A-285 No.,Zoo to Keraniganj (New Jail),2,Technical,টেকনিক্যাল,2.7
+54,A-285 No.,Zoo to Keraniganj (New Jail),3,Shyamoli,শ্যামলী,5.4
+54,A-285 No.,Zoo to Keraniganj (New Jail),4,Asad Gate,আসাদগেট,7.2
+54,A-285 No.,Zoo to Keraniganj (New Jail),5,Farmgate,ফার্মগেট,9.0
+54,A-285 No.,Zoo to Keraniganj (New Jail),6,Press Club,প্রেসক্লাব,12.6
+54,A-285 No.,Zoo to Keraniganj (New Jail),7,Fulbaria,ফুলবাড়িয়া,14.2
+54,A-285 No.,Zoo to Keraniganj (New Jail),8,Ati Bazar,আতি বাজার,15.7
+54,A-285 No.,Zoo to Keraniganj (New Jail),9,Babu Bazar Bridge,বাবু বাজার ব্রীজ,16.9
+54,A-285 No.,Zoo to Keraniganj (New Jail),10,Chun Kutia,চুন কুটিয়া,18.0
+54,A-285 No.,Zoo to Keraniganj (New Jail),11,Keraniganj (New Jail),কেরানীগঞ্জ (নতুন জেল খানা),21.0
+55,A-288 No.,Mirpur-12 to Narayanganj,0,Mirpur-12,মিরপুর-১২,0.0
+55,A-288 No.,Mirpur-12 to Narayanganj,1,Mirpur-11,মিরপুর-১১,1.5
+55,A-288 No.,Mirpur-12 to Narayanganj,2,Mirpur-10,মিরপুর-১০,2.5
+55,A-288 No.,Mirpur-12 to Narayanganj,3,Kazipara,কাজীপাড়া,4.5
+55,A-288 No.,Mirpur-12 to Narayanganj,4,Sheorapara,শেওড়াপাড়া,5.0
+55,A-288 No.,Mirpur-12 to Narayanganj,5,Farmgate,ফার্মগেট,9.0
+55,A-288 No.,Mirpur-12 to Narayanganj,6,Shahbag,শাহবাগ,11.3
+55,A-288 No.,Mirpur-12 to Narayanganj,7,GPO,জিপিও,14.5
+55,A-288 No.,Mirpur-12 to Narayanganj,8,Mayor Mohammad Hanif Flyover,মেয়র মোহাম্মদ হানিফ ফ্লাইওভার,16.0
+55,A-288 No.,Mirpur-12 to Narayanganj,9,Shanir Akhra,শনির আখড়া,22.0
+55,A-288 No.,Mirpur-12 to Narayanganj,10,Signboard,সাইনবোর্ড,25.3
+55,A-288 No.,Mirpur-12 to Narayanganj,11,Chasara Bus Stand,চাষাঢ়া বাসস্ট্যান্ড,33.2
+55,A-288 No.,Mirpur-12 to Narayanganj,12,Narayanganj,নারায়ণগঞ্জ,35.0
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),0,Mohammadpur Shia Mosque,মোহাম্মদপুর শিয়া মসজিদ,0.0
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),1,Shyamoli,শ্যামলী,1.5
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),2,Shishumela,শিশুমেলা,2.0
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),3,Agargaon,আগারগাঁও,4.1
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),4,Mohakhali,মহাখালী,8.0
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),5,Banani,বনানী,9.8
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),6,Airport,বিমানবন্দর,17.3
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),7,Uttara,উত্তরা,19.5
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),8,Abdullahpur,আব্দুল্লাহপুর,20.8
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),9,Dhaur,ধউর,25.2
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),10,Ashulia,আশুলিয়া,28.4
+56,A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),11,Nobinagar (Savar),নবীনগর (সাভার),40.0
+57,A-294 No.,Japan Garden City to Dhaur,0,Japan Garden City,জাপান গার্ডেন সিটি,0.0
+57,A-294 No.,Japan Garden City to Dhaur,1,Shyamoli,শ্যামলী,1.5
+57,A-294 No.,Japan Garden City to Dhaur,2,Agargaon,আগারগাঁও,4.1
+57,A-294 No.,Japan Garden City to Dhaur,3,Mohakhali,মহাখালী,8.0
+57,A-294 No.,Japan Garden City to Dhaur,4,Kajli,কাজলী,9.8
+57,A-294 No.,Japan Garden City to Dhaur,5,Airport,এয়ারপোর্ট,17.3
+57,A-294 No.,Japan Garden City to Dhaur,6,Uttara,উত্তরা,19.5
+57,A-294 No.,Japan Garden City to Dhaur,7,Dhaur,ধউর,25.2
+58,A-295 No.,Mirpur-12 to Mawa,0,Mirpur-12,মিরপুর-১২,0.0
+58,A-295 No.,Mirpur-12 to Mawa,1,Mirpur-10,মিরপুর-১০,3.0
+58,A-295 No.,Mirpur-12 to Mawa,2,Bijoy Smriti,বিজয় স্মরণী,9.4
+58,A-295 No.,Mirpur-12 to Mawa,3,Farmgate,ফার্মগেট,9.9
+58,A-295 No.,Mirpur-12 to Mawa,4,Gulistan,গুলিস্তান,15.0
+58,A-295 No.,Mirpur-12 to Mawa,5,Babu Bazar Bridge,বাবু বাজার ব্রীজ,18.0
+58,A-295 No.,Mirpur-12 to Mawa,6,Mawa Ferryghat,মাওয়া ফেরীঘাট,53.0
+59,A-299 No.,Ati Bazar to Dhaur,0,Ati Bazar,আটিবাজার,0.0
+59,A-299 No.,Ati Bazar to Dhaur,1,Mohammadpur,মোহাম্মদপুর,5.0
+59,A-299 No.,Ati Bazar to Dhaur,2,Farmgate,ফার্মগেট,8.0
+59,A-299 No.,Ati Bazar to Dhaur,3,Kajli,কাজলী,13.0
+59,A-299 No.,Ati Bazar to Dhaur,4,Airport,এয়ারপোর্ট,20.0
+59,A-299 No.,Ati Bazar to Dhaur,5,Uttara,উত্তরা,23.0
+59,A-299 No.,Ati Bazar to Dhaur,6,Dhaur,ধউর,29.0
+60,A-301 No.,Japan Garden City to Dhaur,0,Japan Garden City,জাপান গার্ডেন সিটি,0.0
+60,A-301 No.,Japan Garden City to Dhaur,1,Shyamoli Ring Road,শ্যামলী রিং রোড,1.5
+60,A-301 No.,Japan Garden City to Dhaur,2,Agargaon,আগারগাঁও,3.5
+60,A-301 No.,Japan Garden City to Dhaur,3,Sheora Para,শেওড়া পাড়া,5.2
+60,A-301 No.,Japan Garden City to Dhaur,4,Mirpur-10,মিরপুর-১০,7.1
+60,A-301 No.,Japan Garden City to Dhaur,5,Kalshi,কালশী,11.8
+60,A-301 No.,Japan Garden City to Dhaur,6,ECB Chattar,ইসিবি চত্বর,13.6
+60,A-301 No.,Japan Garden City to Dhaur,7,Airport,এয়ারপোর্ট,20.3
+60,A-301 No.,Japan Garden City to Dhaur,8,Abdullahpur,আব্দুল্লাহপুর,24.0
+60,A-301 No.,Japan Garden City to Dhaur,9,Dhaur,ধউর,29.5
+61,A-302 No.,Bonsree (Meradia) to Savar,0,Bonsree (Meradia),বনশ্রী (মেরাদিয়া),0.0
+61,A-302 No.,Bonsree (Meradia) to Savar,1,Rampura Bridge,রামপুরা ব্রীজ,1.0
+61,A-302 No.,Bonsree (Meradia) to Savar,2,Gulshan-1,গুলশান-১,3.5
+61,A-302 No.,Bonsree (Meradia) to Savar,3,Mohakhali,মহাখালী,5.3
+61,A-302 No.,Bonsree (Meradia) to Savar,4,Agargaon,আগারগাঁও,9.2
+61,A-302 No.,Bonsree (Meradia) to Savar,5,Shyamoli,শ্যামলী,11.2
+61,A-302 No.,Bonsree (Meradia) to Savar,6,Kalyanpur,কল্যাণপুর,11.7
+61,A-302 No.,Bonsree (Meradia) to Savar,7,Gabtoli,গাবতলী,13.2
+61,A-302 No.,Bonsree (Meradia) to Savar,8,Amin Bazar,আমিন বাজার,14.7
+61,A-302 No.,Bonsree (Meradia) to Savar,9,Savar,সাভার,26.7
+62,A-304 No.,Basila to Dhaur,0,Basila,বছিলা,0.0
+62,A-304 No.,Basila to Dhaur,1,Asad Avenue,আসাদ এভিনিউ,3.0
+62,A-304 No.,Basila to Dhaur,2,Shyamoli,শ্যামলী,4.8
+62,A-304 No.,Basila to Dhaur,3,Kalyanpur,কল্যাণপুর,5.13
+62,A-304 No.,Basila to Dhaur,4,Technical,টেকনিক্যাল,6.05
+62,A-304 No.,Basila to Dhaur,5,Mirpur-1,মিরপুর-১,8.5
+62,A-304 No.,Basila to Dhaur,6,Mirpur-2,মিরপুর-২,9.8
+62,A-304 No.,Basila to Dhaur,7,Mirpur-10,মিরপুর-১০,10.3
+62,A-304 No.,Basila to Dhaur,8,Mirpur-11,মিরপুর-১১,11.3
+62,A-304 No.,Basila to Dhaur,9,Purbi,পূর্বী,11.8
+62,A-304 No.,Basila to Dhaur,10,Kalshi,কালশী,15.0
+62,A-304 No.,Basila to Dhaur,11,Sheora Bazar,শেওড়া বাজার,19.4
+62,A-304 No.,Basila to Dhaur,12,Airport,এয়ারপোর্ট,23.4
+62,A-304 No.,Basila to Dhaur,13,Jasim Uddin,জসীমউদ্দিন,24.6
+62,A-304 No.,Basila to Dhaur,14,Abdullahpur,আব্দুল্লাহপুর,27.1
+62,A-304 No.,Basila to Dhaur,15,Kamarpara,কামারপাড়া,29.2
+62,A-304 No.,Basila to Dhaur,16,Dhaur,ধউর,32.2
+63,A-307 No.,Mirpur-14 to EPZ,0,Mirpur-14,মিরপুর-১৪,0.0
+63,A-307 No.,Mirpur-14 to EPZ,1,Mirpur-10,মিরপুর-১০,2.1
+63,A-307 No.,Mirpur-14 to EPZ,2,Mirpur-2,মিরপুর-২,3.6
+63,A-307 No.,Mirpur-14 to EPZ,3,Mirpur-1,মিরপুর-১,4.6
+63,A-307 No.,Mirpur-14 to EPZ,4,Gabtoli,গাবতলী,6.6
+63,A-307 No.,Mirpur-14 to EPZ,5,Savar,সাভার,20.1
+63,A-307 No.,Mirpur-14 to EPZ,6,Nabinagar,নবীনগর,28.1
+63,A-307 No.,Mirpur-14 to EPZ,7,EPZ,ইপিজেড,32.7
+64,A-309 No.,Sadarghat to EPZ,0,Sadarghat,সদরঘাট,0.0
+64,A-309 No.,Sadarghat to EPZ,1,Gulistan,গুলিস্তান,2.5
+64,A-309 No.,Sadarghat to EPZ,2,Paltan,পল্টন,3.5
+64,A-309 No.,Sadarghat to EPZ,3,Shahbag,শাহবাগ,5.8
+64,A-309 No.,Sadarghat to EPZ,4,Science Lab,সাইন্সল্যাব,7.1
+64,A-309 No.,Sadarghat to EPZ,5,Asad Gate,আসাদগেট,9.6
+64,A-309 No.,Sadarghat to EPZ,6,Gabtoli,গাবতলী,15.0
+64,A-309 No.,Sadarghat to EPZ,7,Savar,সাভার,28.5
+64,A-309 No.,Sadarghat to EPZ,8,Nabinagar,নবীনগর,37.0
+64,A-309 No.,Sadarghat to EPZ,9,EPZ,ইপিজেড,41.7
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,0,Mirpur Rupnagar,মিরপুর রূপনগর,0.0
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,1,Mirpur-12,মিরপুর-১২,1.2
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,2,Mirpur-11,মিরপুর-১১,2.6
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,3,Mirpur-10,মিরপুর-১০,3.5
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,4,Kazipara,কাজীপাড়া,4.9
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,5,Sheorapara,শেওড়াপাড়া,5.5
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,6,Farmgate,ফার্মগেট,10.2
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,7,Paltan,পল্টন,14.7
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,8,Daily Bangla,দৈনিক বাংলা,15.5
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,9,Shapla Chattar,শাপলা চত্বর,16.4
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,10,Arambagh,আরামবাগ,17.1
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,11,Kamalapur,কমলাপুর,17.6
+65,A-310 No.,Mirpur Rupnagar to Sayedabad,12,Sayedabad,সায়েদাবাদ,19.9
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,0,Hemayetpur,হেমায়েতপুর,0.0
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,1,Gabtoli,গাবতলী,7.2
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,2,Technical,টেকনিক্যাল,8.7
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,3,Mirpur-1,মিরপুর-১,10.5
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,4,Mirpur-2,মিরপুর-২,11.8
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,5,Mirpur-6,মিরপুর-৬,13.1
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,6,Mirpur-11,মিরপুর-১১,14.6
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,7,Kalshi Morh,কালশিমোড়,18.3
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,8,ECB Chattar,ইসিবি চত্বর,20.1
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,9,Kuril Biswa Road,কুড়িল বিশ্বরোড,22.8
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,10,Rampura,রামপুরা,29.8
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,11,Bonsree,বনশ্রী,30.8
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,12,Meradia Bazar,মেরাদিয়া বাজার,32.8
+66,A-314 No.,Hemayetpur to Demra Staff Quarter,13,Staff Quarter,স্টাফ কোয়ার্টার,38.8
+67,A-317 No.,Diabari to Postgola,0,Diabari Chourasta,দিয়াবাড়ী চৌরাস্তা,0.0
+67,A-317 No.,Diabari to Postgola,1,Mast Plaza,মাস্ট প্লাজা,2.5
+67,A-317 No.,Diabari to Postgola,2,Airport,এয়ারপোর্ট,4.5
+67,A-317 No.,Diabari to Postgola,3,Kuril Flyover,কুড়িল ফ্লাইওভার,8.5
+67,A-317 No.,Diabari to Postgola,4,Notun Bazar,নতুন বাজার,12.1
+67,A-317 No.,Diabari to Postgola,5,Badda,বাড্ডা,14.6
+67,A-317 No.,Diabari to Postgola,6,Rampura,রামপুরা,16.7
+67,A-317 No.,Diabari to Postgola,7,Khilgaon Flyover,খিলগাঁও ফ্লাইওভার,20.7
+67,A-317 No.,Diabari to Postgola,8,T&T Para,টিটিপাড়া,22.4
+67,A-317 No.,Diabari to Postgola,9,Sayedabad,সায়েদাবাদ,23.4
+67,A-317 No.,Diabari to Postgola,10,Jatrabari,যাত্রাবাড়ী,24.8
+67,A-317 No.,Diabari to Postgola,11,Postgola,পোস্তগোলা,27.3
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,0,Mirpur-12,মিরপুর-১২,0.0
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,1,Kalapani,কালাপানি,1.0
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,2,Bangabandhu College,বঙ্গবন্ধু কলেজ,1.6
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,3,Mirpur-11,মিরপুর-১১,4.6
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,4,Mirpur-10,মিরপুর-১০,5.6
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,5,Kazipara,কাজীপাড়া,7.1
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,6,Farmgate,ফার্মগেট,12.4
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,7,Gulistan,গুলিস্তান,17.4
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,8,Sayedabad,সায়েদাবাদ,20.4
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,9,Jatrabari,যাত্রাবাড়ী,21.3
+68,A-319 No.,Mirpur-12 to Kanchpur Bridge,10,Kanchpur Bridge,কাঁচপুর ব্রীজ,30.7
+69,A-320 No.,Zoo to Jatrabari,0,Zoo,চিড়িয়াখানা,0.0
+69,A-320 No.,Zoo to Jatrabari,1,Soni Cinema Hall,সনি সিনেমা হল,1.5
+69,A-320 No.,Zoo to Jatrabari,2,Mirpur-2,মিরপুর-২,2.8
+69,A-320 No.,Zoo to Jatrabari,3,Mirpur-10,মিরপুর-১০,3.3
+69,A-320 No.,Zoo to Jatrabari,4,Mirpur-11,মিরপুর-১১,4.3
+69,A-320 No.,Zoo to Jatrabari,5,Purbi,পূর্বী,4.8
+69,A-320 No.,Zoo to Jatrabari,6,Kalshi,কালশী,6.3
+69,A-320 No.,Zoo to Jatrabari,7,Md. Zillur Rahman Flyover,মোঃ জিল্লুর রহমান ফ্লাইওভার,7.3
+69,A-320 No.,Zoo to Jatrabari,8,Kuril Flyover,কুড়িল ফ্লাইওভার,10.8
+69,A-320 No.,Zoo to Jatrabari,9,Notun Bazar,নতুন বাজার,13.3
+69,A-320 No.,Zoo to Jatrabari,10,Badda,বাড্ডা,15.5
+69,A-320 No.,Zoo to Jatrabari,11,Rampura,রামপুরা,17.4
+69,A-320 No.,Zoo to Jatrabari,12,Malibagh Choudhurypara,মালিবাগ চৌধুরীপাড়া,18.2
+69,A-320 No.,Zoo to Jatrabari,13,Mugda,মুগদা,22.2
+69,A-320 No.,Zoo to Jatrabari,14,Sayedabad,সায়েদাবাদ,24.0
+69,A-320 No.,Zoo to Jatrabari,15,Jatrabari,যাত্রাবাড়ী,25.0
+70,A-327 No.,Mirpur-14 to Motijheel,0,Mirpur-14,মিরপুর-১৪,0.0
+70,A-327 No.,Mirpur-14 to Motijheel,1,Kochukhet,কচুক্ষেত,1.0
+70,A-327 No.,Mirpur-14 to Motijheel,2,Farmgate,ফার্মগেট,6.5
+70,A-327 No.,Mirpur-14 to Motijheel,3,Kawran Bazar,কাওরান বাজার,7.5
+70,A-327 No.,Mirpur-14 to Motijheel,4,Shahbag,শাহবাগ,8.5
+70,A-327 No.,Mirpur-14 to Motijheel,5,Gulistan,গুলিস্তান,11.3
+70,A-327 No.,Mirpur-14 to Motijheel,6,Motijheel,মতিঝিল,13.5
+71,A-329 No.,Basila to Signboard,0,Basila,বসিলা,0.0
+71,A-329 No.,Basila to Signboard,1,Mohammadpur Town Hall,মোহাম্মদপুর টাউন হল,1.8
+71,A-329 No.,Basila to Signboard,2,Shia Masjid,শিয়া মসজিদ,2.5
+71,A-329 No.,Basila to Signboard,3,Asad Gate,আসাদগেট,3.8
+71,A-329 No.,Basila to Signboard,4,Manik Mia,মানিক মিয়া,5.5
+71,A-329 No.,Basila to Signboard,5,Shukrabad,শুক্রাবাদ,6.5
+71,A-329 No.,Basila to Signboard,6,New Market,নিউ মার্কেট,8.6
+71,A-329 No.,Basila to Signboard,7,Azimpur,আজিমপুর,9.4
+71,A-329 No.,Basila to Signboard,8,Chankharpul,চানখারপুল,11.1
+71,A-329 No.,Basila to Signboard,9,Shanir Akhra,শনির আখড়া,17.1
+71,A-329 No.,Basila to Signboard,10,Signboard,সাইনবোর্ড,20.8
+72,A-330 No.,Narayanganj to Diabari,0,Narayanganj,নারায়ণগঞ্জ,0.0
+72,A-330 No.,Narayanganj to Diabari,1,Shanir Akhra,শনির আখড়া,3.4
+72,A-330 No.,Narayanganj to Diabari,2,Jatrabari,যাত্রাবাড়ী,4.0
+72,A-330 No.,Narayanganj to Diabari,3,Sayedabad,সায়েদাবাদ,5.0
+72,A-330 No.,Narayanganj to Diabari,4,Motijheel,মতিঝিল,7.0
+72,A-330 No.,Narayanganj to Diabari,5,Paltan,পল্টন,8.7
+72,A-330 No.,Narayanganj to Diabari,6,Malibagh,মালিবাগ,10.2
+72,A-330 No.,Narayanganj to Diabari,7,Magbazar,মগবাজার,11.2
+72,A-330 No.,Narayanganj to Diabari,8,Mohakhali,মহাখালী,15.7
+72,A-330 No.,Narayanganj to Diabari,9,Kakoli,কাকলী,17.4
+72,A-330 No.,Narayanganj to Diabari,10,ECB Chattar,ইসিবি চত্বর,21.5
+72,A-330 No.,Narayanganj to Diabari,11,Purbi,পুরবী,24.5
+72,A-330 No.,Narayanganj to Diabari,12,Mirpur-12,মিরপুর-১২,25.5
+72,A-330 No.,Narayanganj to Diabari,13,Mirpur-2,মিরপুর-২,29.0
+72,A-330 No.,Narayanganj to Diabari,14,Mirpur-1,মিরপুর-১,30.3
+72,A-330 No.,Narayanganj to Diabari,15,Diabari,দিয়াবাড়ী,31.8
+73,A-331 No.,Nandan Park to Signboard,0,Nandan Park,নন্দন পার্ক,0.0
+73,A-331 No.,Nandan Park to Signboard,1,EPZ,ইপিজেড,9.6
+73,A-331 No.,Nandan Park to Signboard,2,Nabinagar,নবীনগর,14.1
+73,A-331 No.,Nandan Park to Signboard,3,Savar,সাভার,22.2
+73,A-331 No.,Nandan Park to Signboard,4,Hemayetpur,হেমায়েতপুর,28.3
+73,A-331 No.,Nandan Park to Signboard,5,Gabtoli,গাবতলী,35.9
+73,A-331 No.,Nandan Park to Signboard,6,Shyamoli,শ্যামলী,39.1
+73,A-331 No.,Nandan Park to Signboard,7,Asad Gate,আসাদগেট,40.7
+73,A-331 No.,Nandan Park to Signboard,8,Farmgate,ফার্মগেট,42.7
+73,A-331 No.,Nandan Park to Signboard,9,Banglamotor,বাংলামটর,44.7
+73,A-331 No.,Nandan Park to Signboard,10,Shahbag,শাহবাগ,45.7
+73,A-331 No.,Nandan Park to Signboard,11,Press Club,প্রেসক্লাব,47.5
+73,A-331 No.,Nandan Park to Signboard,12,Paltan,পল্টন,48.0
+73,A-331 No.,Nandan Park to Signboard,13,GPO,জিপিও,48.5
+73,A-331 No.,Nandan Park to Signboard,14,Motijheel,মতিঝিল,50.3
+73,A-331 No.,Nandan Park to Signboard,15,Tikatuli,টিকাটুলি,51.4
+73,A-331 No.,Nandan Park to Signboard,16,Sayedabad,সায়েদাবাদ,52.6
+73,A-331 No.,Nandan Park to Signboard,17,Jatrabari,যাত্রাবাড়ী,53.6
+73,A-331 No.,Nandan Park to Signboard,18,Shanir Akhra,শনির আখড়া,55.2
+73,A-331 No.,Nandan Park to Signboard,19,Signboard,সাইনবোর্ড,58.6
+74,A-333 No.,Mirpur-14 to Nandan Park,0,Mirpur-14,মিরপুর-১৪,0.0
+74,A-333 No.,Mirpur-14 to Nandan Park,1,Mirpur-10,মিরপুর-১০,2.1
+74,A-333 No.,Mirpur-14 to Nandan Park,2,Mirpur-1,মিরপুর-১,4.0
+74,A-333 No.,Mirpur-14 to Nandan Park,3,Dhaur,ধউর,17.3
+74,A-333 No.,Mirpur-14 to Nandan Park,4,Ashulia,আশুলিয়া,20.5
+74,A-333 No.,Mirpur-14 to Nandan Park,5,Fantasy,ফ্যান্টাসী,27.0
+74,A-333 No.,Mirpur-14 to Nandan Park,6,EPZ,ইপিজেড,30.8
+74,A-333 No.,Mirpur-14 to Nandan Park,7,Nandan Park,নন্দনপার্ক,39.8
+75,A-341 No.,Azimpur to Dhaur,0,Azimpur,আজিমপুর,0.0
+75,A-341 No.,Azimpur to Dhaur,1,New Market,নিউমার্কেট,0.7
+75,A-341 No.,Azimpur to Dhaur,2,Kalabagan,কলাবাগান,2.8
+75,A-341 No.,Azimpur to Dhaur,3,Khamarbari,খামারবাড়ী,5.7
+75,A-341 No.,Azimpur to Dhaur,4,Banani,বনানী,9.9
+75,A-341 No.,Azimpur to Dhaur,5,Airport,এয়ারপোর্ট,18.6
+75,A-341 No.,Azimpur to Dhaur,6,Uttara,উত্তরা,21.6
+75,A-341 No.,Azimpur to Dhaur,7,Dhaur,ধউর,27.3
+76,A-344 No.,Zoo to Ekuria,0,Zoo,চিড়িয়াখানা,0.0
+76,A-344 No.,Zoo to Ekuria,1,Mirpur-2,মিরপুর-২,2.8
+76,A-344 No.,Zoo to Ekuria,2,Mirpur-10,মিরপুর-১০,3.4
+76,A-344 No.,Zoo to Ekuria,3,Kazipara,কাজীপাড়া,4.8
+76,A-344 No.,Zoo to Ekuria,4,Sheorapara,শেওড়াপাড়া,5.5
+76,A-344 No.,Zoo to Ekuria,5,Agargaon,আগারগাঁও,7.2
+76,A-344 No.,Zoo to Ekuria,6,Farmgate,ফার্মগেট,10.1
+76,A-344 No.,Zoo to Ekuria,7,Banglamotor,বাংলামটর,11.7
+76,A-344 No.,Zoo to Ekuria,8,Magbazar,মগবাজার,12.7
+76,A-344 No.,Zoo to Ekuria,9,Mouchak,মৌচাক,13.8
+76,A-344 No.,Zoo to Ekuria,10,Kamalapur,কমলাপুর,16.5
+76,A-344 No.,Zoo to Ekuria,11,Motijheel,মতিঝিল,17.5
+76,A-344 No.,Zoo to Ekuria,12,Sayedabad,সায়েদাবাদ,19.2
+76,A-344 No.,Zoo to Ekuria,13,Jatrabari,যাত্রাবাড়ী,20.2
+76,A-344 No.,Zoo to Ekuria,14,Postgola Bridge,পোস্তগোলা ব্রীজ,22.2
+76,A-344 No.,Zoo to Ekuria,15,Ekuria,ইকুরিয়া,23.7
+77,A-346 No.,Kamarpara to Notre Dame College,0,Kamar Para,কামার পাড়া,0.0
+77,A-346 No.,Kamarpara to Notre Dame College,1,Abdullahpur,আব্দুল্লাহপুর,2.2
+77,A-346 No.,Kamarpara to Notre Dame College,2,Airport,এয়ারপোর্ট,5.7
+77,A-346 No.,Kamarpara to Notre Dame College,3,Kakoli,কাকলী,12.2
+77,A-346 No.,Kamarpara to Notre Dame College,4,Mohakhali,মহাখালী,13.7
+77,A-346 No.,Kamarpara to Notre Dame College,5,Magbazar,মগবাজার,18.9
+77,A-346 No.,Kamarpara to Notre Dame College,6,Kakrail,কাকরাইল,21.1
+77,A-346 No.,Kamarpara to Notre Dame College,7,Paltan,পল্টন,22.7
+77,A-346 No.,Kamarpara to Notre Dame College,8,Notre Dame College,নটরডেম কলেজ,25.0
+78,A-354 No.,Azimpur to Nandan Park,0,Azimpur,আজিমপুর,0.0
+78,A-354 No.,Azimpur to Nandan Park,1,Nilkhet,নীলক্ষেত,0.9
+78,A-354 No.,Azimpur to Nandan Park,2,Kalabagan,কলাবাগান,2.8
+78,A-354 No.,Azimpur to Nandan Park,3,Russell Square,রাসেল স্কয়ার,3.5
+78,A-354 No.,Azimpur to Nandan Park,4,Manik Mia Avenue,মানিক মিয়া এভিনিউ,5.1
+78,A-354 No.,Azimpur to Nandan Park,5,Urojahaj Junction,উড়োজাহাজ জংশন,5.8
+78,A-354 No.,Azimpur to Nandan Park,6,Banani,বনানী,10.3
+78,A-354 No.,Azimpur to Nandan Park,7,Kumitola General Hospital,কুমিটোলা জেনারেল হাসপাতাল,13.3
+78,A-354 No.,Azimpur to Nandan Park,8,Airport,এয়ারপোর্ট,18.2
+78,A-354 No.,Azimpur to Nandan Park,9,Abdullahpur,আব্দুল্লাহপুর,21.6
+78,A-354 No.,Azimpur to Nandan Park,10,Ashulia,আশুলিয়া,30.6
+78,A-354 No.,Azimpur to Nandan Park,11,Nandan Park,নন্দনপার্ক,50.5
+79,A-355 No.,Kuril Biswa Road to Azimpur,0,Kuril Biswa Road,কুড়িল বিশ্বরোড,0.0
+79,A-355 No.,Kuril Biswa Road to Azimpur,1,Notun Bazar,নতুন বাজার,3.4
+79,A-355 No.,Kuril Biswa Road to Azimpur,2,Badda Link Road,বাড্ডা লিংক রোড,5.5
+79,A-355 No.,Kuril Biswa Road to Azimpur,3,Gulshan-1,গুলশান-১,6.5
+79,A-355 No.,Kuril Biswa Road to Azimpur,4,Mohakhali,মহাখালী,8.5
+79,A-355 No.,Kuril Biswa Road to Azimpur,5,Farmgate,ফার্মগেট,11.4
+79,A-355 No.,Kuril Biswa Road to Azimpur,6,Shahbag,শাহবাগ,13.8
+79,A-355 No.,Kuril Biswa Road to Azimpur,7,Science Lab,সাইন্সল্যাব,15.3
+79,A-355 No.,Kuril Biswa Road to Azimpur,8,New Market,নিউমার্কেট,15.9
+79,A-355 No.,Kuril Biswa Road to Azimpur,9,Azimpur,আজিমপুর,17.5
+80,A-356 No.,Azimpur to Dhaur,0,Azimpur,আজিমপুর,0.0
+80,A-356 No.,Azimpur to Dhaur,1,New Market,নিউ মার্কেট,0.8
+80,A-356 No.,Azimpur to Dhaur,2,Kalabagan,কলাবাগান,2.9
+80,A-356 No.,Azimpur to Dhaur,3,Asad Gate,আসাদগেট,4.1
+80,A-356 No.,Azimpur to Dhaur,4,Shyamoli,শ্যামলী,5.6
+80,A-356 No.,Azimpur to Dhaur,5,Technical,টেকনিক্যাল,7.4
+80,A-356 No.,Azimpur to Dhaur,6,Mirpur-1,মিরপুর-১,9.4
+80,A-356 No.,Azimpur to Dhaur,7,Original Das,অরিজিনাল দশ,11.9
+80,A-356 No.,Azimpur to Dhaur,8,Mirpur-12,মিরপুর-১২,13.9
+80,A-356 No.,Azimpur to Dhaur,9,Kalshi,কালশী,15.9
+80,A-356 No.,Azimpur to Dhaur,10,Kurmitola General Hospital,কুর্মিটোলা জেনারেল হাসপাতাল,17.9
+80,A-356 No.,Azimpur to Dhaur,11,Airport,এয়ারপোর্ট,22.8
+80,A-356 No.,Azimpur to Dhaur,12,Abdullahpur,আব্দুল্লাহপুর,24.8
+80,A-356 No.,Azimpur to Dhaur,13,Kamarpara,কামারপাড়া,26.9
+80,A-356 No.,Azimpur to Dhaur,14,Dhaur,ধউর,29.9
+81,A-362 No.,Dhaur to Madanpur,0,Dhaur,ধউর,0.0
+81,A-362 No.,Dhaur to Madanpur,1,Abdullahpur,আব্দুল্লাহপুর,5.1
+81,A-362 No.,Dhaur to Madanpur,2,Airport,এয়ারপোর্ট,8.6
+81,A-362 No.,Dhaur to Madanpur,3,Kuril,কুড়িল,12.4
+81,A-362 No.,Dhaur to Madanpur,4,Badda,বাড্ডা,17.0
+81,A-362 No.,Dhaur to Madanpur,5,Rampura Bridge,রামপুরা ব্রীজ,19.0
+81,A-362 No.,Dhaur to Madanpur,6,Meradia Bazar,মেরাদিয়া বাজার,22.0
+81,A-362 No.,Dhaur to Madanpur,7,Staff Quarter,স্টাফ কোয়ার্টার,28.5
+81,A-362 No.,Dhaur to Madanpur,8,Sultana Kamal Bridge,সুলতানা কামাল ব্রীজ,30.5
+81,A-362 No.,Dhaur to Madanpur,9,Tarabo Biswa Road,তারাবো বিশ্বরোড,32.5
+81,A-362 No.,Dhaur to Madanpur,10,Kanchpur,কাঁচপুর,35.0
+81,A-362 No.,Dhaur to Madanpur,11,Madanpur,মদনপুর,38.5
+82,A-365 No.,Nabinagar to Dhaur,0,Nabinagar,নবীনগর,0.0
+82,A-365 No.,Nabinagar to Dhaur,1,Savar,সাভার,8.0
+82,A-365 No.,Nabinagar to Dhaur,2,Gabtoli,গাবতলী,21.5
+82,A-365 No.,Nabinagar to Dhaur,3,Mirpur-1,মিরপুর-১,23.5
+82,A-365 No.,Nabinagar to Dhaur,4,Ashika Morh,এশিকা মোড়,24.8
+82,A-365 No.,Nabinagar to Dhaur,5,Original-10,অরিজিনাল-১০,25.8
+82,A-365 No.,Nabinagar to Dhaur,6,Kalshi,কালশী,29.7
+82,A-365 No.,Nabinagar to Dhaur,7,Zillur Rahman Flyover,জিল্লুর রহমান ফ্লাইওভার,30.1
+82,A-365 No.,Nabinagar to Dhaur,8,Shaora Bazar,শাওড়া বাজার,32.7
+82,A-365 No.,Nabinagar to Dhaur,9,Airport,এয়ারপোর্ট,36.6
+82,A-365 No.,Nabinagar to Dhaur,10,Abdullahpur,আব্দুল্লাহপুর,40.1
+82,A-365 No.,Nabinagar to Dhaur,11,Kamarpara,কামারপাড়া,42.2
+82,A-365 No.,Nabinagar to Dhaur,12,Dhaur,ধউর,45.2
+83,A-366 No.,Basila to Dhaur,0,Basila,বসিলা,0.0
+83,A-366 No.,Basila to Dhaur,1,Asad Avenue,আসাদ এভিনিউ,3.0
+83,A-366 No.,Basila to Dhaur,2,Shyamoli,শ্যামলী,4.8
+83,A-366 No.,Basila to Dhaur,3,Kalyanpur,কল্যাণপুর,5.13
+83,A-366 No.,Basila to Dhaur,4,Technical,টেকনিক্যাল,6.05
+83,A-366 No.,Basila to Dhaur,5,Mirpur-1,মিরপুর-১,8.5
+83,A-366 No.,Basila to Dhaur,6,Mirpur-2,মিরপুর-২,9.8
+83,A-366 No.,Basila to Dhaur,7,Mirpur-10,মিরপুর-১০,10.3
+83,A-366 No.,Basila to Dhaur,8,Mirpur-11,মিরপুর-১১,11.3
+83,A-366 No.,Basila to Dhaur,9,Purbi,পূর্বী,11.8
+83,A-366 No.,Basila to Dhaur,10,Kalshi,কালশী,15.0
+83,A-366 No.,Basila to Dhaur,11,Sheora Bazar,শেওড়া বাজার,19.4
+83,A-366 No.,Basila to Dhaur,12,Airport,এয়ারপোর্ট,23.4
+83,A-366 No.,Basila to Dhaur,13,Uttara,উত্তরা,24.7
+83,A-366 No.,Basila to Dhaur,14,Abdullahpur,আব্দুল্লাহপুর,27.3
+83,A-366 No.,Basila to Dhaur,15,Dhaur,ধউর,32.4
+84,A-367 No.,Bhabantek to Nandan Park,0,Bhabantek,ভাবানটেক,0.0
+84,A-367 No.,Bhabantek to Nandan Park,1,Mirpur-14,মিরপুর-১৪,1.8
+84,A-367 No.,Bhabantek to Nandan Park,2,Mirpur-10,মিরপুর-১০,4.0
+84,A-367 No.,Bhabantek to Nandan Park,3,Mirpur-1,মিরপুর-১,5.8
+84,A-367 No.,Bhabantek to Nandan Park,4,Technical,টেকনিক্যাল,7.7
+84,A-367 No.,Bhabantek to Nandan Park,5,Gabtoli,গাবতলী,8.9
+84,A-367 No.,Bhabantek to Nandan Park,6,Hemayetpur,হেমায়েতপুর,16.1
+84,A-367 No.,Bhabantek to Nandan Park,7,Savar,সাভার,22.7
+84,A-367 No.,Bhabantek to Nandan Park,8,Nabinagar,নবীনগর,30.7
+84,A-367 No.,Bhabantek to Nandan Park,9,EPZ,ইপিজেড,35.4
+84,A-367 No.,Bhabantek to Nandan Park,10,Nandan Park,নন্দনপার্ক,44.8
+85,A-368 No.,Demra Staff Quarter to Basila,0,Demra Staff Quarter,ডেমরা স্টাফ কোয়ার্টার,0.0
+85,A-368 No.,Demra Staff Quarter to Basila,1,Meradia Bazar,মেরাদিয়া বাজার,8.0
+85,A-368 No.,Demra Staff Quarter to Basila,2,Rampura,রামপুরা,10.8
+85,A-368 No.,Demra Staff Quarter to Basila,3,Mouchak,মৌচাক,13.3
+85,A-368 No.,Demra Staff Quarter to Basila,4,Magbazar,মগবাজার,14.3
+85,A-368 No.,Demra Staff Quarter to Basila,5,Banglamotor,বাংলামটর,15.5
+85,A-368 No.,Demra Staff Quarter to Basila,6,Farmgate,ফার্মগেট,17.5
+85,A-368 No.,Demra Staff Quarter to Basila,7,Asad Gate,আসাদ গেট,19.2
+85,A-368 No.,Demra Staff Quarter to Basila,8,Mohammadpur,মোহাম্মদপুর,20.5
+85,A-368 No.,Demra Staff Quarter to Basila,9,Basila,বসিলা,23.5
+86,A-373 No.,Demra (Bridge) to Nabinagar,0,Demra Bridge,ডেমরা ব্রীজ,0.0
+86,A-373 No.,Demra (Bridge) to Nabinagar,1,Demra Staff Quarter,ডেমরা স্টাফ কোয়ার্টার,2.0
+86,A-373 No.,Demra (Bridge) to Nabinagar,2,Meradia (New Road),মেরাদিয়া (নতুন রাস্তা),8.5
+86,A-373 No.,Demra (Bridge) to Nabinagar,3,Rampura (Bonsree),রামপুরা (বনশ্রী),11.5
+86,A-373 No.,Demra (Bridge) to Nabinagar,4,Mouchak,মৌচাক,14.0
+86,A-373 No.,Demra (Bridge) to Nabinagar,5,Kakrail,কাকরাইল,14.9
+86,A-373 No.,Demra (Bridge) to Nabinagar,6,Shahbag,শাহবাগ,17.0
+86,A-373 No.,Demra (Bridge) to Nabinagar,7,Science Lab,সাইন্সল্যাব,18.2
+86,A-373 No.,Demra (Bridge) to Nabinagar,8,Asad Gate,আসাদ গেইট,22.2
+86,A-373 No.,Demra (Bridge) to Nabinagar,9,Kalyanpur,কল্যাণপুর,24.5
+86,A-373 No.,Demra (Bridge) to Nabinagar,10,Gabtoli,গাবতলী,25.4
+86,A-373 No.,Demra (Bridge) to Nabinagar,11,Savar,সাভার,38.9
+86,A-373 No.,Demra (Bridge) to Nabinagar,12,Nabinagar,নবীনগর,46.9
+87,A-377 No.,Gabtoli to Rampura,0,Gabtoli Bridge Par,গাবতলী ব্রীজ পাড়,0.0
+87,A-377 No.,Gabtoli to Rampura,1,Technical,টেকনিক্যাল,1.8
+87,A-377 No.,Gabtoli to Rampura,2,Mirpur-1,মিরপুর-১,3.6
+87,A-377 No.,Gabtoli to Rampura,3,Mirpur-2,মিরপুর-২,4.9
+87,A-377 No.,Gabtoli to Rampura,4,Mirpur-10,মিরপুর-১০,5.4
+87,A-377 No.,Gabtoli to Rampura,5,Mirpur-11,মিরপুর-১১,6.4
+87,A-377 No.,Gabtoli to Rampura,6,Purbi,পুরবী,6.9
+87,A-377 No.,Gabtoli to Rampura,7,Kalshi,কালশী,9.9
+87,A-377 No.,Gabtoli to Rampura,8,ECB Chattar,ইসিবি চত্বর,11.7
+87,A-377 No.,Gabtoli to Rampura,9,Kakoli,কাকলী,15.6
+87,A-377 No.,Gabtoli to Rampura,10,Mohakhali Amtoli,মহাখালী আমতলী,17.1
+87,A-377 No.,Gabtoli to Rampura,11,Gulshan-1,গুলশান-১,18.9
+87,A-377 No.,Gabtoli to Rampura,12,Badda Link Road/Madhy Badda,বাড্ডা লিংক রোড/মধ্য বাড্ডা,21.4
+87,A-377 No.,Gabtoli to Rampura,13,Meradia Bazar,মেরাদিয়া বাজার,26.5
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),0,Shialbari,শিয়ালবাড়ী,0.0
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),1,Original Das,অরিজিনাল দশ,2.0
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),2,Purbi,পুরবী,3.0
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),3,Kalshi Morh,কালশী মোড়,6.3
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),4,Md. Zillur Rahman Flyover,মোঃ জিল্লুর রহমান ফ্লাইওভার,9.8
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),5,Kakoli,কাকলী,11.8
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),6,Mohakhali,মহাখালী,13.6
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),7,Satrasta,সাতরাস্তা,15.8
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),8,Magbazar,মগবাজার,17.3
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),9,Malibagh,মালিবাগ,18.3
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),10,Kakrail,কাকরাইল,19.3
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),11,Fakirapool,ফকিরাপুল,20.3
+88,A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),12,Kamalapur (Pirjangi Mazar),কমলাপুর (পীরজঙ্গী মাজার),21.3
+89,A-380 No.,Signboard to Fantasy Kingdom,0,Signboard,সাইনবোর্ড,0.0
+89,A-380 No.,Signboard to Fantasy Kingdom,1,Jatrabari,যাত্রাবাড়ী,5.0
+89,A-380 No.,Signboard to Fantasy Kingdom,2,Gulistan (Hanif Flyover),গুলিস্তান (হানিফ ফ্লাইওভার),7.7
+89,A-380 No.,Signboard to Fantasy Kingdom,3,Paltan,পল্টন,8.9
+89,A-380 No.,Signboard to Fantasy Kingdom,4,Bijoy Nagar,বিজয় নগর,9.5
+89,A-380 No.,Signboard to Fantasy Kingdom,5,Kakrail,কাকরাইল,10.3
+89,A-380 No.,Signboard to Fantasy Kingdom,6,Mouchak,মৌচাক,11.4
+89,A-380 No.,Signboard to Fantasy Kingdom,7,Magbazar,মগবাজার,12.7
+89,A-380 No.,Signboard to Fantasy Kingdom,8,Satrasta,সাতরাস্তা,13.7
+89,A-380 No.,Signboard to Fantasy Kingdom,9,Mohakhali,মহাখালী,16.8
+89,A-380 No.,Signboard to Fantasy Kingdom,10,Banani,বনানী,18.8
+89,A-380 No.,Signboard to Fantasy Kingdom,11,Sheora,শেওড়া,22.1
+89,A-380 No.,Signboard to Fantasy Kingdom,12,Khilkhet,খিলক্ষেত,23.7
+89,A-380 No.,Signboard to Fantasy Kingdom,13,Airport,এয়ারপোর্ট,29.4
+89,A-380 No.,Signboard to Fantasy Kingdom,14,House Building,হাউজ বিল্ডিং,30.5
+89,A-380 No.,Signboard to Fantasy Kingdom,15,Abdullahpur,আব্দুল্লাহপুর,31.6
+89,A-380 No.,Signboard to Fantasy Kingdom,16,Kamarpara,কামারপাড়া,33.8
+89,A-380 No.,Signboard to Fantasy Kingdom,17,Fantasy Kingdom,ফ্যান্টাসী কিংডম,46.3
+90,A-381 No.,Gulistan to Bhulta (Gausia),0,Gulistan,গুলিস্তান,0.0
+90,A-381 No.,Gulistan to Bhulta (Gausia),1,Demra,ডেমরা,4.5
+90,A-381 No.,Gulistan to Bhulta (Gausia),2,Rupshi,রূপসী,13.7
+90,A-381 No.,Gulistan to Bhulta (Gausia),3,Barpa,বরপা,15.1
+90,A-381 No.,Gulistan to Bhulta (Gausia),4,Bhulta (Gausia),ভুলতা (গাউছিয়া),20.6
+91,A-386 No.,Madanpur to Nandan Park,0,Madanpur,মদনপুর,0.0
+91,A-386 No.,Madanpur to Nandan Park,1,Kanchpur,কাঁচপুর,4.0
+91,A-386 No.,Madanpur to Nandan Park,2,Demra,ডেমরা,9.0
+91,A-386 No.,Madanpur to Nandan Park,3,Meradia Bazar,মেরাদিয়া বাজার,15.6
+91,A-386 No.,Madanpur to Nandan Park,4,Bonsree,বনশ্রী,17.6
+91,A-386 No.,Madanpur to Nandan Park,5,Rampura Bridge,রামপুরা ব্রীজ,18.6
+91,A-386 No.,Madanpur to Nandan Park,6,Jamuna Future Park,যমুনা ফিউচার পার্ক,23.8
+91,A-386 No.,Madanpur to Nandan Park,7,Kuril,কুড়িল,24.8
+91,A-386 No.,Madanpur to Nandan Park,8,ECB Chattar,ইসিবি চত্বর,28.4
+91,A-386 No.,Madanpur to Nandan Park,9,Kalshi,কালশী,30.3
+91,A-386 No.,Madanpur to Nandan Park,10,Mirpur-10,মিরপুর-১০,35.2
+91,A-386 No.,Madanpur to Nandan Park,11,Mirpur-1,মিরপুর-১,37.0
+91,A-386 No.,Madanpur to Nandan Park,12,Gabtoli,গাবতলী,40.1
+91,A-386 No.,Madanpur to Nandan Park,13,Hemayetpur,হেমায়েতপুর,48.1
+91,A-386 No.,Madanpur to Nandan Park,14,Savar,সাভার,54.8
+91,A-386 No.,Madanpur to Nandan Park,15,EPZ,ইপিজেড,68.0
+91,A-386 No.,Madanpur to Nandan Park,16,Nandan Park,নন্দন পার্ক,78.6
+92,A-387 No.,Kalampur to Victoria Park,0,Kalampur,কালামপুর,0.0
+92,A-387 No.,Kalampur to Victoria Park,1,Khamrai,খামরাই,3.3
+92,A-387 No.,Kalampur to Victoria Park,2,Nabinagar,নবীনগর,11.5
+92,A-387 No.,Kalampur to Victoria Park,3,Savar,সাভার,19.5
+92,A-387 No.,Kalampur to Victoria Park,4,Hemayetpur,হেমায়েতপুর,27.5
+92,A-387 No.,Kalampur to Victoria Park,5,Gabtoli,গাবতলী,33.0
+92,A-387 No.,Kalampur to Victoria Park,6,Asad Gate,আসাদগেট,38.0
+92,A-387 No.,Kalampur to Victoria Park,7,Farmgate,ফার্মগেট,40.0
+92,A-387 No.,Kalampur to Victoria Park,8,Shahbag,শাহবাগ,43.0
+92,A-387 No.,Kalampur to Victoria Park,9,Press Club,প্রেসক্লাব,47.0
+92,A-387 No.,Kalampur to Victoria Park,10,Gulistan,গুলিস্তান,47.5
+92,A-387 No.,Kalampur to Victoria Park,11,Victoria Park,ভিক্টোরিয়া পার্ক,49.5
+93,A-406 No.,Ghater Char to Sonargaon,0,Ghater Char,ঘাটের চর,0.0
+93,A-406 No.,Ghater Char to Sonargaon,1,Basila,বসিলা,2.8
+93,A-406 No.,Ghater Char to Sonargaon,2,Mohammadpur,মোহাম্মদপুর,4.3
+93,A-406 No.,Ghater Char to Sonargaon,3,Shankar,শংকর,6.3
+93,A-406 No.,Ghater Char to Sonargaon,4,Shyamoli,শ্যামলী,6.8
+93,A-406 No.,Ghater Char to Sonargaon,5,Dhanmondi,ধানমন্ডি,7.3
+93,A-406 No.,Ghater Char to Sonargaon,6,Jigatola,জিগাতলা,8.3
+93,A-406 No.,Ghater Char to Sonargaon,7,Science Lab,সাইন্সল্যাব,10.3
+93,A-406 No.,Ghater Char to Sonargaon,8,Shahbag,শাহবাগ,11.3
+93,A-406 No.,Ghater Char to Sonargaon,9,Press Club,প্রেসক্লাব,12.3
+93,A-406 No.,Ghater Char to Sonargaon,10,Gulistan,গুলিস্তান,14.3
+93,A-406 No.,Ghater Char to Sonargaon,11,Hanif Flyover,হানিফ ফ্লাইওভার,14.8
+93,A-406 No.,Ghater Char to Sonargaon,12,Shanir Akhra,শনির আখড়া,16.3
+93,A-406 No.,Ghater Char to Sonargaon,13,Rayerbag,রায়েরবাগ,20.3
+93,A-406 No.,Ghater Char to Sonargaon,14,Kanchpur,কাঁচপুর,27.3
+93,A-406 No.,Ghater Char to Sonargaon,15,Madanpur,মদনপুর,30.3
+93,A-406 No.,Ghater Char to Sonargaon,16,Sonargaon,সোনারগাঁও,39.4
+94,A-414 No.,Uttara Diabari to Ghater Char,0,Uttara Diabari,উত্তরা দিয়াবাড়ী,0.0
+94,A-414 No.,Uttara Diabari to Ghater Char,1,House Building,হাউজ বিল্ডিং,3.0
+94,A-414 No.,Uttara Diabari to Ghater Char,2,Abdullahpur,আব্দুল্লাহপুর,4.0
+94,A-414 No.,Uttara Diabari to Ghater Char,3,Kamarpara,কামারপাড়া,6.0
+94,A-414 No.,Uttara Diabari to Ghater Char,4,Dhaur,ধউর,9.0
+94,A-414 No.,Uttara Diabari to Ghater Char,5,Diabari Morh,দিয়াবাড়ী মোড়,20.5
+94,A-414 No.,Uttara Diabari to Ghater Char,6,Mazar Road,মাজার রোড,21.3
+94,A-414 No.,Uttara Diabari to Ghater Char,7,Mirpur-1,মিরপুর-১,22.5
+94,A-414 No.,Uttara Diabari to Ghater Char,8,Technical,টেকনিক্যাল,24.5
+94,A-414 No.,Uttara Diabari to Ghater Char,9,Shyamoli,শ্যামলী,26.1
+94,A-414 No.,Uttara Diabari to Ghater Char,10,Asad Gate,আসাদগেট,26.3
+94,A-414 No.,Uttara Diabari to Ghater Char,11,Mohammadpur,মোহাম্মদপুর,27.8
+94,A-414 No.,Uttara Diabari to Ghater Char,12,Basila Bridge,বসিলা ব্রীজ,29.3
+94,A-414 No.,Uttara Diabari to Ghater Char,13,Ghater Char,ঘাটের চর,32.1
+95,A-421 No.,Signboard to Nabinagar,0,Signboard,সাইনবোর্ড,0.0
+95,A-421 No.,Signboard to Nabinagar,1,Jatrabari,যাত্রাবাড়ী,5.5
+95,A-421 No.,Signboard to Nabinagar,2,Sayedabad,সায়েদাবাদ,6.6
+95,A-421 No.,Signboard to Nabinagar,3,Mugda,মুগদা,8.3
+95,A-421 No.,Signboard to Nabinagar,4,Khilgaon Flyover,খিলগাঁও ফ্লাইওভার,9.3
+95,A-421 No.,Signboard to Nabinagar,5,Rajarbagh,রাজারবাগ,11.3
+95,A-421 No.,Signboard to Nabinagar,6,Magbazar,মগবাজার,13.3
+95,A-421 No.,Signboard to Nabinagar,7,Banglamotor,বাংলামটর,14.4
+95,A-421 No.,Signboard to Nabinagar,8,Farmgate,ফার্মগেট,15.8
+95,A-421 No.,Signboard to Nabinagar,9,Asad Gate,আসাদগেট,18.1
+95,A-421 No.,Signboard to Nabinagar,10,Kalyanpur,কল্যাণপুর,20.8
+95,A-421 No.,Signboard to Nabinagar,11,Gabtoli,গাবতলী,22.2
+95,A-421 No.,Signboard to Nabinagar,12,Savar,সাভার,36.8
+95,A-421 No.,Signboard to Nabinagar,13,Nabinagar,নবীনগর,45.5
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,0,Kamrangirchar (Beribadh),কামারঙ্গীরচর (বেড়িবাঁধ),0.0
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,1,Mohammadpur,মোহাম্মদপুর,9.2
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,2,Asad Gate,আসাদগেট,10.6
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,3,Technical,টেকনিক্যাল,14.3
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,4,Mirpur-1,মিরপুর-১,16.0
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,5,Shah Ali Mazar,শাহআলী মাজার,16.7
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,6,Diabari (Beribadh),দিয়াবাড়ী (বেড়িবাঁধ),18.4
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,7,Dhaur Morh,ধউর মোড়,31.7
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,8,Jirabo,জিরাবো,37.4
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,9,Narsinghpur,নরসিংহপুর,44.0
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,10,Kasempur,কাশেমপুর,48.0
+96,A-422 No.,Kamrangirchar (Beribadh) to Konabari,11,Konabari,কোনাবাড়ী,52.0
+97,A-424 No.,Signboard to Dhaur,0,Signboard,সাইনবোর্ড,0.0
+97,A-424 No.,Signboard to Dhaur,1,Jatrabari,যাত্রাবাড়ী,5.0
+97,A-424 No.,Signboard to Dhaur,2,Sayedabad,সায়েদাবাদ,6.0
+97,A-424 No.,Signboard to Dhaur,3,Maniknagar,মানিকনগর,7.4
+97,A-424 No.,Signboard to Dhaur,4,Basabo,বাসাবো,9.4
+97,A-424 No.,Signboard to Dhaur,5,Malibagh,মালিবাগ,11.1
+97,A-424 No.,Signboard to Dhaur,6,Rampura,রামপুরা,13.5
+97,A-424 No.,Signboard to Dhaur,7,Badda,বাড্ডা,15.3
+97,A-424 No.,Signboard to Dhaur,8,Notun Bazar,নতুন বাজার,17.4
+97,A-424 No.,Signboard to Dhaur,9,Kuril Biswa Road,কুড়িল বিশ্বরোড,20.0
+97,A-424 No.,Signboard to Dhaur,10,Khilkhet,খিলক্ষেত,21.0
+97,A-424 No.,Signboard to Dhaur,11,Airport,এয়ারপোর্ট,23.8
+97,A-424 No.,Signboard to Dhaur,12,Abdullahpur,আব্দুল্লাহপুর,27.5
+97,A-424 No.,Signboard to Dhaur,13,Kamarpara,কামারপাড়া,29.7
+97,A-424 No.,Signboard to Dhaur,14,Dhaur,ধউর,33.0
+98,A-426 No.,Kanchpur to Paturia,0,Kanchpur,কাঁচপুর,0.0
+98,A-426 No.,Kanchpur to Paturia,1,Hanif Flyover,হানিফ ফ্লাইওভার,14.0
+98,A-426 No.,Kanchpur to Paturia,2,Palashi,পলাশী,17.0
+98,A-426 No.,Kanchpur to Paturia,3,Azimpur (Dhakeswari),আজিমপুর (ঢাকেশ্বরী),17.5
+98,A-426 No.,Kanchpur to Paturia,4,Kalabagan,কলাবাগান,20.5
+98,A-426 No.,Kanchpur to Paturia,5,Shyamoli,শ্যামলী,23.5
+98,A-426 No.,Kanchpur to Paturia,6,Gabtoli,গাবতলী,26.2
+98,A-426 No.,Kanchpur to Paturia,7,Savar,সাভার,40.2
+98,A-426 No.,Kanchpur to Paturia,8,Nabinagar,নবীনগর,48.7
+98,A-426 No.,Kanchpur to Paturia,9,Islampur,ইসলামপুর,51.8
+98,A-426 No.,Kanchpur to Paturia,10,Kalampur,কালামপুর,59.3
+98,A-426 No.,Kanchpur to Paturia,11,Manikganj,মানিকগঞ্জ,77.2
+98,A-426 No.,Kanchpur to Paturia,12,Baniajuri,বানিয়াজুরি,84.3
+98,A-426 No.,Kanchpur to Paturia,13,Borongail,বরংগাইল,90.3
+98,A-426 No.,Kanchpur to Paturia,14,Utholi,উথলী,96.9
+98,A-426 No.,Kanchpur to Paturia,15,Paturia,পাটুরিয়া,104.5
+99,A-429 No.,Savar to Signboard,0,Savar,সাভার,0.0
+99,A-429 No.,Savar to Signboard,1,Hemayetpur,হেমায়েতপুর,7.0
+99,A-429 No.,Savar to Signboard,2,Gabtoli,গাবতলী,14.2
+99,A-429 No.,Savar to Signboard,3,Shyamoli,শ্যামলী,16.7
+99,A-429 No.,Savar to Signboard,4,Asad Gate,আসাদগেট,18.6
+99,A-429 No.,Savar to Signboard,5,Farmgate,ফার্মগেট,20.6
+99,A-429 No.,Savar to Signboard,6,Banglamotor,বাংলামোটর,21.9
+99,A-429 No.,Savar to Signboard,7,Shahbag,শাহবাগ,22.7
+99,A-429 No.,Savar to Signboard,8,Matsya Bhaban,মৎসভবন,23.7
+99,A-429 No.,Savar to Signboard,9,Press Club,প্রেসক্লাব,24.3
+99,A-429 No.,Savar to Signboard,10,Paltan,পল্টন,24.7
+99,A-429 No.,Savar to Signboard,11,Gulistan,গুলিস্তান,25.4
+99,A-429 No.,Savar to Signboard,12,Shanir Akhra,শনির আখড়া,30.4
+99,A-429 No.,Savar to Signboard,13,Signboard,সাইনবোর্ড,34.0
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,0,Bhawal Vita (South Keraniganj),ভাওয়াল ভিটা (দক্ষিণ কেরানীগঞ্জ),0.0
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,1,Abdullahpur (Jail),আব্দুল্লাহপুর (জেলখানা),3.9
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,2,Rajendrapur Bazar,রাজেন্দ্রপুর বাজার,4.6
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,3,Chunkutia Bazar,চুনকুটিয়া বাজার,8.8
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,4,Kadamtoli,কদমতলী,9.5
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,5,Babu Bazar,বাবু বাজার,11.2
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,6,Gulistan (Fulbaria),গুলিস্তান (ফুলবাড়িয়া),12.6
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,7,Paltan,পল্টন,13.3
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,8,Kakrail,কাকরাইল,14.1
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,9,Malibagh,মালিবাগ,15.0
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,10,Mouchak (Flyover),মৌচাক (ফ্লাইওভার),15.3
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,11,Rampura,রামপুরা,16.9
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,12,Badda,বাড্ডা,20.3
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,13,Notun Bazar,নতুন বাজার,21.4
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,14,Kuril Biswa Road,কুড়িল বিশ্বরোড,24.1
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,15,Khilkhet,খিলক্ষেত,25.9
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,16,Airport,এয়ারপোর্ট,28.6
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,17,House Building,হাউজবিল্ডিং,31.4
+100,A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,18,Diabari,দিয়াবাড়ী,35.1
+101,A-431 No.,Zoo to Khaisakhali Beribadh,0,Zoo,চিড়িয়াখানা,0.0
+101,A-431 No.,Zoo to Khaisakhali Beribadh,1,Mirpur-1,মিরপুর-১,1.8
+101,A-431 No.,Zoo to Khaisakhali Beribadh,2,Technical,টেকনিক্যাল,3.8
+101,A-431 No.,Zoo to Khaisakhali Beribadh,3,Asad Gate,আসাদগেট,7.4
+101,A-431 No.,Zoo to Khaisakhali Beribadh,4,Science Lab,সাইন্সল্যাব,9.9
+101,A-431 No.,Zoo to Khaisakhali Beribadh,5,Azimpur,আজিমপুর,12.5
+101,A-431 No.,Zoo to Khaisakhali Beribadh,6,Chankharpul,চানখারপুল,16.1
+101,A-431 No.,Zoo to Khaisakhali Beribadh,7,Fulbaria,ফুলবাড়িয়া,17.7
+101,A-431 No.,Zoo to Khaisakhali Beribadh,8,Nayabazar,নয়াবাজার,18.9
+101,A-431 No.,Zoo to Khaisakhali Beribadh,9,Babu Bazar Bridge,বাবু বাজার ব্রীজ,20.2
+101,A-431 No.,Zoo to Khaisakhali Beribadh,10,Kadamtoli,কদমতলী,21.5
+101,A-431 No.,Zoo to Khaisakhali Beribadh,11,Konakhola,কোনাখোলা,26.3
+101,A-431 No.,Zoo to Khaisakhali Beribadh,12,Ruhitpur,রুহিতপুর,30.5
+101,A-431 No.,Zoo to Khaisakhali Beribadh,13,Tankarpur,টঙ্করপুর,38.6
+101,A-431 No.,Zoo to Khaisakhali Beribadh,14,Komorgonj,কোমরগঞ্জ,51.2
+101,A-431 No.,Zoo to Khaisakhali Beribadh,15,Bandura,বান্দুরা,52.2
+101,A-431 No.,Zoo to Khaisakhali Beribadh,16,Khaisakhali Beribadh,খাইস্যাখালী বেড়িবাঁধ,53.2
+101,A-431 No.,Zoo to Khaisakhali Beribadh,17,Beribadh,বেড়িবাঁধ,53.8
+102,A-432 No.,Kuril Biswa Road to Palashi,0,Kuril Biswa Road,কুড়িল বিশ্বরোড,0.0
+102,A-432 No.,Kuril Biswa Road to Palashi,1,Notun Bazar,নতুন বাজার,3.4
+102,A-432 No.,Kuril Biswa Road to Palashi,2,Badda Link Road,বাড্ডা লিংক রোড,5.5
+102,A-432 No.,Kuril Biswa Road to Palashi,3,Gulshan-1,গুলশান-১,6.5
+102,A-432 No.,Kuril Biswa Road to Palashi,4,Mohakhali,মহাখালী,8.5
+102,A-432 No.,Kuril Biswa Road to Palashi,5,Rainbow,রেইনবো,11.3
+102,A-432 No.,Kuril Biswa Road to Palashi,6,Sonargaon,সোনারগাঁও,12.3
+102,A-432 No.,Kuril Biswa Road to Palashi,7,Russell Square,রাসেল স্কয়ার,14.0
+102,A-432 No.,Kuril Biswa Road to Palashi,8,Kalabagan,কলাবাগান,15.1
+102,A-432 No.,Kuril Biswa Road to Palashi,9,New Market,নিউমার্কেট,16.5
+102,A-432 No.,Kuril Biswa Road to Palashi,10,Palashi,পলাশী,20.0
+103,A-436 No.,Sadarghat Victoria Park to Baipail,0,Sadarghat Victoria Park,সদরঘাট ভিক্টোরিয়া পার্ক,0.0
+103,A-436 No.,Sadarghat Victoria Park to Baipail,1,Bangabandhu Avenue,বঙ্গবন্ধু এভিনিউ,2.6
+103,A-436 No.,Sadarghat Victoria Park to Baipail,2,Kakrail,কাকরাইল,4.0
+103,A-436 No.,Sadarghat Victoria Park to Baipail,3,Malibagh,মালিবাগ,4.7
+103,A-436 No.,Sadarghat Victoria Park to Baipail,4,Mouchak,মৌচাক,5.1
+103,A-436 No.,Sadarghat Victoria Park to Baipail,5,Rampura,রামপুরা,7.9
+103,A-436 No.,Sadarghat Victoria Park to Baipail,6,Kuril Biswa Road,কুড়িল বিশ্বরোড,14.0
+103,A-436 No.,Sadarghat Victoria Park to Baipail,7,Airport,এয়ারপোর্ট,18.6
+103,A-436 No.,Sadarghat Victoria Park to Baipail,8,Abdullahpur,আব্দুল্লাহপুর,22.1
+103,A-436 No.,Sadarghat Victoria Park to Baipail,9,Dhaur,ধউর,27.7
+103,A-436 No.,Sadarghat Victoria Park to Baipail,10,Jirabo,জিরাবো,33.0
+103,A-436 No.,Sadarghat Victoria Park to Baipail,11,Ashulia (Fantasy Kingdom),আশুলিয়া (ফ্যান্টাসি কিংডম),37.3
+103,A-436 No.,Sadarghat Victoria Park to Baipail,12,Baipail,বাইপাইল,39.8
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,0,Khilgaon Khidma Hospital,খিলগাঁও খিদমা হাসপাতাল,0.0
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,1,Khilgaon Rail Gate,খিলগাঁও রেলগেট,2.5
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,2,Basabo,বাসাবো,4.0
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,3,Mugda,মুগদা,4.5
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,4,Kamalapur,কমলাপুর,5.5
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,5,Motijheel,মতিঝিল,6.5
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,6,Gulistan,গুলিস্তান,7.8
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,7,Shahbag,শাহবাগ,10.4
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,8,Science Lab,সাইন্সল্যাব,11.9
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,9,Bigatla,বিগাতলা,13.1
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,10,Dhanmondi-15,ধানমন্ডী-১৫,13.7
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,11,Mohammadpur,মোহাম্মদপুর,15.7
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,12,Basila,বসিলা,17.2
+104,A-439 No.,Khilgaon Khidma Hospital to Ghater Char,13,Ghater Char,ঘাটেরচর,20.0
+105,A-441 No.,Nandan Park to Narayanganj Chasara,0,Nandan Park,নন্দনপার্ক,0.0
+105,A-441 No.,Nandan Park to Narayanganj Chasara,1,Jirani Bazar,জিরানী বাজার,4.5
+105,A-441 No.,Nandan Park to Narayanganj Chasara,2,Nabinagar,নবীনগর,14.1
+105,A-441 No.,Nandan Park to Narayanganj Chasara,3,Savar,সাভার,22.5
+105,A-441 No.,Nandan Park to Narayanganj Chasara,4,Gabtoli,গাবতলী,36.9
+105,A-441 No.,Nandan Park to Narayanganj Chasara,5,New Market,নিউমার্কেট,44.5
+105,A-441 No.,Nandan Park to Narayanganj Chasara,6,Azimpur,আজিমপুর,45.3
+105,A-441 No.,Nandan Park to Narayanganj Chasara,7,Bakshibazar,বকশিবাজার,46.7
+105,A-441 No.,Nandan Park to Narayanganj Chasara,8,Chankharpul,চানখারপুল,47.4
+105,A-441 No.,Nandan Park to Narayanganj Chasara,9,Signboard,সাইনবোর্ড,56.7
+105,A-441 No.,Nandan Park to Narayanganj Chasara,10,Narayanganj Chasara,নারায়ণগঞ্জ চাষাঢ়া,65.4
+106,A-453 No.,Nabinagar to Mawa Ghat,0,Nabinagar,নবীনগর,0.0
+106,A-453 No.,Nabinagar to Mawa Ghat,1,Savar,সাভার,8.2
+106,A-453 No.,Nabinagar to Mawa Ghat,2,Hemayetpur,হেমায়েতপুর,14.8
+106,A-453 No.,Nabinagar to Mawa Ghat,3,Gabtoli,গাবতলী,22.3
+106,A-453 No.,Nabinagar to Mawa Ghat,4,Asad Gate,আসাদগেট,27.3
+106,A-453 No.,Nabinagar to Mawa Ghat,5,Farmgate,ফার্মগেট,28.8
+106,A-453 No.,Nabinagar to Mawa Ghat,6,Shahbag,শাহবাগ,31.3
+106,A-453 No.,Nabinagar to Mawa Ghat,7,Golapshah Mazar,গোলাপশাহ মাজার,33.7
+106,A-453 No.,Nabinagar to Mawa Ghat,8,Babubazar Bridge,বাবুবাজার ব্রীজ,35.7
+106,A-453 No.,Nabinagar to Mawa Ghat,9,Bezgaon Chourasta,বেজগাঁও চৌরাস্তা,61.6
+106,A-453 No.,Nabinagar to Mawa Ghat,10,Mawa Ghat,মাওয়াঘাট,72.5
+107,A-458 No.,Mirpur-12 to Motijheel,0,Mirpur-12,মিরপুর-১২,0.0
+107,A-458 No.,Mirpur-12 to Motijheel,1,Mirpur-11,মিরপুর-১১,1.1
+107,A-458 No.,Mirpur-12 to Motijheel,2,Mirpur-10,মিরপুর-১০,2.5
+107,A-458 No.,Mirpur-12 to Motijheel,3,Kazipara,কাজীপাড়া,3.7
+107,A-458 No.,Mirpur-12 to Motijheel,4,Sheorapara,শেওড়াপাড়া,4.5
+107,A-458 No.,Mirpur-12 to Motijheel,5,Bijay Smarani,বিজয় স্মরণী,8.0
+107,A-458 No.,Mirpur-12 to Motijheel,6,Farmgate,ফার্মগেট,8.7
+107,A-458 No.,Mirpur-12 to Motijheel,7,Shahbag,শাহবাগ,10.8
+107,A-458 No.,Mirpur-12 to Motijheel,8,Press Club,প্রেসক্লাব,12.8
+107,A-458 No.,Mirpur-12 to Motijheel,9,Gulistan,গুলিস্তান,13.6
+107,A-458 No.,Mirpur-12 to Motijheel,10,Motijheel,মতিঝিল,15.3
+108,A-459,Manikdi (ECB Mor) to Azimpur,0,Manikdi (ECB Mor),মানিকদি (ইসিবি মোড়),0.0
+108,A-459,Manikdi (ECB Mor) to Azimpur,1,Kalshi,কালশী,1.1
+108,A-459,Manikdi (ECB Mor) to Azimpur,2,Mirpur-11,মিরপুর-১১,3.1
+108,A-459,Manikdi (ECB Mor) to Azimpur,3,Mirpur-10,মিরপুর-১০,4.2
+108,A-459,Manikdi (ECB Mor) to Azimpur,4,Kazipara,কাজীপাড়া,5.3
+108,A-459,Manikdi (ECB Mor) to Azimpur,5,Sheorapara,শেওড়াপাড়া,6.2
+108,A-459,Manikdi (ECB Mor) to Azimpur,6,Agargaon,আগারগাঁও,7.8
+108,A-459,Manikdi (ECB Mor) to Azimpur,7,Shishumela,শিশুমেলা,9.3
+108,A-459,Manikdi (ECB Mor) to Azimpur,8,College Gate,কলেজ গেইট,9.8
+108,A-459,Manikdi (ECB Mor) to Azimpur,9,Shukrabad,শুক্রাবাদ,11.9
+108,A-459,Manikdi (ECB Mor) to Azimpur,10,New Market,নিউমার্কেট,14.1
+108,A-459,Manikdi (ECB Mor) to Azimpur,11,Azimpur,আজিমপুর,15.3
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,0,Ghatarchor,ঘাটেরচর,0.0
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,1,Washpur,ওয়াশপুর,0.95
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,2,Basila,বসিলা,1.83
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,3,Basila CNG Stand,বসিলা সিএনজি স্ট্যান্ড,3.48
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,4,Mohammadpur (Basila Road),মোহাম্মদপুর (বসিলা রোড),3.72
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,5,Mohammadpur Bus Stand,মোহাম্মদপুর বাস স্ট্যান্ড,4.27
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,6,Town Hall,টাউন হল,4.79
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,7,Asad Gate,আসাদগেট,5.56
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,8,Farmgate,ফার্মগেট,7.4
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,9,Karwan Bazar,কারওয়ান বাজার,8.23
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,10,Banglamotor,বাংলামোটর,8.92
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,11,Shahbag,শাহবাগ,9.7
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,12,Matsya Bhaban,মৎস্য ভবন,10.52
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,13,Kakrail,কাকরাইল,11.3
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,14,Fakirapool,ফকিরাপুল,12.46
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,15,Motijheel (Notre Dame College),মতিঝিল (নটরডেম কলেজ),13.0
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,16,Motijheel (Hirjheel),মতিঝিল (হীরঝিল),13.58
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,17,Tikatuli,টিকাটুলি,14.16
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,18,Kajla,কাজলা,16.99
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,19,Konapara,কোনাপাড়া,19.89
+109,Piloting Route-1,Ghatarchor to Demra Staff Quarter,20,Demra Staff Quarter,ডেমরা স্টাফ কোয়ার্টার,22.27
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,0,Demra Staff Quarter,ডেমরা স্টাফ কোয়ার্টার,0.0
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,1,Konapara,কোনাপাড়া,2.44
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,2,Kajla,কাজলা,5.54
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,3,Jonopoth Mor,জনপথ মোড়,6.89
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,4,Washi (Belba Garden),ওয়াশী (বেলবা গার্ডেন),8.09
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,5,Motijheel (Shapla Chattar),মতিঝিল (শাপলা চত্বর),9.08
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,6,Motijheel (Notre Dame College),মতিঝিল (নটরডেম কলেজ),9.57
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,7,Fakirapool,ফকিরাপুল,10.2
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,8,Kakrail,কাকরাইল,11.07
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,9,Matsya Bhaban,মৎস্য ভবন,11.87
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,10,Shahbag,শাহবাগ,12.69
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,11,Banglamotor,বাংলামোটর,13.46
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,12,Karwan Bazar,কারওয়ান বাজার,14.11
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,13,Farmgate,ফার্মগেট,14.96
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,14,Asad Gate,আসাদগেট,16.94
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,15,Town Hall,টাউন হল,17.67
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,16,Mohammadpur Bus Stand,মোহাম্মদপুর বাস স্ট্যান্ড,18.12
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,17,Mohammadpur (Basila Road),মোহাম্মদপুর (বসিলা রোড),18.54
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,18,Basila CNG Stand,বসিলা সিএনজি স্ট্যান্ড,18.77
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,19,Basila,বসিলা,20.43
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,20,Washpur,ওয়াশপুর,21.31
+110,Piloting Route-2,Demra Staff Quarter to Ghatarchor,21,Ghatarchor,ঘাটেরচর,22.26
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,0,Ghatarchor,ঘাটেরচর,0.0
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,1,Washpur,ওয়াশপুর,0.95
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,2,Basila,বসিলা,1.83
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,3,Basila CNG Stand,বসিলা সিএনজি স্ট্যান্ড,3.48
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,4,Mohammadpur (Basila Road),মোহাম্মদপুর (বসিলা রোড),3.72
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,5,Mohammadpur Bus Stand,মোহাম্মদপুর বাস স্ট্যান্ড,4.27
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,6,Town Hall,টাউন হল,4.79
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,7,Sobhanbag,সোবহানবাগ,6.34
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,8,Kalabagan,কলাবাগান,7.27
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,9,Science Lab,সায়েন্সল্যাব,8.22
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,10,Gausia/Chandnichok,গাউসিয়া/চাঁদনীচক,9.19
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,11,Azimpur,আজিমপুর,10.15
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,12,Chankharpul,চানখারপুল,12.54
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,13,Postgola,পোস্তগোলা,17.86
+111,Piloting Route-3,Ghatarchor to Pagla Bazar,14,Pagla Bazar,পাগলাবাজার,23.51
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,0,Pagla Bazar,পাগলা বাজার,0.0
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,1,Postgola,পোস্তগোলা,5.84
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,2,Chankharpul,চানখারপুল,11.3
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,3,Azimpur,আজিমপুর,13.86
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,4,New Market,নিউমার্কেট,14.83
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,5,Science Lab,সায়েন্সল্যাব,15.86
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,6,Kalabagan,কলাবাগান,16.83
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,7,Sobhanbag,সোবহানবাগ,17.56
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,8,Town Hall,টাউন হল,19.44
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,9,Mohammadpur Bus Stand,মোহাম্মদপুর বাস স্ট্যান্ড,19.88
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,10,Mohammadpur (Basila Road),মোহাম্মদপুর (বসিলা রোড),20.11
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,11,Basila CNG Stand,বসিলা সিএনজি স্ট্যান্ড,21.77
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,12,Washpur,ওয়াশপুর,22.65
+112,Piloting Route-4,Pagla Bazar to Ghatarchor,13,Ghatarchor,ঘাটেরচর,23.6

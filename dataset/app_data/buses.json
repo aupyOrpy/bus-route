@@ -1,0 +1,7453 @@
+[
+  {
+    "code": "A-101",
+    "route_name": "Kalshi (Mirpur-12) to Kanchpur Bridge",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 2.2
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 4.7
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 6.1
+      },
+      {
+        "name": "Shewrapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 6.8
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 11.4
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 13.7
+      },
+      {
+        "name": "Palton",
+        "name_bn": "পল্টন",
+        "km": 15.6
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 16.6
+      },
+      {
+        "name": "Tikatuli",
+        "name_bn": "টিকাটুলি",
+        "km": 17.8
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়দাবাদ",
+        "km": 18.9
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 19.9
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 24.8
+      },
+      {
+        "name": "Kanchpur Bridge",
+        "name_bn": "কাঁচপুরব্রীজ",
+        "km": 28.8
+      }
+    ]
+  },
+  {
+    "code": "A-102",
+    "route_name": "Pallabi to Sadarghat",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Pallabi (Mirpur-12)",
+        "name_bn": "পল্লবী (মিরপুর-১২)",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-11 1/2",
+        "name_bn": "মিরপুর-১১ ১/২",
+        "km": 0.4
+      },
+      {
+        "name": "Baikali Hotel",
+        "name_bn": "বৈকালী হোটেল",
+        "km": 0.7
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 1.4
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.3
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 3.7
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 13.2
+      },
+      {
+        "name": "T&T",
+        "name_bn": "টিএন্ডটি",
+        "km": 14.7
+      },
+      {
+        "name": "Raysaheb Bazar",
+        "name_bn": "রায়সাহেব বাজার",
+        "km": 15.7
+      },
+      {
+        "name": "Victoria Park",
+        "name_bn": "ভিক্টোরিয়া পার্ক",
+        "km": 16.9
+      }
+    ]
+  },
+  {
+    "code": "A-103",
+    "route_name": "Pallabi (Duyaripara) to Dhakeswari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Duyaripara",
+        "name_bn": "দুয়ারীপাড়া",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 0.9
+      },
+      {
+        "name": "Mirpur Sade 11",
+        "name_bn": "মিরপুর সাড়ে ১১",
+        "km": 1.3
+      },
+      {
+        "name": "Baikali Hotel",
+        "name_bn": "বৈকালী হোটেল",
+        "km": 1.8
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 2.3
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 3.2
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 4.6
+      },
+      {
+        "name": "Shewrapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 5.3
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 7.0
+      },
+      {
+        "name": "Khanmondol",
+        "name_bn": "খানমন্ডল",
+        "km": 10.6
+      },
+      {
+        "name": "Shukrabad",
+        "name_bn": "শুক্রাবাদ",
+        "km": 11.1
+      },
+      {
+        "name": "Dhakeswari Mandir",
+        "name_bn": "ঢাকেশ্বরী মন্দির",
+        "km": 15.1
+      }
+    ]
+  },
+  {
+    "code": "A-110",
+    "route_name": "Duyaripara to Gulistan",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Duyaripara",
+        "name_bn": "দুয়ারীপাড়া",
+        "km": 0.0
+      },
+      {
+        "name": "Prashika",
+        "name_bn": "প্রশিকা",
+        "km": 2.0
+      },
+      {
+        "name": "Mirpur Thana",
+        "name_bn": "মিরপুর থানা",
+        "km": 2.4
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 3.7
+      },
+      {
+        "name": "Ansar Camp",
+        "name_bn": "আনসারক্যাম্প",
+        "km": 4.6
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 5.5
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 8.1
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সায়েন্সল্যাব",
+        "km": 11.8
+      },
+      {
+        "name": "BUET",
+        "name_bn": "বুয়েট",
+        "km": 14.9
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 16.7
+      }
+    ]
+  },
+  {
+    "code": "A-111",
+    "route_name": "Pallabi (Ceramic) to Dilkuasha [Sonali Bank]",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Pallabi (Ceramic)",
+        "name_bn": "পল্লবী (সিরামিক)",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-11 1/2",
+        "name_bn": "মিরপুর-১১ ১/২",
+        "km": 0.7
+      },
+      {
+        "name": "Baikali Hotel",
+        "name_bn": "বৈকালী হোটেল",
+        "km": 1.1
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 1.5
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.6
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 3.7
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Palton",
+        "name_bn": "পল্টন",
+        "km": 13.5
+      },
+      {
+        "name": "Stadium",
+        "name_bn": "স্টেডিয়াম",
+        "km": 13.8
+      },
+      {
+        "name": "Notre Dame College",
+        "name_bn": "নটরড্যাম কলেজ",
+        "km": 17.0
+      }
+    ]
+  },
+  {
+    "code": "A-114",
+    "route_name": "Mirpur (Zoo) to Sayedabad",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 1.8
+      },
+      {
+        "name": "Ansar Camp",
+        "name_bn": "আনসারক্যাম্প",
+        "km": 2.7
+      },
+      {
+        "name": "Darussalam",
+        "name_bn": "দারুসসালাম",
+        "km": 3.8
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 5.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 5.4
+      },
+      {
+        "name": "College Gate",
+        "name_bn": "কলেজগেট",
+        "km": 6.3
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 7.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Kawran Bazar",
+        "name_bn": "কাওরানবাজার",
+        "km": 10.0
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 11.4
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 13.1
+      },
+      {
+        "name": "Stadium",
+        "name_bn": "স্টেডিয়াম",
+        "km": 14.1
+      },
+      {
+        "name": "Intefak",
+        "name_bn": "ইন্তেফাক",
+        "km": 17.2
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 18.3
+      }
+    ]
+  },
+  {
+    "code": "A-115",
+    "route_name": "Mirpur-1 (Boishakhi Super Market) to Jatrabari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 0.0
+      },
+      {
+        "name": "Ansar Camp",
+        "name_bn": "আনসার ক্যাম্প",
+        "km": 1.0
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 2.2
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 3.2
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 3.9
+      },
+      {
+        "name": "College Gate",
+        "name_bn": "কলেজগেট",
+        "km": 4.6
+      },
+      {
+        "name": "Shukrabad",
+        "name_bn": "শুক্রাবাদ",
+        "km": 6.8
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 7.4
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সায়েন্সল্যাব",
+        "km": 8.4
+      },
+      {
+        "name": "Katabon",
+        "name_bn": "কাটাবন",
+        "km": 9.3
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 9.7
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 11.5
+      },
+      {
+        "name": "Gulistan Morh",
+        "name_bn": "গুলিস্তান মোড়",
+        "km": 12.5
+      },
+      {
+        "name": "Bangladesh Bank",
+        "name_bn": "বাংলাদেশ ব্যাংক",
+        "km": 13.8
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 17.6
+      }
+    ]
+  },
+  {
+    "code": "A-122",
+    "route_name": "Mirpur-12 (ECB Chattar) to Azimpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 0.0
+      },
+      {
+        "name": "ECB Morh",
+        "name_bn": "ইসিবি মোড়",
+        "km": 4.4
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 8.9
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 10.3
+      },
+      {
+        "name": "Shewrapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 11.0
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 12.7
+      },
+      {
+        "name": "Shishumela",
+        "name_bn": "শিশুমেলা",
+        "km": 14.0
+      },
+      {
+        "name": "College Gate",
+        "name_bn": "কলেজগেট",
+        "km": 14.5
+      },
+      {
+        "name": "Manikmia Avenue",
+        "name_bn": "মানিকমিয়া এভিনিউ",
+        "km": 15.9
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 22.0
+      }
+    ]
+  },
+  {
+    "code": "A-127",
+    "route_name": "Mirpur Mazar Road to Azimpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur Mazar Road",
+        "name_bn": "মিরপুর মাজার রোড",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 1.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 4.6
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 6.6
+      },
+      {
+        "name": "Russell Square",
+        "name_bn": "রাসেল স্কয়ার",
+        "km": 8.6
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 9.0
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সায়েন্সল্যাব",
+        "km": 10.0
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 10.6
+      },
+      {
+        "name": "Nilkhet",
+        "name_bn": "নীলক্ষেত",
+        "km": 10.8
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 12.0
+      }
+    ]
+  },
+  {
+    "code": "A-129",
+    "route_name": "Mirpur-14 to Khilgaon Taltala",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur(14)",
+        "name_bn": "মিরপুর(১৪)",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur(10)",
+        "name_bn": "মিরপুর(১০)",
+        "km": 2.1
+      },
+      {
+        "name": "Mirpur(1)",
+        "name_bn": "মিরপুর(১)",
+        "km": 3.6
+      },
+      {
+        "name": "Bangla College",
+        "name_bn": "বাংলা কলেজ",
+        "km": 5.3
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 7.4
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 8.9
+      },
+      {
+        "name": "Shukrabad",
+        "name_bn": "শুক্রাবাদ",
+        "km": 9.4
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 10.1
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 11.9
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 13.1
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 14.7
+      },
+      {
+        "name": "Shapla Chattar",
+        "name_bn": "শাপলা চত্বর",
+        "km": 17.1
+      },
+      {
+        "name": "Kamalapur",
+        "name_bn": "কমলাপুর",
+        "km": 18.1
+      },
+      {
+        "name": "Basabo",
+        "name_bn": "বাসাবো",
+        "km": 20.9
+      },
+      {
+        "name": "Khilgaon Rail Gate",
+        "name_bn": "খিলগাঁও রেলগেট",
+        "km": 23.3
+      },
+      {
+        "name": "Khilgaon Taltala",
+        "name_bn": "খিলগাঁও তালতলা",
+        "km": 25.7
+      }
+    ]
+  },
+  {
+    "code": "A-131",
+    "route_name": "Mirpur Zoo to Sadarghat",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 1.8
+      },
+      {
+        "name": "Darussalam",
+        "name_bn": "দারুসসালাম",
+        "km": 3.8
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 5.4
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 7.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 12.6
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 13.7
+      },
+      {
+        "name": "Victoria Park",
+        "name_bn": "ভিক্টোরিয়া পার্ক",
+        "km": 16.0
+      }
+    ]
+  },
+  {
+    "code": "A-132",
+    "route_name": "Baipail to Keraniganj (New Jail)",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Baipail",
+        "name_bn": "বাইপাইল",
+        "km": 0.0
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 15.5
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 17.7
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজমপুর",
+        "km": 18.4
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 20.7
+      },
+      {
+        "name": "Khilkhet",
+        "name_bn": "খিলক্ষেত",
+        "km": 23.5
+      },
+      {
+        "name": "Bishwo Road",
+        "name_bn": "বিশ্বরোড",
+        "km": 24.4
+      },
+      {
+        "name": "Staff Road",
+        "name_bn": "স্টাফরোড",
+        "km": 26.4
+      },
+      {
+        "name": "Kakoli",
+        "name_bn": "কাকলি",
+        "km": 28.4
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 30.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 33.1
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 35.5
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 37.3
+      },
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 38.8
+      },
+      {
+        "name": "Babu Bazar Bridge",
+        "name_bn": "বাবু বাজার ব্রীজ",
+        "km": 40.2
+      },
+      {
+        "name": "Keraniganj (New Jail)",
+        "name_bn": "কেরানীগঞ্জ (নতুন জেলখানা)",
+        "km": 47.5
+      }
+    ]
+  },
+  {
+    "code": "A-137",
+    "route_name": "Balughat to Sayedabad",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 0.0
+      },
+      {
+        "name": "Bangladesh Bank",
+        "name_bn": "বাংলাদেশ ব্যাংক",
+        "km": 2.3
+      },
+      {
+        "name": "UBL",
+        "name_bn": "ইউবিএল",
+        "km": 3.4
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 4.0
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 5.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 7.5
+      },
+      {
+        "name": "Balughat",
+        "name_bn": "বালুঘাট",
+        "km": 14.6
+      }
+    ]
+  },
+  {
+    "code": "A-138",
+    "route_name": "Uttara (Raniganj) to Sadarghat",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Uttara (Raniganj)",
+        "name_bn": "উত্তরা (রানীগঞ্জ)",
+        "km": 0.0
+      },
+      {
+        "name": "Natun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 11.8
+      },
+      {
+        "name": "Rampura TV Center",
+        "name_bn": "রামপুরা টিভি সেন্টার",
+        "km": 15.2
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 18.5
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 19.3
+      },
+      {
+        "name": "Bangabandhu Avenue",
+        "name_bn": "বঙ্গবন্ধু এভিনিউ",
+        "km": 21.0
+      },
+      {
+        "name": "Victoria Park",
+        "name_bn": "ভিক্টোরিয়া পার্ক",
+        "km": 23.3
+      }
+    ]
+  },
+  {
+    "code": "A-141",
+    "route_name": "Bonoshri to Mohammadpur Shia Mosque",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Bonoshri",
+        "name_bn": "বনশ্রী",
+        "km": 0.0
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 2.5
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 10.2
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 14.1
+      },
+      {
+        "name": "Shyamoli Ring Road",
+        "name_bn": "শ্যামলী রিং রোড",
+        "km": 16.7
+      },
+      {
+        "name": "Mohammadpur Shia Mosque",
+        "name_bn": "মোহাম্মদপুর শিয়া মসজিদ",
+        "km": 18.2
+      }
+    ]
+  },
+  {
+    "code": "A-142",
+    "route_name": "Pirjangi Mazar to Natun Bazar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Pirjangi Mazar",
+        "name_bn": "পীরজঙ্গী মাজার",
+        "km": 0.0
+      },
+      {
+        "name": "Kamalapur Station",
+        "name_bn": "কমলাপুর স্টেশন",
+        "km": 0.5
+      },
+      {
+        "name": "Bangladesh Bank",
+        "name_bn": "বাংলাদেশ ব্যাংক",
+        "km": 1.5
+      },
+      {
+        "name": "Stadium",
+        "name_bn": "স্টেডিয়াম",
+        "km": 2.8
+      },
+      {
+        "name": "Palton",
+        "name_bn": "পল্টন",
+        "km": 3.5
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 5.0
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 5.9
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 7.2
+      },
+      {
+        "name": "Bangla Motor",
+        "name_bn": "বাংলা মোটর",
+        "km": 8.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.7
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 12.6
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 14.5
+      },
+      {
+        "name": "Gulshan-2",
+        "name_bn": "গুলশান-২",
+        "km": 16.1
+      },
+      {
+        "name": "Natun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 16.7
+      }
+    ]
+  },
+  {
+    "code": "A-154",
+    "route_name": "Mirpur-14 to Signboard",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 2.0
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 4.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 5.8
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 7.3
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 8.5
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সায়েন্সল্যাব",
+        "km": 10.3
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 11.5
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 12.6
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 13.7
+      },
+      {
+        "name": "Motijheel (Shapla Chattar)",
+        "name_bn": "মতিঝিল (শাপলা চত্বর)",
+        "km": 14.7
+      },
+      {
+        "name": "Kamalapur",
+        "name_bn": "কমলাপুর",
+        "km": 15.7
+      },
+      {
+        "name": "Tikatapara",
+        "name_bn": "টিকটাপাড়া",
+        "km": 16.7
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 18.7
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 19.7
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 20.7
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 26.5
+      }
+    ]
+  },
+  {
+    "code": "A-157",
+    "route_name": "Bonoshri to Mohammadpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Bonoshri",
+        "name_bn": "বনশ্রী",
+        "km": 0.0
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 5.8
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 6.7
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 8.8
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 10.0
+      },
+      {
+        "name": "Jigatola",
+        "name_bn": "জিগাতলা",
+        "km": 11.1
+      },
+      {
+        "name": "Mohammadpur (Asad Avenue)",
+        "name_bn": "মোহাম্মদপুর (আসাদ এভিনিউ)",
+        "km": 14.0
+      }
+    ]
+  },
+  {
+    "code": "A-160",
+    "route_name": "Mohammadpur (Japan Garden City) to Postgola",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mohammadpur (Japan Garden City)",
+        "name_bn": "মোহাম্মদপুর (জাপান গার্ডেন সিটি)",
+        "km": 0.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 2.8
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 4.4
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 7.1
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 8.6
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 10.1
+      },
+      {
+        "name": "Fakirapool",
+        "name_bn": "ফকিরাপুল",
+        "km": 11.3
+      },
+      {
+        "name": "Bangladesh Bank",
+        "name_bn": "বাংলাদেশ ব্যাংক",
+        "km": 12.4
+      },
+      {
+        "name": "Dayaganj Road",
+        "name_bn": "দয়াগঞ্জ রোড",
+        "km": 13.9
+      },
+      {
+        "name": "Postgola",
+        "name_bn": "পোস্তগোলা",
+        "km": 16.2
+      }
+    ]
+  },
+  {
+    "code": "A-161",
+    "route_name": "Ghatarchar to Dhupkhola",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Ghatarchar",
+        "name_bn": "ঘাটারচর",
+        "km": 0.0
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোঃপুর",
+        "km": 6.0
+      },
+      {
+        "name": "Shankar",
+        "name_bn": "শঙ্কর",
+        "km": 6.9
+      },
+      {
+        "name": "Dhanmondi-15",
+        "name_bn": "ধানমন্ডি-১৫",
+        "km": 7.7
+      },
+      {
+        "name": "Jigatola",
+        "name_bn": "জিগাতলা",
+        "km": 8.4
+      },
+      {
+        "name": "Dhaka City College",
+        "name_bn": "ঢাকা সিটি কলেজ",
+        "km": 9.2
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 9.6
+      },
+      {
+        "name": "Dhaka College",
+        "name_bn": "ঢাকা কলেজ",
+        "km": 9.8
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউ মার্কেট",
+        "km": 10.2
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 10.9
+      },
+      {
+        "name": "Nilkhet",
+        "name_bn": "নীলক্ষেত",
+        "km": 11.9
+      },
+      {
+        "name": "Dhupkhola",
+        "name_bn": "ধোপখোলা",
+        "km": 20.5
+      }
+    ]
+  },
+  {
+    "code": "A-166",
+    "route_name": "Mohammadpur (Bus Stand) to Uttara House Building",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Town Hall",
+        "name_bn": "টাউন হল",
+        "km": 1.4
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 2.4
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 3.9
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 7.0
+      },
+      {
+        "name": "Titumir College",
+        "name_bn": "তিতুমীর কলেজ",
+        "km": 7.8
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 8.8
+      },
+      {
+        "name": "Middle Badda",
+        "name_bn": "মধ্য বাড্ডা",
+        "km": 9.7
+      },
+      {
+        "name": "Uttar Badda",
+        "name_bn": "উত্তর বাড্ডা",
+        "km": 10.9
+      },
+      {
+        "name": "Natun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 11.1
+      },
+      {
+        "name": "Bashundhara",
+        "name_bn": "বসুন্ধরা",
+        "km": 13.0
+      },
+      {
+        "name": "Norda",
+        "name_bn": "নর্দা",
+        "km": 13.6
+      },
+      {
+        "name": "Kuril Bishwa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 14.1
+      },
+      {
+        "name": "Khilkhet",
+        "name_bn": "খিলক্ষেত",
+        "km": 14.6
+      },
+      {
+        "name": "New Airport",
+        "name_bn": "নিউ এয়ারপোর্ট",
+        "km": 17.2
+      },
+      {
+        "name": "Rajlaxmi",
+        "name_bn": "রাজলক্ষ্মী",
+        "km": 18.7
+      },
+      {
+        "name": "House Building",
+        "name_bn": "হাউজ বিল্ডিং",
+        "km": 20.5
+      }
+    ]
+  },
+  {
+    "code": "A-173",
+    "route_name": "Babu Bazar Bridge to Dhowr Bridge",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Babu Bazar Bridge",
+        "name_bn": "বাবু বাজার ব্রীজ",
+        "km": 0.0
+      },
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 3.0
+      },
+      {
+        "name": "Palton",
+        "name_bn": "পল্টন",
+        "km": 4.0
+      },
+      {
+        "name": "Rajmoni",
+        "name_bn": "রাজমনি",
+        "km": 5.0
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 6.2
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 6.6
+      },
+      {
+        "name": "Abul Hotel",
+        "name_bn": "আবুল হোটেল",
+        "km": 7.6
+      },
+      {
+        "name": "TV Center",
+        "name_bn": "টিভি সেন্টার",
+        "km": 8.6
+      },
+      {
+        "name": "Middle Badda",
+        "name_bn": "মধ্য বাড্ডা",
+        "km": 10.6
+      },
+      {
+        "name": "Natun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 12.6
+      },
+      {
+        "name": "Kuril Bishwa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 15.1
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 18.7
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজমপুর",
+        "km": 21.2
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 22.2
+      },
+      {
+        "name": "Dhowr Bridge",
+        "name_bn": "ধওর ব্রীজ",
+        "km": 25.2
+      }
+    ]
+  },
+  {
+    "code": "A-181",
+    "route_name": "Savar to Badda Natun Bazar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 0.0
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 6.7
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 14.3
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 15.3
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 23.0
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 25.6
+      },
+      {
+        "name": "Natun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 27.8
+      }
+    ]
+  },
+  {
+    "code": "A-182",
+    "route_name": "Mirpur-14 to Chandra",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-14",
+        "name_bn": "মিরপুর-১৪",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.3
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 4.2
+      },
+      {
+        "name": "Priyangan Gate",
+        "name_bn": "প্রিয়ঙ্গন গেট",
+        "km": 4.8
+      },
+      {
+        "name": "Eastern Housing",
+        "name_bn": "ইস্টার্ন হাউজিং",
+        "km": 9.0
+      },
+      {
+        "name": "Dhowr",
+        "name_bn": "ধওর",
+        "km": 17.5
+      },
+      {
+        "name": "Zirab",
+        "name_bn": "জিরাব",
+        "km": 23.0
+      },
+      {
+        "name": "Fantasy",
+        "name_bn": "ফ্যান্টাসী",
+        "km": 27.2
+      },
+      {
+        "name": "Baipail",
+        "name_bn": "বাইপাইল",
+        "km": 29.5
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 31.0
+      },
+      {
+        "name": "Zirani",
+        "name_bn": "জিরানী",
+        "km": 36.0
+      },
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দনপার্ক",
+        "km": 40.0
+      },
+      {
+        "name": "Chandra",
+        "name_bn": "চন্দ্রা",
+        "km": 42.5
+      }
+    ]
+  },
+  {
+    "code": "A-190",
+    "route_name": "Savar EPZ to Narayanganj Link Road",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 0.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 25.9
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 28.3
+      },
+      {
+        "name": "College Gate",
+        "name_bn": "কলেজগেট",
+        "km": 29.6
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 32.4
+      },
+      {
+        "name": "Bangladesh Bank",
+        "name_bn": "বাংলাদেশ ব্যাংক",
+        "km": 38.0
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 40.0
+      },
+      {
+        "name": "Link Road",
+        "name_bn": "লিংক রোড",
+        "km": 46.2
+      }
+    ]
+  },
+  {
+    "code": "A-192",
+    "route_name": "Savar EPZ to Narayanganj Link Road",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 0.0
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 12.8
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 25.9
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 28.3
+      },
+      {
+        "name": "College Gate",
+        "name_bn": "কলেজগেট",
+        "km": 29.6
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 32.4
+      },
+      {
+        "name": "Bangla Motor",
+        "name_bn": "বাংলামটর",
+        "km": 34.0
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 35.3
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 36.3
+      },
+      {
+        "name": "Basabo",
+        "name_bn": "বাসাবো",
+        "km": 38.7
+      },
+      {
+        "name": "Jonopoth",
+        "name_bn": "জনপথ",
+        "km": 41.7
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 42.3
+      },
+      {
+        "name": "Narayanganj Link Road",
+        "name_bn": "নারাংগঞ্জ লিংক রোড",
+        "km": 47.5
+      }
+    ]
+  },
+  {
+    "code": "A-202",
+    "route_name": "Savar to Amulia Staff Quarter",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 0.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 13.8
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 16.9
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 18.8
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 26.3
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 28.7
+      },
+      {
+        "name": "Bonoshri",
+        "name_bn": "বনশ্রী",
+        "km": 35.0
+      },
+      {
+        "name": "Amulia Staff Quarter",
+        "name_bn": "আমুলিয়া স্টাফ কোয়ার্টার",
+        "km": 43.0
+      }
+    ]
+  },
+  {
+    "code": "A-207",
+    "route_name": "Tongi (Cherag Ali) to Dhakeshwari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 0.0
+      },
+      {
+        "name": "Azampur",
+        "name_bn": "আজমপুর",
+        "km": 7.4
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 19.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 21.5
+      },
+      {
+        "name": "Manik Mia",
+        "name_bn": "মানিক মিয়া",
+        "km": 23.3
+      },
+      {
+        "name": "City College",
+        "name_bn": "সিটি কলেজ",
+        "km": 25.4
+      },
+      {
+        "name": "Nilkhet",
+        "name_bn": "নীলক্ষেত",
+        "km": 26.5
+      },
+      {
+        "name": "Dhakeshwari Etimkhana",
+        "name_bn": "ঢাকেশ্বরী এতিমখানা",
+        "km": 28.0
+      }
+    ]
+  },
+  {
+    "code": "A-219",
+    "route_name": "Fulbaria to Kapasia",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 0.0
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 4.2
+      },
+      {
+        "name": "Nabisco",
+        "name_bn": "নাবিস্কো",
+        "km": 8.4
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 9.4
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 11.1
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 19.8
+      },
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 25.0
+      },
+      {
+        "name": "Gazipur Crossroad",
+        "name_bn": "গাজীপুর চৌরাস্তা",
+        "km": 36.5
+      },
+      {
+        "name": "Rajendrapur",
+        "name_bn": "রাজেন্দ্রপুর",
+        "km": 48.6
+      },
+      {
+        "name": "Rajendrapur Bazar",
+        "name_bn": "রাজেন্দ্রপুর বাজার",
+        "km": 54.0
+      },
+      {
+        "name": "Rajabari",
+        "name_bn": "রাজাবাড়ী",
+        "km": 58.8
+      },
+      {
+        "name": "Kapasia",
+        "name_bn": "কাপাসিয়া",
+        "km": 66.0
+      }
+    ]
+  },
+  {
+    "code": "A-220",
+    "route_name": "Fulbaria to Sreepur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 0.0
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 4.2
+      },
+      {
+        "name": "Nabisco",
+        "name_bn": "নাবিস্কো",
+        "km": 8.4
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 9.4
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 11.1
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 19.8
+      },
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 25.0
+      },
+      {
+        "name": "Gazipur Crossroad",
+        "name_bn": "গাজীপুর চৌরাস্তা",
+        "km": 36.5
+      },
+      {
+        "name": "Rajendrapur Crossroad",
+        "name_bn": "রাজেন্দ্রপুর চৌরাস্তা",
+        "km": 48.6
+      },
+      {
+        "name": "Hota Para",
+        "name_bn": "হোতা পাড়া",
+        "km": 52.3
+      },
+      {
+        "name": "Bagher Bazar",
+        "name_bn": "বাঘের বাজার",
+        "km": 57.3
+      },
+      {
+        "name": "Manda Crossroad",
+        "name_bn": "মান্ডা চৌরাস্তা",
+        "km": 60.3
+      },
+      {
+        "name": "Sreepur",
+        "name_bn": "শ্রীপুর",
+        "km": 70.6
+      },
+      {
+        "name": "Bomi",
+        "name_bn": "বমী",
+        "km": 77.5
+      }
+    ]
+  },
+  {
+    "code": "A-222",
+    "route_name": "Fulbaria to Gazipur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 0.0
+      },
+      {
+        "name": "Kazlail",
+        "name_bn": "কাজলাইল",
+        "km": 2.0
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 4.2
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 9.4
+      },
+      {
+        "name": "Kajli",
+        "name_bn": "কাজলি",
+        "km": 11.1
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 19.8
+      },
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 25.0
+      },
+      {
+        "name": "Gazipur Crossroad",
+        "name_bn": "গাজীপুর চৌরাস্তা",
+        "km": 36.5
+      },
+      {
+        "name": "Gazipur",
+        "name_bn": "গাজীপুর",
+        "km": 41.5
+      }
+    ]
+  },
+  {
+    "code": "A-224",
+    "route_name": "Fulbaria to Paturia",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 0.0
+      },
+      {
+        "name": "High Court",
+        "name_bn": "হাইকোর্ট",
+        "km": 0.7
+      },
+      {
+        "name": "Matsya Bhaban",
+        "name_bn": "মৎসভবন",
+        "km": 1.2
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 3.4
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 4.9
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 6.7
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 8.3
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 11.3
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 12.3
+      },
+      {
+        "name": "Manikganj",
+        "name_bn": "মানিকগঞ্জ",
+        "km": 65.0
+      },
+      {
+        "name": "Paturia",
+        "name_bn": "পাটুরিয়া",
+        "km": 92.3
+      }
+    ]
+  },
+  {
+    "code": "A-225",
+    "route_name": "Sayedabad to Gazipur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 0.0
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 4.0
+      },
+      {
+        "name": "Satrasta",
+        "name_bn": "সাতরাস্তা",
+        "km": 8.0
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 12.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 20.0
+      },
+      {
+        "name": "Tongi Bazar",
+        "name_bn": "টঙ্গীবাজার",
+        "km": 24.0
+      },
+      {
+        "name": "Cherag Ali",
+        "name_bn": "চেরাগআলী",
+        "km": 27.0
+      },
+      {
+        "name": "Board Bazar",
+        "name_bn": "বোর্ড বাজার",
+        "km": 31.0
+      },
+      {
+        "name": "Chourasta",
+        "name_bn": "চৌরাস্তা",
+        "km": 37.0
+      },
+      {
+        "name": "Gazipur",
+        "name_bn": "গাজীপুর",
+        "km": 42.0
+      }
+    ]
+  },
+  {
+    "code": "A-228",
+    "route_name": "Sayedabad to Narayanganj",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 1.0
+      },
+      {
+        "name": "Jurain",
+        "name_bn": "জুরাইন",
+        "km": 3.0
+      },
+      {
+        "name": "Postgola",
+        "name_bn": "পোস্তগোলা",
+        "km": 3.5
+      },
+      {
+        "name": "Narayanganj",
+        "name_bn": "নারায়ণগঞ্জ",
+        "km": 15.8
+      }
+    ]
+  },
+  {
+    "code": "A-234",
+    "route_name": "Madanganj to Azimpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Madanganj",
+        "name_bn": "মদনগঞ্জ",
+        "km": 0.0
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 25.9
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 27.9
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 28.9
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 30.6
+      },
+      {
+        "name": "Nilkhet",
+        "name_bn": "নীলক্ষেত",
+        "km": 32.5
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 33.1
+      }
+    ]
+  },
+  {
+    "code": "A-236",
+    "route_name": "Sayedabad to Narayanganj",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 0.8
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনিরআখড়া",
+        "km": 2.6
+      },
+      {
+        "name": "Rayerbag",
+        "name_bn": "রায়েরবাগ",
+        "km": 3.5
+      },
+      {
+        "name": "Link Road",
+        "name_bn": "লিংক রোড",
+        "km": 6.0
+      },
+      {
+        "name": "Narayanganj",
+        "name_bn": "নারায়ণগঞ্জ",
+        "km": 16.2
+      }
+    ]
+  },
+  {
+    "code": "A-240",
+    "route_name": "Kanchpur to Tongi Bastuhara",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kanchpur",
+        "name_bn": "কাঁচপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 9.0
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 14.9
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 20.8
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 27.3
+      },
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 31.4
+      },
+      {
+        "name": "Tongi Bastuhara",
+        "name_bn": "টঙ্গী বাস্তহারা",
+        "km": 36.0
+      }
+    ]
+  },
+  {
+    "code": "A-243",
+    "route_name": "Dhaleswar to Tongi (Bastuhara)",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Dhaleswar",
+        "name_bn": "ধলেশ্বর",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 4.5
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 10.6
+      },
+      {
+        "name": "Progati Sarani",
+        "name_bn": "প্রগতি সরণী",
+        "km": 15.9
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 26.6
+      },
+      {
+        "name": "Tongi (Bastuhara)",
+        "name_bn": "টঙ্গী (বাস্তহারা)",
+        "km": 31.7
+      }
+    ]
+  },
+  {
+    "code": "A-245",
+    "route_name": "Madanpur to Abdullahpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Madanpur",
+        "name_bn": "মদনপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 16.1
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 18.7
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 19.9
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 23.4
+      },
+      {
+        "name": "Kajli",
+        "name_bn": "কাজলী",
+        "km": 25.2
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 36.5
+      }
+    ]
+  },
+  {
+    "code": "A-249",
+    "route_name": "Fulbaria to Khasiakhali Beribadh",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 0.0
+      },
+      {
+        "name": "Nayabazar",
+        "name_bn": "নয়াবাজার",
+        "km": 1.4
+      },
+      {
+        "name": "Jinjira",
+        "name_bn": "জিঞ্জিরা",
+        "km": 4.0
+      },
+      {
+        "name": "Koshailya Bazar",
+        "name_bn": "কোশাইল্যা বাজার",
+        "km": 8.6
+      },
+      {
+        "name": "Ramer Kanda",
+        "name_bn": "রামের কান্দা",
+        "km": 12.5
+      },
+      {
+        "name": "Sayedpur",
+        "name_bn": "সৈয়দপুর",
+        "km": 16.0
+      },
+      {
+        "name": "Kharshur",
+        "name_bn": "খারশুর",
+        "km": 23.5
+      },
+      {
+        "name": "Tikarpur",
+        "name_bn": "টিকরপুর",
+        "km": 28.0
+      },
+      {
+        "name": "Apla Bazar",
+        "name_bn": "আপলা বাজার",
+        "km": 29.2
+      },
+      {
+        "name": "Bangonagar",
+        "name_bn": "বঙ্গনগর",
+        "km": 33.3
+      },
+      {
+        "name": "Shurganj",
+        "name_bn": "শুরগঞ্জ",
+        "km": 34.8
+      },
+      {
+        "name": "Bagmara",
+        "name_bn": "বাগমারা",
+        "km": 35.2
+      },
+      {
+        "name": "Nawabganj",
+        "name_bn": "নবাবগঞ্জ",
+        "km": 36.1
+      },
+      {
+        "name": "Majhir Kanda",
+        "name_bn": "মাঝির কান্দা",
+        "km": 39.4
+      },
+      {
+        "name": "Bandura",
+        "name_bn": "বান্দুরা",
+        "km": 42.0
+      },
+      {
+        "name": "Baruakhali",
+        "name_bn": "বারুয়াখালী",
+        "km": 47.8
+      },
+      {
+        "name": "Khasiakhali Beribadh",
+        "name_bn": "খাসিয়াখালী বেড়িবাঁধ",
+        "km": 52.5
+      }
+    ]
+  },
+  {
+    "code": "A-252",
+    "route_name": "Bhulta to Science Lab",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Bhulta",
+        "name_bn": "ভুলতা",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 21.1
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 24.2
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 26.9
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 30.4
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 31.3
+      }
+    ]
+  },
+  {
+    "code": "A-256",
+    "route_name": "Chancharpul to Meghna Ghat",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Chancharpul",
+        "name_bn": "চাঁনখারপুল",
+        "km": 0.0
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 2.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 5.4
+      },
+      {
+        "name": "Kanchpur",
+        "name_bn": "কাঁচপুর",
+        "km": 14.8
+      },
+      {
+        "name": "Madanpur",
+        "name_bn": "মদনপুর",
+        "km": 18.0
+      },
+      {
+        "name": "Sonargaon Mogra Para",
+        "name_bn": "সোনারগাঁও মোগড়া পাড়া",
+        "km": 25.8
+      },
+      {
+        "name": "Meghna Ghat",
+        "name_bn": "মেঘনা ঘাট",
+        "km": 29.3
+      }
+    ]
+  },
+  {
+    "code": "A-257",
+    "route_name": "Kanchpur Bridge to Board Bazar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kanchpur Bridge",
+        "name_bn": "কাঁচপুর ব্রীজ",
+        "km": 0.0
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 13.4
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 16.4
+      },
+      {
+        "name": "Progati Sarani",
+        "name_bn": "প্রগতি সরণী",
+        "km": 22.4
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 29.5
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 33.1
+      },
+      {
+        "name": "Board Bazar",
+        "name_bn": "বোর্ড বাজার",
+        "km": 40.9
+      }
+    ]
+  },
+  {
+    "code": "A-259",
+    "route_name": "Palashi to Meghnaghat",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Palashi",
+        "name_bn": "পলাশী",
+        "km": 0.0
+      },
+      {
+        "name": "Eden College",
+        "name_bn": "ইডেন কলেজ",
+        "km": 0.9
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 3.4
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 6.1
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 9.4
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনিরআখড়া",
+        "km": 11.0
+      },
+      {
+        "name": "Meghnaghat",
+        "name_bn": "মেঘনাঘাট",
+        "km": 33.4
+      }
+    ]
+  },
+  {
+    "code": "A-260",
+    "route_name": "Fulbaria Path Hospital to Dhamrai",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়ীয়া",
+        "km": 0.0
+      },
+      {
+        "name": "Chancharpul",
+        "name_bn": "চানখারপুল",
+        "km": 1.5
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 5.1
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 8.0
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 11.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 12.0
+      },
+      {
+        "name": "Dhamrai",
+        "name_bn": "ধামরাই",
+        "km": 42.0
+      }
+    ]
+  },
+  {
+    "code": "A-264",
+    "route_name": "Mirpur (Zoo) to Keraniganj",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur (Zoo)",
+        "name_bn": "মিরপুর (চিড়িয়াখানা)",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 1.8
+      },
+      {
+        "name": "Ansar Camp",
+        "name_bn": "আনসারক্যাম্প",
+        "km": 2.7
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Golapshah Mazar (Fulbaria)",
+        "name_bn": "গোলাপশাহ মাজার (ফুলবাড়ীয়া)",
+        "km": 14.2
+      },
+      {
+        "name": "Nayabazar (No. 2 Buriganga Bridge)",
+        "name_bn": "নয়াবাজার (২নং বুড়িগঙ্গা সেতু)",
+        "km": 15.7
+      },
+      {
+        "name": "Keraniganj",
+        "name_bn": "কেরানীগঞ্জ",
+        "km": 17.2
+      }
+    ]
+  },
+  {
+    "code": "A-265",
+    "route_name": "Jagannath University to Chandra",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Jagannath University",
+        "name_bn": "জগন্নাথ বিশ্ববিদ্যালয়",
+        "km": 0.0
+      },
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 2.0
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 3.2
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 4.5
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 7.0
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 11.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 20.0
+      },
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 27.0
+      },
+      {
+        "name": "Gazipur",
+        "name_bn": "গাজীপুর",
+        "km": 38.0
+      },
+      {
+        "name": "Konabari",
+        "name_bn": "কোনাবাড়ী",
+        "km": 45.0
+      },
+      {
+        "name": "Safipur",
+        "name_bn": "সফিপুর",
+        "km": 51.0
+      },
+      {
+        "name": "Chandra",
+        "name_bn": "চন্দ্রা",
+        "km": 55.3
+      }
+    ]
+  },
+  {
+    "code": "A-266",
+    "route_name": "Jagannath University to Chandra",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Jagannath University",
+        "name_bn": "জগন্নাথ বিশ্ববিদ্যালয়",
+        "km": 0.0
+      },
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 2.0
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 3.2
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 4.5
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 7.0
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 11.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 20.0
+      },
+      {
+        "name": "Tongi",
+        "name_bn": "টঙ্গী",
+        "km": 27.0
+      },
+      {
+        "name": "Gazipur",
+        "name_bn": "গাজীপুর",
+        "km": 38.0
+      },
+      {
+        "name": "Konabari",
+        "name_bn": "কোনাবাড়ী",
+        "km": 45.0
+      },
+      {
+        "name": "Safipur",
+        "name_bn": "সফিপুর",
+        "km": 51.0
+      },
+      {
+        "name": "Chandra",
+        "name_bn": "চন্দ্রা",
+        "km": 55.3
+      }
+    ]
+  },
+  {
+    "code": "A-270",
+    "route_name": "Basila to Kamarpada",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 0.0
+      },
+      {
+        "name": "Asad Avenue",
+        "name_bn": "আসাদ এভিনিউ",
+        "km": 3.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 4.8
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 5.13
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 6.05
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 8.5
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 9.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 10.3
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 11.3
+      },
+      {
+        "name": "Purabi",
+        "name_bn": "পূরবী",
+        "km": 11.8
+      },
+      {
+        "name": "Kashi",
+        "name_bn": "কাশী",
+        "km": 15.0
+      },
+      {
+        "name": "Sheora Bazar",
+        "name_bn": "শেওড়া বাজার",
+        "km": 19.4
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 23.4
+      },
+      {
+        "name": "Jasimuddin",
+        "name_bn": "জসমউদ্দিন",
+        "km": 24.6
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 27.1
+      },
+      {
+        "name": "Kamarpada",
+        "name_bn": "কামারপাড়া",
+        "km": 29.2
+      }
+    ]
+  },
+  {
+    "code": "A-271",
+    "route_name": "Gabtoli to Gazipur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Gabtoli Bridge Par",
+        "name_bn": "গাবতলী ব্রীজ পাড়",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 2.0
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 3.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 4.8
+      },
+      {
+        "name": "Kalshir Mor",
+        "name_bn": "কালশীর মোড়",
+        "km": 9.5
+      },
+      {
+        "name": "Khilkhet",
+        "name_bn": "খিলক্ষেত",
+        "km": 15.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 18.0
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 21.7
+      },
+      {
+        "name": "Gazipur",
+        "name_bn": "গাজীপুর",
+        "km": 36.7
+      }
+    ]
+  },
+  {
+    "code": "A-273",
+    "route_name": "Gabtoli to Rampura",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Gabtoli Bridge Par",
+        "name_bn": "গাবতলী ব্রীজ পাড়",
+        "km": 0.0
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 1.8
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 3.6
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 4.9
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 5.4
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 6.4
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পুরবী",
+        "km": 6.9
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 9.9
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 11.7
+      },
+      {
+        "name": "Kakoli",
+        "name_bn": "কাকলী",
+        "km": 15.6
+      },
+      {
+        "name": "Mohakhali Amtoli",
+        "name_bn": "মহাখালী আমতলী",
+        "km": 17.1
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 18.9
+      },
+      {
+        "name": "Badda Link Road/Madhy Badda",
+        "name_bn": "বাড্ডা লিংক রোড/মধ্য বাড্ডা",
+        "km": 21.4
+      },
+      {
+        "name": "Meradia Bazar",
+        "name_bn": "মেরাদিয়া বাজার",
+        "km": 26.5
+      }
+    ]
+  },
+  {
+    "code": "A-278",
+    "route_name": "Mirpur-1 (Sony Cinema Hall) to Beraid",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 1.3
+      },
+      {
+        "name": "Kochukshet",
+        "name_bn": "কচুক্ষেত",
+        "km": 6.0
+      },
+      {
+        "name": "Sainik Club",
+        "name_bn": "সৈনিক ক্লাব",
+        "km": 7.2
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 8.0
+      },
+      {
+        "name": "Mohakhali Amtali",
+        "name_bn": "মহাখালী আমতলী",
+        "km": 10.5
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 12.2
+      },
+      {
+        "name": "Badda Link Road",
+        "name_bn": "বাড্ডা লিংক রোড",
+        "km": 13.7
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 15.0
+      },
+      {
+        "name": "Beraid",
+        "name_bn": "বেরাইদ",
+        "km": 21.0
+      }
+    ]
+  },
+  {
+    "code": "A-280",
+    "route_name": "Mirpur DOHS to Motijheel",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur DOHS",
+        "name_bn": "মিরপুর ডিওএইচ এস",
+        "km": 0.0
+      },
+      {
+        "name": "Kalashi Mor",
+        "name_bn": "কালাশি মোড়",
+        "km": 3.0
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 4.0
+      },
+      {
+        "name": "Cantonment Signal Gate",
+        "name_bn": "ক্যান্টনমেন্ট সিগন্যাল গেট",
+        "km": 6.0
+      },
+      {
+        "name": "Work Shop",
+        "name_bn": "ওয়ার্ক সপ",
+        "km": 8.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 12.0
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 14.3
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 17.1
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 18.9
+      }
+    ]
+  },
+  {
+    "code": "A-285",
+    "route_name": "Zoo to Keraniganj (New Jail)",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 1.8
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 2.7
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 5.4
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 7.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 12.6
+      },
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 14.2
+      },
+      {
+        "name": "Ati Bazar",
+        "name_bn": "আতি বাজার",
+        "km": 15.7
+      },
+      {
+        "name": "Babu Bazar Bridge",
+        "name_bn": "বাবু বাজার ব্রীজ",
+        "km": 16.9
+      },
+      {
+        "name": "Chun Kutia",
+        "name_bn": "চুন কুটিয়া",
+        "km": 18.0
+      },
+      {
+        "name": "Keraniganj (New Jail)",
+        "name_bn": "কেরানীগঞ্জ (নতুন জেল খানা)",
+        "km": 21.0
+      }
+    ]
+  },
+  {
+    "code": "A-288",
+    "route_name": "Mirpur-12 to Narayanganj",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 1.5
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.5
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 4.5
+      },
+      {
+        "name": "Sheorapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 5.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.0
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 11.3
+      },
+      {
+        "name": "GPO",
+        "name_bn": "জিপিও",
+        "km": 14.5
+      },
+      {
+        "name": "Mayor Mohammad Hanif Flyover",
+        "name_bn": "মেয়র মোহাম্মদ হানিফ ফ্লাইওভার",
+        "km": 16.0
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 22.0
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 25.3
+      },
+      {
+        "name": "Chasara Bus Stand",
+        "name_bn": "চাষাঢ়া বাসস্ট্যান্ড",
+        "km": 33.2
+      },
+      {
+        "name": "Narayanganj",
+        "name_bn": "নারায়ণগঞ্জ",
+        "km": 35.0
+      }
+    ]
+  },
+  {
+    "code": "A-292",
+    "route_name": "Mohammadpur Shia Mosque to Nobinagar (Savar)",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mohammadpur Shia Mosque",
+        "name_bn": "মোহাম্মদপুর শিয়া মসজিদ",
+        "km": 0.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 1.5
+      },
+      {
+        "name": "Shishumela",
+        "name_bn": "শিশুমেলা",
+        "km": 2.0
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 4.1
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 8.0
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 9.8
+      },
+      {
+        "name": "Airport",
+        "name_bn": "বিমানবন্দর",
+        "km": 17.3
+      },
+      {
+        "name": "Uttara",
+        "name_bn": "উত্তরা",
+        "km": 19.5
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 20.8
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 25.2
+      },
+      {
+        "name": "Ashulia",
+        "name_bn": "আশুলিয়া",
+        "km": 28.4
+      },
+      {
+        "name": "Nobinagar (Savar)",
+        "name_bn": "নবীনগর (সাভার)",
+        "km": 40.0
+      }
+    ]
+  },
+  {
+    "code": "A-294",
+    "route_name": "Japan Garden City to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Japan Garden City",
+        "name_bn": "জাপান গার্ডেন সিটি",
+        "km": 0.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 1.5
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 4.1
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 8.0
+      },
+      {
+        "name": "Kajli",
+        "name_bn": "কাজলী",
+        "km": 9.8
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 17.3
+      },
+      {
+        "name": "Uttara",
+        "name_bn": "উত্তরা",
+        "km": 19.5
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 25.2
+      }
+    ]
+  },
+  {
+    "code": "A-295",
+    "route_name": "Mirpur-12 to Mawa",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 3.0
+      },
+      {
+        "name": "Bijoy Smriti",
+        "name_bn": "বিজয় স্মরণী",
+        "km": 9.4
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 9.9
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 15.0
+      },
+      {
+        "name": "Babu Bazar Bridge",
+        "name_bn": "বাবু বাজার ব্রীজ",
+        "km": 18.0
+      },
+      {
+        "name": "Mawa Ferryghat",
+        "name_bn": "মাওয়া ফেরীঘাট",
+        "km": 53.0
+      }
+    ]
+  },
+  {
+    "code": "A-299",
+    "route_name": "Ati Bazar to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Ati Bazar",
+        "name_bn": "আটিবাজার",
+        "km": 0.0
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 5.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 8.0
+      },
+      {
+        "name": "Kajli",
+        "name_bn": "কাজলী",
+        "km": 13.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 20.0
+      },
+      {
+        "name": "Uttara",
+        "name_bn": "উত্তরা",
+        "km": 23.0
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 29.0
+      }
+    ]
+  },
+  {
+    "code": "A-301",
+    "route_name": "Japan Garden City to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Japan Garden City",
+        "name_bn": "জাপান গার্ডেন সিটি",
+        "km": 0.0
+      },
+      {
+        "name": "Shyamoli Ring Road",
+        "name_bn": "শ্যামলী রিং রোড",
+        "km": 1.5
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 3.5
+      },
+      {
+        "name": "Sheora Para",
+        "name_bn": "শেওড়া পাড়া",
+        "km": 5.2
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 7.1
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 11.8
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 13.6
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 20.3
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 24.0
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 29.5
+      }
+    ]
+  },
+  {
+    "code": "A-302",
+    "route_name": "Bonsree (Meradia) to Savar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Bonsree (Meradia)",
+        "name_bn": "বনশ্রী (মেরাদিয়া)",
+        "km": 0.0
+      },
+      {
+        "name": "Rampura Bridge",
+        "name_bn": "রামপুরা ব্রীজ",
+        "km": 1.0
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 3.5
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 5.3
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 9.2
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 11.2
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 11.7
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 13.2
+      },
+      {
+        "name": "Amin Bazar",
+        "name_bn": "আমিন বাজার",
+        "km": 14.7
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 26.7
+      }
+    ]
+  },
+  {
+    "code": "A-304",
+    "route_name": "Basila to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Basila",
+        "name_bn": "বছিলা",
+        "km": 0.0
+      },
+      {
+        "name": "Asad Avenue",
+        "name_bn": "আসাদ এভিনিউ",
+        "km": 3.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 4.8
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 5.13
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 6.05
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 8.5
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 9.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 10.3
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 11.3
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পূর্বী",
+        "km": 11.8
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 15.0
+      },
+      {
+        "name": "Sheora Bazar",
+        "name_bn": "শেওড়া বাজার",
+        "km": 19.4
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 23.4
+      },
+      {
+        "name": "Jasim Uddin",
+        "name_bn": "জসীমউদ্দিন",
+        "km": 24.6
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 27.1
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 29.2
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 32.2
+      }
+    ]
+  },
+  {
+    "code": "A-307",
+    "route_name": "Mirpur-14 to EPZ",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-14",
+        "name_bn": "মিরপুর-১৪",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.1
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 3.6
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 4.6
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 6.6
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 20.1
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 28.1
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 32.7
+      }
+    ]
+  },
+  {
+    "code": "A-309",
+    "route_name": "Sadarghat to EPZ",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Sadarghat",
+        "name_bn": "সদরঘাট",
+        "km": 0.0
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 2.5
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 3.5
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 5.8
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 7.1
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 9.6
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 15.0
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 28.5
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 37.0
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 41.7
+      }
+    ]
+  },
+  {
+    "code": "A-310",
+    "route_name": "Mirpur Rupnagar to Sayedabad",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur Rupnagar",
+        "name_bn": "মিরপুর রূপনগর",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 1.2
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 2.6
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 3.5
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 4.9
+      },
+      {
+        "name": "Sheorapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 5.5
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 10.2
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 14.7
+      },
+      {
+        "name": "Daily Bangla",
+        "name_bn": "দৈনিক বাংলা",
+        "km": 15.5
+      },
+      {
+        "name": "Shapla Chattar",
+        "name_bn": "শাপলা চত্বর",
+        "km": 16.4
+      },
+      {
+        "name": "Arambagh",
+        "name_bn": "আরামবাগ",
+        "km": 17.1
+      },
+      {
+        "name": "Kamalapur",
+        "name_bn": "কমলাপুর",
+        "km": 17.6
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 19.9
+      }
+    ]
+  },
+  {
+    "code": "A-314",
+    "route_name": "Hemayetpur to Demra Staff Quarter",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 7.2
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 8.7
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 10.5
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 11.8
+      },
+      {
+        "name": "Mirpur-6",
+        "name_bn": "মিরপুর-৬",
+        "km": 13.1
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 14.6
+      },
+      {
+        "name": "Kalshi Morh",
+        "name_bn": "কালশিমোড়",
+        "km": 18.3
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 20.1
+      },
+      {
+        "name": "Kuril Biswa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 22.8
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 29.8
+      },
+      {
+        "name": "Bonsree",
+        "name_bn": "বনশ্রী",
+        "km": 30.8
+      },
+      {
+        "name": "Meradia Bazar",
+        "name_bn": "মেরাদিয়া বাজার",
+        "km": 32.8
+      },
+      {
+        "name": "Staff Quarter",
+        "name_bn": "স্টাফ কোয়ার্টার",
+        "km": 38.8
+      }
+    ]
+  },
+  {
+    "code": "A-317",
+    "route_name": "Diabari to Postgola",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Diabari Chourasta",
+        "name_bn": "দিয়াবাড়ী চৌরাস্তা",
+        "km": 0.0
+      },
+      {
+        "name": "Mast Plaza",
+        "name_bn": "মাস্ট প্লাজা",
+        "km": 2.5
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 4.5
+      },
+      {
+        "name": "Kuril Flyover",
+        "name_bn": "কুড়িল ফ্লাইওভার",
+        "km": 8.5
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 12.1
+      },
+      {
+        "name": "Badda",
+        "name_bn": "বাড্ডা",
+        "km": 14.6
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 16.7
+      },
+      {
+        "name": "Khilgaon Flyover",
+        "name_bn": "খিলগাঁও ফ্লাইওভার",
+        "km": 20.7
+      },
+      {
+        "name": "T&T Para",
+        "name_bn": "টিটিপাড়া",
+        "km": 22.4
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 23.4
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 24.8
+      },
+      {
+        "name": "Postgola",
+        "name_bn": "পোস্তগোলা",
+        "km": 27.3
+      }
+    ]
+  },
+  {
+    "code": "A-319",
+    "route_name": "Mirpur-12 to Kanchpur Bridge",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 0.0
+      },
+      {
+        "name": "Kalapani",
+        "name_bn": "কালাপানি",
+        "km": 1.0
+      },
+      {
+        "name": "Bangabandhu College",
+        "name_bn": "বঙ্গবন্ধু কলেজ",
+        "km": 1.6
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 4.6
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 5.6
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 7.1
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 12.4
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 17.4
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 20.4
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 21.3
+      },
+      {
+        "name": "Kanchpur Bridge",
+        "name_bn": "কাঁচপুর ব্রীজ",
+        "km": 30.7
+      }
+    ]
+  },
+  {
+    "code": "A-320",
+    "route_name": "Zoo to Jatrabari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Soni Cinema Hall",
+        "name_bn": "সনি সিনেমা হল",
+        "km": 1.5
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 2.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 3.3
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 4.3
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পূর্বী",
+        "km": 4.8
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 6.3
+      },
+      {
+        "name": "Md. Zillur Rahman Flyover",
+        "name_bn": "মোঃ জিল্লুর রহমান ফ্লাইওভার",
+        "km": 7.3
+      },
+      {
+        "name": "Kuril Flyover",
+        "name_bn": "কুড়িল ফ্লাইওভার",
+        "km": 10.8
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 13.3
+      },
+      {
+        "name": "Badda",
+        "name_bn": "বাড্ডা",
+        "km": 15.5
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 17.4
+      },
+      {
+        "name": "Malibagh Choudhurypara",
+        "name_bn": "মালিবাগ চৌধুরীপাড়া",
+        "km": 18.2
+      },
+      {
+        "name": "Mugda",
+        "name_bn": "মুগদা",
+        "km": 22.2
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 24.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 25.0
+      }
+    ]
+  },
+  {
+    "code": "A-327",
+    "route_name": "Mirpur-14 to Motijheel",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-14",
+        "name_bn": "মিরপুর-১৪",
+        "km": 0.0
+      },
+      {
+        "name": "Kochukhet",
+        "name_bn": "কচুক্ষেত",
+        "km": 1.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 6.5
+      },
+      {
+        "name": "Kawran Bazar",
+        "name_bn": "কাওরান বাজার",
+        "km": 7.5
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 8.5
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 11.3
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 13.5
+      }
+    ]
+  },
+  {
+    "code": "A-329",
+    "route_name": "Basila to Signboard",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 0.0
+      },
+      {
+        "name": "Mohammadpur Town Hall",
+        "name_bn": "মোহাম্মদপুর টাউন হল",
+        "km": 1.8
+      },
+      {
+        "name": "Shia Masjid",
+        "name_bn": "শিয়া মসজিদ",
+        "km": 2.5
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 3.8
+      },
+      {
+        "name": "Manik Mia",
+        "name_bn": "মানিক মিয়া",
+        "km": 5.5
+      },
+      {
+        "name": "Shukrabad",
+        "name_bn": "শুক্রাবাদ",
+        "km": 6.5
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউ মার্কেট",
+        "km": 8.6
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 9.4
+      },
+      {
+        "name": "Chankharpul",
+        "name_bn": "চানখারপুল",
+        "km": 11.1
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 17.1
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 20.8
+      }
+    ]
+  },
+  {
+    "code": "A-330",
+    "route_name": "Narayanganj to Diabari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Narayanganj",
+        "name_bn": "নারায়ণগঞ্জ",
+        "km": 0.0
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 3.4
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 4.0
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 5.0
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 7.0
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 8.7
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 10.2
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 11.2
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 15.7
+      },
+      {
+        "name": "Kakoli",
+        "name_bn": "কাকলী",
+        "km": 17.4
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 21.5
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পুরবী",
+        "km": 24.5
+      },
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 25.5
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 29.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 30.3
+      },
+      {
+        "name": "Diabari",
+        "name_bn": "দিয়াবাড়ী",
+        "km": 31.8
+      }
+    ]
+  },
+  {
+    "code": "A-331",
+    "route_name": "Nandan Park to Signboard",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দন পার্ক",
+        "km": 0.0
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 9.6
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 14.1
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 22.2
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 28.3
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 35.9
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 39.1
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 40.7
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 42.7
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামটর",
+        "km": 44.7
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 45.7
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 47.5
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 48.0
+      },
+      {
+        "name": "GPO",
+        "name_bn": "জিপিও",
+        "km": 48.5
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 50.3
+      },
+      {
+        "name": "Tikatuli",
+        "name_bn": "টিকাটুলি",
+        "km": 51.4
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 52.6
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 53.6
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 55.2
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 58.6
+      }
+    ]
+  },
+  {
+    "code": "A-333",
+    "route_name": "Mirpur-14 to Nandan Park",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-14",
+        "name_bn": "মিরপুর-১৪",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.1
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 4.0
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 17.3
+      },
+      {
+        "name": "Ashulia",
+        "name_bn": "আশুলিয়া",
+        "km": 20.5
+      },
+      {
+        "name": "Fantasy",
+        "name_bn": "ফ্যান্টাসী",
+        "km": 27.0
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 30.8
+      },
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দনপার্ক",
+        "km": 39.8
+      }
+    ]
+  },
+  {
+    "code": "A-341",
+    "route_name": "Azimpur to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 0.0
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 0.7
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 2.8
+      },
+      {
+        "name": "Khamarbari",
+        "name_bn": "খামারবাড়ী",
+        "km": 5.7
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 9.9
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 18.6
+      },
+      {
+        "name": "Uttara",
+        "name_bn": "উত্তরা",
+        "km": 21.6
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 27.3
+      }
+    ]
+  },
+  {
+    "code": "A-344",
+    "route_name": "Zoo to Ekuria",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 2.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 3.4
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 4.8
+      },
+      {
+        "name": "Sheorapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 5.5
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 7.2
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 10.1
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামটর",
+        "km": 11.7
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 12.7
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 13.8
+      },
+      {
+        "name": "Kamalapur",
+        "name_bn": "কমলাপুর",
+        "km": 16.5
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 17.5
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 19.2
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 20.2
+      },
+      {
+        "name": "Postgola Bridge",
+        "name_bn": "পোস্তগোলা ব্রীজ",
+        "km": 22.2
+      },
+      {
+        "name": "Ekuria",
+        "name_bn": "ইকুরিয়া",
+        "km": 23.7
+      }
+    ]
+  },
+  {
+    "code": "A-346",
+    "route_name": "Kamarpara to Notre Dame College",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kamar Para",
+        "name_bn": "কামার পাড়া",
+        "km": 0.0
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 2.2
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 5.7
+      },
+      {
+        "name": "Kakoli",
+        "name_bn": "কাকলী",
+        "km": 12.2
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 13.7
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 18.9
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 21.1
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 22.7
+      },
+      {
+        "name": "Notre Dame College",
+        "name_bn": "নটরডেম কলেজ",
+        "km": 25.0
+      }
+    ]
+  },
+  {
+    "code": "A-354",
+    "route_name": "Azimpur to Nandan Park",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Nilkhet",
+        "name_bn": "নীলক্ষেত",
+        "km": 0.9
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 2.8
+      },
+      {
+        "name": "Russell Square",
+        "name_bn": "রাসেল স্কয়ার",
+        "km": 3.5
+      },
+      {
+        "name": "Manik Mia Avenue",
+        "name_bn": "মানিক মিয়া এভিনিউ",
+        "km": 5.1
+      },
+      {
+        "name": "Urojahaj Junction",
+        "name_bn": "উড়োজাহাজ জংশন",
+        "km": 5.8
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 10.3
+      },
+      {
+        "name": "Kumitola General Hospital",
+        "name_bn": "কুমিটোলা জেনারেল হাসপাতাল",
+        "km": 13.3
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 18.2
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 21.6
+      },
+      {
+        "name": "Ashulia",
+        "name_bn": "আশুলিয়া",
+        "km": 30.6
+      },
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দনপার্ক",
+        "km": 50.5
+      }
+    ]
+  },
+  {
+    "code": "A-355",
+    "route_name": "Kuril Biswa Road to Azimpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kuril Biswa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 0.0
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 3.4
+      },
+      {
+        "name": "Badda Link Road",
+        "name_bn": "বাড্ডা লিংক রোড",
+        "km": 5.5
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 6.5
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 8.5
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 11.4
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 13.8
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 15.3
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 15.9
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 17.5
+      }
+    ]
+  },
+  {
+    "code": "A-356",
+    "route_name": "Azimpur to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 0.0
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউ মার্কেট",
+        "km": 0.8
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 2.9
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 4.1
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 5.6
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 7.4
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 9.4
+      },
+      {
+        "name": "Original Das",
+        "name_bn": "অরিজিনাল দশ",
+        "km": 11.9
+      },
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 13.9
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 15.9
+      },
+      {
+        "name": "Kurmitola General Hospital",
+        "name_bn": "কুর্মিটোলা জেনারেল হাসপাতাল",
+        "km": 17.9
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 22.8
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 24.8
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 26.9
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 29.9
+      }
+    ]
+  },
+  {
+    "code": "A-362",
+    "route_name": "Dhaur to Madanpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 0.0
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 5.1
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 8.6
+      },
+      {
+        "name": "Kuril",
+        "name_bn": "কুড়িল",
+        "km": 12.4
+      },
+      {
+        "name": "Badda",
+        "name_bn": "বাড্ডা",
+        "km": 17.0
+      },
+      {
+        "name": "Rampura Bridge",
+        "name_bn": "রামপুরা ব্রীজ",
+        "km": 19.0
+      },
+      {
+        "name": "Meradia Bazar",
+        "name_bn": "মেরাদিয়া বাজার",
+        "km": 22.0
+      },
+      {
+        "name": "Staff Quarter",
+        "name_bn": "স্টাফ কোয়ার্টার",
+        "km": 28.5
+      },
+      {
+        "name": "Sultana Kamal Bridge",
+        "name_bn": "সুলতানা কামাল ব্রীজ",
+        "km": 30.5
+      },
+      {
+        "name": "Tarabo Biswa Road",
+        "name_bn": "তারাবো বিশ্বরোড",
+        "km": 32.5
+      },
+      {
+        "name": "Kanchpur",
+        "name_bn": "কাঁচপুর",
+        "km": 35.0
+      },
+      {
+        "name": "Madanpur",
+        "name_bn": "মদনপুর",
+        "km": 38.5
+      }
+    ]
+  },
+  {
+    "code": "A-365",
+    "route_name": "Nabinagar to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 0.0
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 8.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 21.5
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 23.5
+      },
+      {
+        "name": "Ashika Morh",
+        "name_bn": "এশিকা মোড়",
+        "km": 24.8
+      },
+      {
+        "name": "Original-10",
+        "name_bn": "অরিজিনাল-১০",
+        "km": 25.8
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 29.7
+      },
+      {
+        "name": "Zillur Rahman Flyover",
+        "name_bn": "জিল্লুর রহমান ফ্লাইওভার",
+        "km": 30.1
+      },
+      {
+        "name": "Shaora Bazar",
+        "name_bn": "শাওড়া বাজার",
+        "km": 32.7
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 36.6
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 40.1
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 42.2
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 45.2
+      }
+    ]
+  },
+  {
+    "code": "A-366",
+    "route_name": "Basila to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 0.0
+      },
+      {
+        "name": "Asad Avenue",
+        "name_bn": "আসাদ এভিনিউ",
+        "km": 3.0
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 4.8
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 5.13
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 6.05
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 8.5
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 9.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 10.3
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 11.3
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পূর্বী",
+        "km": 11.8
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 15.0
+      },
+      {
+        "name": "Sheora Bazar",
+        "name_bn": "শেওড়া বাজার",
+        "km": 19.4
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 23.4
+      },
+      {
+        "name": "Uttara",
+        "name_bn": "উত্তরা",
+        "km": 24.7
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 27.3
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 32.4
+      }
+    ]
+  },
+  {
+    "code": "A-367",
+    "route_name": "Bhabantek to Nandan Park",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Bhabantek",
+        "name_bn": "ভাবানটেক",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-14",
+        "name_bn": "মিরপুর-১৪",
+        "km": 1.8
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 4.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 5.8
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 7.7
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 8.9
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 16.1
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 22.7
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 30.7
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 35.4
+      },
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দনপার্ক",
+        "km": 44.8
+      }
+    ]
+  },
+  {
+    "code": "A-368",
+    "route_name": "Demra Staff Quarter to Basila",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Demra Staff Quarter",
+        "name_bn": "ডেমরা স্টাফ কোয়ার্টার",
+        "km": 0.0
+      },
+      {
+        "name": "Meradia Bazar",
+        "name_bn": "মেরাদিয়া বাজার",
+        "km": 8.0
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 10.8
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 13.3
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 14.3
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামটর",
+        "km": 15.5
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 17.5
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদ গেট",
+        "km": 19.2
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 20.5
+      },
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 23.5
+      }
+    ]
+  },
+  {
+    "code": "A-373",
+    "route_name": "Demra (Bridge) to Nabinagar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Demra Bridge",
+        "name_bn": "ডেমরা ব্রীজ",
+        "km": 0.0
+      },
+      {
+        "name": "Demra Staff Quarter",
+        "name_bn": "ডেমরা স্টাফ কোয়ার্টার",
+        "km": 2.0
+      },
+      {
+        "name": "Meradia (New Road)",
+        "name_bn": "মেরাদিয়া (নতুন রাস্তা)",
+        "km": 8.5
+      },
+      {
+        "name": "Rampura (Bonsree)",
+        "name_bn": "রামপুরা (বনশ্রী)",
+        "km": 11.5
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 14.0
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 14.9
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 17.0
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 18.2
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদ গেইট",
+        "km": 22.2
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 24.5
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 25.4
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 38.9
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 46.9
+      }
+    ]
+  },
+  {
+    "code": "A-377",
+    "route_name": "Gabtoli to Rampura",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Gabtoli Bridge Par",
+        "name_bn": "গাবতলী ব্রীজ পাড়",
+        "km": 0.0
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 1.8
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 3.6
+      },
+      {
+        "name": "Mirpur-2",
+        "name_bn": "মিরপুর-২",
+        "km": 4.9
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 5.4
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 6.4
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পুরবী",
+        "km": 6.9
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 9.9
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 11.7
+      },
+      {
+        "name": "Kakoli",
+        "name_bn": "কাকলী",
+        "km": 15.6
+      },
+      {
+        "name": "Mohakhali Amtoli",
+        "name_bn": "মহাখালী আমতলী",
+        "km": 17.1
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 18.9
+      },
+      {
+        "name": "Badda Link Road/Madhy Badda",
+        "name_bn": "বাড্ডা লিংক রোড/মধ্য বাড্ডা",
+        "km": 21.4
+      },
+      {
+        "name": "Meradia Bazar",
+        "name_bn": "মেরাদিয়া বাজার",
+        "km": 26.5
+      }
+    ]
+  },
+  {
+    "code": "A-378",
+    "route_name": "Shialbari to Kamalapur (Pirjangi Mazar)",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Shialbari",
+        "name_bn": "শিয়ালবাড়ী",
+        "km": 0.0
+      },
+      {
+        "name": "Original Das",
+        "name_bn": "অরিজিনাল দশ",
+        "km": 2.0
+      },
+      {
+        "name": "Purbi",
+        "name_bn": "পুরবী",
+        "km": 3.0
+      },
+      {
+        "name": "Kalshi Morh",
+        "name_bn": "কালশী মোড়",
+        "km": 6.3
+      },
+      {
+        "name": "Md. Zillur Rahman Flyover",
+        "name_bn": "মোঃ জিল্লুর রহমান ফ্লাইওভার",
+        "km": 9.8
+      },
+      {
+        "name": "Kakoli",
+        "name_bn": "কাকলী",
+        "km": 11.8
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 13.6
+      },
+      {
+        "name": "Satrasta",
+        "name_bn": "সাতরাস্তা",
+        "km": 15.8
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 17.3
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 18.3
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 19.3
+      },
+      {
+        "name": "Fakirapool",
+        "name_bn": "ফকিরাপুল",
+        "km": 20.3
+      },
+      {
+        "name": "Kamalapur (Pirjangi Mazar)",
+        "name_bn": "কমলাপুর (পীরজঙ্গী মাজার)",
+        "km": 21.3
+      }
+    ]
+  },
+  {
+    "code": "A-380",
+    "route_name": "Signboard to Fantasy Kingdom",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 5.0
+      },
+      {
+        "name": "Gulistan (Hanif Flyover)",
+        "name_bn": "গুলিস্তান (হানিফ ফ্লাইওভার)",
+        "km": 7.7
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 8.9
+      },
+      {
+        "name": "Bijoy Nagar",
+        "name_bn": "বিজয় নগর",
+        "km": 9.5
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 10.3
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 11.4
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 12.7
+      },
+      {
+        "name": "Satrasta",
+        "name_bn": "সাতরাস্তা",
+        "km": 13.7
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 16.8
+      },
+      {
+        "name": "Banani",
+        "name_bn": "বনানী",
+        "km": 18.8
+      },
+      {
+        "name": "Sheora",
+        "name_bn": "শেওড়া",
+        "km": 22.1
+      },
+      {
+        "name": "Khilkhet",
+        "name_bn": "খিলক্ষেত",
+        "km": 23.7
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 29.4
+      },
+      {
+        "name": "House Building",
+        "name_bn": "হাউজ বিল্ডিং",
+        "km": 30.5
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 31.6
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 33.8
+      },
+      {
+        "name": "Fantasy Kingdom",
+        "name_bn": "ফ্যান্টাসী কিংডম",
+        "km": 46.3
+      }
+    ]
+  },
+  {
+    "code": "A-381",
+    "route_name": "Gulistan to Bhulta (Gausia)",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 0.0
+      },
+      {
+        "name": "Demra",
+        "name_bn": "ডেমরা",
+        "km": 4.5
+      },
+      {
+        "name": "Rupshi",
+        "name_bn": "রূপসী",
+        "km": 13.7
+      },
+      {
+        "name": "Barpa",
+        "name_bn": "বরপা",
+        "km": 15.1
+      },
+      {
+        "name": "Bhulta (Gausia)",
+        "name_bn": "ভুলতা (গাউছিয়া)",
+        "km": 20.6
+      }
+    ]
+  },
+  {
+    "code": "A-386",
+    "route_name": "Madanpur to Nandan Park",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Madanpur",
+        "name_bn": "মদনপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Kanchpur",
+        "name_bn": "কাঁচপুর",
+        "km": 4.0
+      },
+      {
+        "name": "Demra",
+        "name_bn": "ডেমরা",
+        "km": 9.0
+      },
+      {
+        "name": "Meradia Bazar",
+        "name_bn": "মেরাদিয়া বাজার",
+        "km": 15.6
+      },
+      {
+        "name": "Bonsree",
+        "name_bn": "বনশ্রী",
+        "km": 17.6
+      },
+      {
+        "name": "Rampura Bridge",
+        "name_bn": "রামপুরা ব্রীজ",
+        "km": 18.6
+      },
+      {
+        "name": "Jamuna Future Park",
+        "name_bn": "যমুনা ফিউচার পার্ক",
+        "km": 23.8
+      },
+      {
+        "name": "Kuril",
+        "name_bn": "কুড়িল",
+        "km": 24.8
+      },
+      {
+        "name": "ECB Chattar",
+        "name_bn": "ইসিবি চত্বর",
+        "km": 28.4
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 30.3
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 35.2
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 37.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 40.1
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 48.1
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 54.8
+      },
+      {
+        "name": "EPZ",
+        "name_bn": "ইপিজেড",
+        "km": 68.0
+      },
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দন পার্ক",
+        "km": 78.6
+      }
+    ]
+  },
+  {
+    "code": "A-387",
+    "route_name": "Kalampur to Victoria Park",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kalampur",
+        "name_bn": "কালামপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Khamrai",
+        "name_bn": "খামরাই",
+        "km": 3.3
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 11.5
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 19.5
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 27.5
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 33.0
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 38.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 40.0
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 43.0
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 47.0
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 47.5
+      },
+      {
+        "name": "Victoria Park",
+        "name_bn": "ভিক্টোরিয়া পার্ক",
+        "km": 49.5
+      }
+    ]
+  },
+  {
+    "code": "A-406",
+    "route_name": "Ghater Char to Sonargaon",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Ghater Char",
+        "name_bn": "ঘাটের চর",
+        "km": 0.0
+      },
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 2.8
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 4.3
+      },
+      {
+        "name": "Shankar",
+        "name_bn": "শংকর",
+        "km": 6.3
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 6.8
+      },
+      {
+        "name": "Dhanmondi",
+        "name_bn": "ধানমন্ডি",
+        "km": 7.3
+      },
+      {
+        "name": "Jigatola",
+        "name_bn": "জিগাতলা",
+        "km": 8.3
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 10.3
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 11.3
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 12.3
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 14.3
+      },
+      {
+        "name": "Hanif Flyover",
+        "name_bn": "হানিফ ফ্লাইওভার",
+        "km": 14.8
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 16.3
+      },
+      {
+        "name": "Rayerbag",
+        "name_bn": "রায়েরবাগ",
+        "km": 20.3
+      },
+      {
+        "name": "Kanchpur",
+        "name_bn": "কাঁচপুর",
+        "km": 27.3
+      },
+      {
+        "name": "Madanpur",
+        "name_bn": "মদনপুর",
+        "km": 30.3
+      },
+      {
+        "name": "Sonargaon",
+        "name_bn": "সোনারগাঁও",
+        "km": 39.4
+      }
+    ]
+  },
+  {
+    "code": "A-414",
+    "route_name": "Uttara Diabari to Ghater Char",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Uttara Diabari",
+        "name_bn": "উত্তরা দিয়াবাড়ী",
+        "km": 0.0
+      },
+      {
+        "name": "House Building",
+        "name_bn": "হাউজ বিল্ডিং",
+        "km": 3.0
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 4.0
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 6.0
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 9.0
+      },
+      {
+        "name": "Diabari Morh",
+        "name_bn": "দিয়াবাড়ী মোড়",
+        "km": 20.5
+      },
+      {
+        "name": "Mazar Road",
+        "name_bn": "মাজার রোড",
+        "km": 21.3
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 22.5
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 24.5
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 26.1
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 26.3
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 27.8
+      },
+      {
+        "name": "Basila Bridge",
+        "name_bn": "বসিলা ব্রীজ",
+        "km": 29.3
+      },
+      {
+        "name": "Ghater Char",
+        "name_bn": "ঘাটের চর",
+        "km": 32.1
+      }
+    ]
+  },
+  {
+    "code": "A-421",
+    "route_name": "Signboard to Nabinagar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 5.5
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 6.6
+      },
+      {
+        "name": "Mugda",
+        "name_bn": "মুগদা",
+        "km": 8.3
+      },
+      {
+        "name": "Khilgaon Flyover",
+        "name_bn": "খিলগাঁও ফ্লাইওভার",
+        "km": 9.3
+      },
+      {
+        "name": "Rajarbagh",
+        "name_bn": "রাজারবাগ",
+        "km": 11.3
+      },
+      {
+        "name": "Magbazar",
+        "name_bn": "মগবাজার",
+        "km": 13.3
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামটর",
+        "km": 14.4
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 15.8
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 18.1
+      },
+      {
+        "name": "Kalyanpur",
+        "name_bn": "কল্যাণপুর",
+        "km": 20.8
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 22.2
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 36.8
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 45.5
+      }
+    ]
+  },
+  {
+    "code": "A-422",
+    "route_name": "Kamrangirchar (Beribadh) to Konabari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kamrangirchar (Beribadh)",
+        "name_bn": "কামারঙ্গীরচর (বেড়িবাঁধ)",
+        "km": 0.0
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 9.2
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 10.6
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 14.3
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 16.0
+      },
+      {
+        "name": "Shah Ali Mazar",
+        "name_bn": "শাহআলী মাজার",
+        "km": 16.7
+      },
+      {
+        "name": "Diabari (Beribadh)",
+        "name_bn": "দিয়াবাড়ী (বেড়িবাঁধ)",
+        "km": 18.4
+      },
+      {
+        "name": "Dhaur Morh",
+        "name_bn": "ধউর মোড়",
+        "km": 31.7
+      },
+      {
+        "name": "Jirabo",
+        "name_bn": "জিরাবো",
+        "km": 37.4
+      },
+      {
+        "name": "Narsinghpur",
+        "name_bn": "নরসিংহপুর",
+        "km": 44.0
+      },
+      {
+        "name": "Kasempur",
+        "name_bn": "কাশেমপুর",
+        "km": 48.0
+      },
+      {
+        "name": "Konabari",
+        "name_bn": "কোনাবাড়ী",
+        "km": 52.0
+      }
+    ]
+  },
+  {
+    "code": "A-424",
+    "route_name": "Signboard to Dhaur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 0.0
+      },
+      {
+        "name": "Jatrabari",
+        "name_bn": "যাত্রাবাড়ী",
+        "km": 5.0
+      },
+      {
+        "name": "Sayedabad",
+        "name_bn": "সায়েদাবাদ",
+        "km": 6.0
+      },
+      {
+        "name": "Maniknagar",
+        "name_bn": "মানিকনগর",
+        "km": 7.4
+      },
+      {
+        "name": "Basabo",
+        "name_bn": "বাসাবো",
+        "km": 9.4
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 11.1
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 13.5
+      },
+      {
+        "name": "Badda",
+        "name_bn": "বাড্ডা",
+        "km": 15.3
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 17.4
+      },
+      {
+        "name": "Kuril Biswa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 20.0
+      },
+      {
+        "name": "Khilkhet",
+        "name_bn": "খিলক্ষেত",
+        "km": 21.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 23.8
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 27.5
+      },
+      {
+        "name": "Kamarpara",
+        "name_bn": "কামারপাড়া",
+        "km": 29.7
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 33.0
+      }
+    ]
+  },
+  {
+    "code": "A-426",
+    "route_name": "Kanchpur to Paturia",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kanchpur",
+        "name_bn": "কাঁচপুর",
+        "km": 0.0
+      },
+      {
+        "name": "Hanif Flyover",
+        "name_bn": "হানিফ ফ্লাইওভার",
+        "km": 14.0
+      },
+      {
+        "name": "Palashi",
+        "name_bn": "পলাশী",
+        "km": 17.0
+      },
+      {
+        "name": "Azimpur (Dhakeswari)",
+        "name_bn": "আজিমপুর (ঢাকেশ্বরী)",
+        "km": 17.5
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 20.5
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 23.5
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 26.2
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 40.2
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 48.7
+      },
+      {
+        "name": "Islampur",
+        "name_bn": "ইসলামপুর",
+        "km": 51.8
+      },
+      {
+        "name": "Kalampur",
+        "name_bn": "কালামপুর",
+        "km": 59.3
+      },
+      {
+        "name": "Manikganj",
+        "name_bn": "মানিকগঞ্জ",
+        "km": 77.2
+      },
+      {
+        "name": "Baniajuri",
+        "name_bn": "বানিয়াজুরি",
+        "km": 84.3
+      },
+      {
+        "name": "Borongail",
+        "name_bn": "বরংগাইল",
+        "km": 90.3
+      },
+      {
+        "name": "Utholi",
+        "name_bn": "উথলী",
+        "km": 96.9
+      },
+      {
+        "name": "Paturia",
+        "name_bn": "পাটুরিয়া",
+        "km": 104.5
+      }
+    ]
+  },
+  {
+    "code": "A-429",
+    "route_name": "Savar to Signboard",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 0.0
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 7.0
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 14.2
+      },
+      {
+        "name": "Shyamoli",
+        "name_bn": "শ্যামলী",
+        "km": 16.7
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 18.6
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 20.6
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামোটর",
+        "km": 21.9
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 22.7
+      },
+      {
+        "name": "Matsya Bhaban",
+        "name_bn": "মৎসভবন",
+        "km": 23.7
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 24.3
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 24.7
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 25.4
+      },
+      {
+        "name": "Shanir Akhra",
+        "name_bn": "শনির আখড়া",
+        "km": 30.4
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 34.0
+      }
+    ]
+  },
+  {
+    "code": "A-430",
+    "route_name": "Bhawal Vita (South Keraniganj) to Diabari",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Bhawal Vita (South Keraniganj)",
+        "name_bn": "ভাওয়াল ভিটা (দক্ষিণ কেরানীগঞ্জ)",
+        "km": 0.0
+      },
+      {
+        "name": "Abdullahpur (Jail)",
+        "name_bn": "আব্দুল্লাহপুর (জেলখানা)",
+        "km": 3.9
+      },
+      {
+        "name": "Rajendrapur Bazar",
+        "name_bn": "রাজেন্দ্রপুর বাজার",
+        "km": 4.6
+      },
+      {
+        "name": "Chunkutia Bazar",
+        "name_bn": "চুনকুটিয়া বাজার",
+        "km": 8.8
+      },
+      {
+        "name": "Kadamtoli",
+        "name_bn": "কদমতলী",
+        "km": 9.5
+      },
+      {
+        "name": "Babu Bazar",
+        "name_bn": "বাবু বাজার",
+        "km": 11.2
+      },
+      {
+        "name": "Gulistan (Fulbaria)",
+        "name_bn": "গুলিস্তান (ফুলবাড়িয়া)",
+        "km": 12.6
+      },
+      {
+        "name": "Paltan",
+        "name_bn": "পল্টন",
+        "km": 13.3
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 14.1
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 15.0
+      },
+      {
+        "name": "Mouchak (Flyover)",
+        "name_bn": "মৌচাক (ফ্লাইওভার)",
+        "km": 15.3
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 16.9
+      },
+      {
+        "name": "Badda",
+        "name_bn": "বাড্ডা",
+        "km": 20.3
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 21.4
+      },
+      {
+        "name": "Kuril Biswa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 24.1
+      },
+      {
+        "name": "Khilkhet",
+        "name_bn": "খিলক্ষেত",
+        "km": 25.9
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 28.6
+      },
+      {
+        "name": "House Building",
+        "name_bn": "হাউজবিল্ডিং",
+        "km": 31.4
+      },
+      {
+        "name": "Diabari",
+        "name_bn": "দিয়াবাড়ী",
+        "km": 35.1
+      }
+    ]
+  },
+  {
+    "code": "A-431",
+    "route_name": "Zoo to Khaisakhali Beribadh",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Zoo",
+        "name_bn": "চিড়িয়াখানা",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-1",
+        "name_bn": "মিরপুর-১",
+        "km": 1.8
+      },
+      {
+        "name": "Technical",
+        "name_bn": "টেকনিক্যাল",
+        "km": 3.8
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 7.4
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 9.9
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 12.5
+      },
+      {
+        "name": "Chankharpul",
+        "name_bn": "চানখারপুল",
+        "km": 16.1
+      },
+      {
+        "name": "Fulbaria",
+        "name_bn": "ফুলবাড়িয়া",
+        "km": 17.7
+      },
+      {
+        "name": "Nayabazar",
+        "name_bn": "নয়াবাজার",
+        "km": 18.9
+      },
+      {
+        "name": "Babu Bazar Bridge",
+        "name_bn": "বাবু বাজার ব্রীজ",
+        "km": 20.2
+      },
+      {
+        "name": "Kadamtoli",
+        "name_bn": "কদমতলী",
+        "km": 21.5
+      },
+      {
+        "name": "Konakhola",
+        "name_bn": "কোনাখোলা",
+        "km": 26.3
+      },
+      {
+        "name": "Ruhitpur",
+        "name_bn": "রুহিতপুর",
+        "km": 30.5
+      },
+      {
+        "name": "Tankarpur",
+        "name_bn": "টঙ্করপুর",
+        "km": 38.6
+      },
+      {
+        "name": "Komorgonj",
+        "name_bn": "কোমরগঞ্জ",
+        "km": 51.2
+      },
+      {
+        "name": "Bandura",
+        "name_bn": "বান্দুরা",
+        "km": 52.2
+      },
+      {
+        "name": "Khaisakhali Beribadh",
+        "name_bn": "খাইস্যাখালী বেড়িবাঁধ",
+        "km": 53.2
+      },
+      {
+        "name": "Beribadh",
+        "name_bn": "বেড়িবাঁধ",
+        "km": 53.8
+      }
+    ]
+  },
+  {
+    "code": "A-432",
+    "route_name": "Kuril Biswa Road to Palashi",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Kuril Biswa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 0.0
+      },
+      {
+        "name": "Notun Bazar",
+        "name_bn": "নতুন বাজার",
+        "km": 3.4
+      },
+      {
+        "name": "Badda Link Road",
+        "name_bn": "বাড্ডা লিংক রোড",
+        "km": 5.5
+      },
+      {
+        "name": "Gulshan-1",
+        "name_bn": "গুলশান-১",
+        "km": 6.5
+      },
+      {
+        "name": "Mohakhali",
+        "name_bn": "মহাখালী",
+        "km": 8.5
+      },
+      {
+        "name": "Rainbow",
+        "name_bn": "রেইনবো",
+        "km": 11.3
+      },
+      {
+        "name": "Sonargaon",
+        "name_bn": "সোনারগাঁও",
+        "km": 12.3
+      },
+      {
+        "name": "Russell Square",
+        "name_bn": "রাসেল স্কয়ার",
+        "km": 14.0
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 15.1
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 16.5
+      },
+      {
+        "name": "Palashi",
+        "name_bn": "পলাশী",
+        "km": 20.0
+      }
+    ]
+  },
+  {
+    "code": "A-436",
+    "route_name": "Sadarghat Victoria Park to Baipail",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Sadarghat Victoria Park",
+        "name_bn": "সদরঘাট ভিক্টোরিয়া পার্ক",
+        "km": 0.0
+      },
+      {
+        "name": "Bangabandhu Avenue",
+        "name_bn": "বঙ্গবন্ধু এভিনিউ",
+        "km": 2.6
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 4.0
+      },
+      {
+        "name": "Malibagh",
+        "name_bn": "মালিবাগ",
+        "km": 4.7
+      },
+      {
+        "name": "Mouchak",
+        "name_bn": "মৌচাক",
+        "km": 5.1
+      },
+      {
+        "name": "Rampura",
+        "name_bn": "রামপুরা",
+        "km": 7.9
+      },
+      {
+        "name": "Kuril Biswa Road",
+        "name_bn": "কুড়িল বিশ্বরোড",
+        "km": 14.0
+      },
+      {
+        "name": "Airport",
+        "name_bn": "এয়ারপোর্ট",
+        "km": 18.6
+      },
+      {
+        "name": "Abdullahpur",
+        "name_bn": "আব্দুল্লাহপুর",
+        "km": 22.1
+      },
+      {
+        "name": "Dhaur",
+        "name_bn": "ধউর",
+        "km": 27.7
+      },
+      {
+        "name": "Jirabo",
+        "name_bn": "জিরাবো",
+        "km": 33.0
+      },
+      {
+        "name": "Ashulia (Fantasy Kingdom)",
+        "name_bn": "আশুলিয়া (ফ্যান্টাসি কিংডম)",
+        "km": 37.3
+      },
+      {
+        "name": "Baipail",
+        "name_bn": "বাইপাইল",
+        "km": 39.8
+      }
+    ]
+  },
+  {
+    "code": "A-439",
+    "route_name": "Khilgaon Khidma Hospital to Ghater Char",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Khilgaon Khidma Hospital",
+        "name_bn": "খিলগাঁও খিদমা হাসপাতাল",
+        "km": 0.0
+      },
+      {
+        "name": "Khilgaon Rail Gate",
+        "name_bn": "খিলগাঁও রেলগেট",
+        "km": 2.5
+      },
+      {
+        "name": "Basabo",
+        "name_bn": "বাসাবো",
+        "km": 4.0
+      },
+      {
+        "name": "Mugda",
+        "name_bn": "মুগদা",
+        "km": 4.5
+      },
+      {
+        "name": "Kamalapur",
+        "name_bn": "কমলাপুর",
+        "km": 5.5
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 6.5
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 7.8
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 10.4
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সাইন্সল্যাব",
+        "km": 11.9
+      },
+      {
+        "name": "Bigatla",
+        "name_bn": "বিগাতলা",
+        "km": 13.1
+      },
+      {
+        "name": "Dhanmondi-15",
+        "name_bn": "ধানমন্ডী-১৫",
+        "km": 13.7
+      },
+      {
+        "name": "Mohammadpur",
+        "name_bn": "মোহাম্মদপুর",
+        "km": 15.7
+      },
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 17.2
+      },
+      {
+        "name": "Ghater Char",
+        "name_bn": "ঘাটেরচর",
+        "km": 20.0
+      }
+    ]
+  },
+  {
+    "code": "A-441",
+    "route_name": "Nandan Park to Narayanganj Chasara",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Nandan Park",
+        "name_bn": "নন্দনপার্ক",
+        "km": 0.0
+      },
+      {
+        "name": "Jirani Bazar",
+        "name_bn": "জিরানী বাজার",
+        "km": 4.5
+      },
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 14.1
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 22.5
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 36.9
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 44.5
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 45.3
+      },
+      {
+        "name": "Bakshibazar",
+        "name_bn": "বকশিবাজার",
+        "km": 46.7
+      },
+      {
+        "name": "Chankharpul",
+        "name_bn": "চানখারপুল",
+        "km": 47.4
+      },
+      {
+        "name": "Signboard",
+        "name_bn": "সাইনবোর্ড",
+        "km": 56.7
+      },
+      {
+        "name": "Narayanganj Chasara",
+        "name_bn": "নারায়ণগঞ্জ চাষাঢ়া",
+        "km": 65.4
+      }
+    ]
+  },
+  {
+    "code": "A-453",
+    "route_name": "Nabinagar to Mawa Ghat",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Nabinagar",
+        "name_bn": "নবীনগর",
+        "km": 0.0
+      },
+      {
+        "name": "Savar",
+        "name_bn": "সাভার",
+        "km": 8.2
+      },
+      {
+        "name": "Hemayetpur",
+        "name_bn": "হেমায়েতপুর",
+        "km": 14.8
+      },
+      {
+        "name": "Gabtoli",
+        "name_bn": "গাবতলী",
+        "km": 22.3
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 27.3
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 28.8
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 31.3
+      },
+      {
+        "name": "Golapshah Mazar",
+        "name_bn": "গোলাপশাহ মাজার",
+        "km": 33.7
+      },
+      {
+        "name": "Babubazar Bridge",
+        "name_bn": "বাবুবাজার ব্রীজ",
+        "km": 35.7
+      },
+      {
+        "name": "Bezgaon Chourasta",
+        "name_bn": "বেজগাঁও চৌরাস্তা",
+        "km": 61.6
+      },
+      {
+        "name": "Mawa Ghat",
+        "name_bn": "মাওয়াঘাট",
+        "km": 72.5
+      }
+    ]
+  },
+  {
+    "code": "A-458",
+    "route_name": "Mirpur-12 to Motijheel",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Mirpur-12",
+        "name_bn": "মিরপুর-১২",
+        "km": 0.0
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 1.1
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 2.5
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 3.7
+      },
+      {
+        "name": "Sheorapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 4.5
+      },
+      {
+        "name": "Bijay Smarani",
+        "name_bn": "বিজয় স্মরণী",
+        "km": 8.0
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 8.7
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 10.8
+      },
+      {
+        "name": "Press Club",
+        "name_bn": "প্রেসক্লাব",
+        "km": 12.8
+      },
+      {
+        "name": "Gulistan",
+        "name_bn": "গুলিস্তান",
+        "km": 13.6
+      },
+      {
+        "name": "Motijheel",
+        "name_bn": "মতিঝিল",
+        "km": 15.3
+      }
+    ]
+  },
+  {
+    "code": "A-459",
+    "route_name": "Manikdi (ECB Mor) to Azimpur",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Manikdi (ECB Mor)",
+        "name_bn": "মানিকদি (ইসিবি মোড়)",
+        "km": 0.0
+      },
+      {
+        "name": "Kalshi",
+        "name_bn": "কালশী",
+        "km": 1.1
+      },
+      {
+        "name": "Mirpur-11",
+        "name_bn": "মিরপুর-১১",
+        "km": 3.1
+      },
+      {
+        "name": "Mirpur-10",
+        "name_bn": "মিরপুর-১০",
+        "km": 4.2
+      },
+      {
+        "name": "Kazipara",
+        "name_bn": "কাজীপাড়া",
+        "km": 5.3
+      },
+      {
+        "name": "Sheorapara",
+        "name_bn": "শেওড়াপাড়া",
+        "km": 6.2
+      },
+      {
+        "name": "Agargaon",
+        "name_bn": "আগারগাঁও",
+        "km": 7.8
+      },
+      {
+        "name": "Shishumela",
+        "name_bn": "শিশুমেলা",
+        "km": 9.3
+      },
+      {
+        "name": "College Gate",
+        "name_bn": "কলেজ গেইট",
+        "km": 9.8
+      },
+      {
+        "name": "Shukrabad",
+        "name_bn": "শুক্রাবাদ",
+        "km": 11.9
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 14.1
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 15.3
+      }
+    ]
+  },
+  {
+    "code": "Piloting Route-1",
+    "route_name": "Ghatarchor to Demra Staff Quarter",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Ghatarchor",
+        "name_bn": "ঘাটেরচর",
+        "km": 0.0
+      },
+      {
+        "name": "Washpur",
+        "name_bn": "ওয়াশপুর",
+        "km": 0.95
+      },
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 1.83
+      },
+      {
+        "name": "Basila CNG Stand",
+        "name_bn": "বসিলা সিএনজি স্ট্যান্ড",
+        "km": 3.48
+      },
+      {
+        "name": "Mohammadpur (Basila Road)",
+        "name_bn": "মোহাম্মদপুর (বসিলা রোড)",
+        "km": 3.72
+      },
+      {
+        "name": "Mohammadpur Bus Stand",
+        "name_bn": "মোহাম্মদপুর বাস স্ট্যান্ড",
+        "km": 4.27
+      },
+      {
+        "name": "Town Hall",
+        "name_bn": "টাউন হল",
+        "km": 4.79
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 5.56
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 7.4
+      },
+      {
+        "name": "Karwan Bazar",
+        "name_bn": "কারওয়ান বাজার",
+        "km": 8.23
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামোটর",
+        "km": 8.92
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 9.7
+      },
+      {
+        "name": "Matsya Bhaban",
+        "name_bn": "মৎস্য ভবন",
+        "km": 10.52
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 11.3
+      },
+      {
+        "name": "Fakirapool",
+        "name_bn": "ফকিরাপুল",
+        "km": 12.46
+      },
+      {
+        "name": "Motijheel (Notre Dame College)",
+        "name_bn": "মতিঝিল (নটরডেম কলেজ)",
+        "km": 13.0
+      },
+      {
+        "name": "Motijheel (Hirjheel)",
+        "name_bn": "মতিঝিল (হীরঝিল)",
+        "km": 13.58
+      },
+      {
+        "name": "Tikatuli",
+        "name_bn": "টিকাটুলি",
+        "km": 14.16
+      },
+      {
+        "name": "Kajla",
+        "name_bn": "কাজলা",
+        "km": 16.99
+      },
+      {
+        "name": "Konapara",
+        "name_bn": "কোনাপাড়া",
+        "km": 19.89
+      },
+      {
+        "name": "Demra Staff Quarter",
+        "name_bn": "ডেমরা স্টাফ কোয়ার্টার",
+        "km": 22.27
+      }
+    ]
+  },
+  {
+    "code": "Piloting Route-2",
+    "route_name": "Demra Staff Quarter to Ghatarchor",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Demra Staff Quarter",
+        "name_bn": "ডেমরা স্টাফ কোয়ার্টার",
+        "km": 0.0
+      },
+      {
+        "name": "Konapara",
+        "name_bn": "কোনাপাড়া",
+        "km": 2.44
+      },
+      {
+        "name": "Kajla",
+        "name_bn": "কাজলা",
+        "km": 5.54
+      },
+      {
+        "name": "Jonopoth Mor",
+        "name_bn": "জনপথ মোড়",
+        "km": 6.89
+      },
+      {
+        "name": "Washi (Belba Garden)",
+        "name_bn": "ওয়াশী (বেলবা গার্ডেন)",
+        "km": 8.09
+      },
+      {
+        "name": "Motijheel (Shapla Chattar)",
+        "name_bn": "মতিঝিল (শাপলা চত্বর)",
+        "km": 9.08
+      },
+      {
+        "name": "Motijheel (Notre Dame College)",
+        "name_bn": "মতিঝিল (নটরডেম কলেজ)",
+        "km": 9.57
+      },
+      {
+        "name": "Fakirapool",
+        "name_bn": "ফকিরাপুল",
+        "km": 10.2
+      },
+      {
+        "name": "Kakrail",
+        "name_bn": "কাকরাইল",
+        "km": 11.07
+      },
+      {
+        "name": "Matsya Bhaban",
+        "name_bn": "মৎস্য ভবন",
+        "km": 11.87
+      },
+      {
+        "name": "Shahbag",
+        "name_bn": "শাহবাগ",
+        "km": 12.69
+      },
+      {
+        "name": "Banglamotor",
+        "name_bn": "বাংলামোটর",
+        "km": 13.46
+      },
+      {
+        "name": "Karwan Bazar",
+        "name_bn": "কারওয়ান বাজার",
+        "km": 14.11
+      },
+      {
+        "name": "Farmgate",
+        "name_bn": "ফার্মগেট",
+        "km": 14.96
+      },
+      {
+        "name": "Asad Gate",
+        "name_bn": "আসাদগেট",
+        "km": 16.94
+      },
+      {
+        "name": "Town Hall",
+        "name_bn": "টাউন হল",
+        "km": 17.67
+      },
+      {
+        "name": "Mohammadpur Bus Stand",
+        "name_bn": "মোহাম্মদপুর বাস স্ট্যান্ড",
+        "km": 18.12
+      },
+      {
+        "name": "Mohammadpur (Basila Road)",
+        "name_bn": "মোহাম্মদপুর (বসিলা রোড)",
+        "km": 18.54
+      },
+      {
+        "name": "Basila CNG Stand",
+        "name_bn": "বসিলা সিএনজি স্ট্যান্ড",
+        "km": 18.77
+      },
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 20.43
+      },
+      {
+        "name": "Washpur",
+        "name_bn": "ওয়াশপুর",
+        "km": 21.31
+      },
+      {
+        "name": "Ghatarchor",
+        "name_bn": "ঘাটেরচর",
+        "km": 22.26
+      }
+    ]
+  },
+  {
+    "code": "Piloting Route-3",
+    "route_name": "Ghatarchor to Pagla Bazar",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Ghatarchor",
+        "name_bn": "ঘাটেরচর",
+        "km": 0.0
+      },
+      {
+        "name": "Washpur",
+        "name_bn": "ওয়াশপুর",
+        "km": 0.95
+      },
+      {
+        "name": "Basila",
+        "name_bn": "বসিলা",
+        "km": 1.83
+      },
+      {
+        "name": "Basila CNG Stand",
+        "name_bn": "বসিলা সিএনজি স্ট্যান্ড",
+        "km": 3.48
+      },
+      {
+        "name": "Mohammadpur (Basila Road)",
+        "name_bn": "মোহাম্মদপুর (বসিলা রোড)",
+        "km": 3.72
+      },
+      {
+        "name": "Mohammadpur Bus Stand",
+        "name_bn": "মোহাম্মদপুর বাস স্ট্যান্ড",
+        "km": 4.27
+      },
+      {
+        "name": "Town Hall",
+        "name_bn": "টাউন হল",
+        "km": 4.79
+      },
+      {
+        "name": "Sobhanbag",
+        "name_bn": "সোবহানবাগ",
+        "km": 6.34
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 7.27
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সায়েন্সল্যাব",
+        "km": 8.22
+      },
+      {
+        "name": "Gausia/Chandnichok",
+        "name_bn": "গাউসিয়া/চাঁদনীচক",
+        "km": 9.19
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 10.15
+      },
+      {
+        "name": "Chankharpul",
+        "name_bn": "চানখারপুল",
+        "km": 12.54
+      },
+      {
+        "name": "Postgola",
+        "name_bn": "পোস্তগোলা",
+        "km": 17.86
+      },
+      {
+        "name": "Pagla Bazar",
+        "name_bn": "পাগলাবাজার",
+        "km": 23.51
+      }
+    ]
+  },
+  {
+    "code": "Piloting Route-4",
+    "route_name": "Pagla Bazar to Ghatarchor",
+    "operator": "",
+    "bus_type": "Local",
+    "stops": [
+      {
+        "name": "Pagla Bazar",
+        "name_bn": "পাগলা বাজার",
+        "km": 0.0
+      },
+      {
+        "name": "Postgola",
+        "name_bn": "পোস্তগোলা",
+        "km": 5.84
+      },
+      {
+        "name": "Chankharpul",
+        "name_bn": "চানখারপুল",
+        "km": 11.3
+      },
+      {
+        "name": "Azimpur",
+        "name_bn": "আজিমপুর",
+        "km": 13.86
+      },
+      {
+        "name": "New Market",
+        "name_bn": "নিউমার্কেট",
+        "km": 14.83
+      },
+      {
+        "name": "Science Lab",
+        "name_bn": "সায়েন্সল্যাব",
+        "km": 15.86
+      },
+      {
+        "name": "Kalabagan",
+        "name_bn": "কলাবাগান",
+        "km": 16.83
+      },
+      {
+        "name": "Sobhanbag",
+        "name_bn": "সোবহানবাগ",
+        "km": 17.56
+      },
+      {
+        "name": "Town Hall",
+        "name_bn": "টাউন হল",
+        "km": 19.44
+      },
+      {
+        "name": "Mohammadpur Bus Stand",
+        "name_bn": "মোহাম্মদপুর বাস স্ট্যান্ড",
+        "km": 19.88
+      },
+      {
+        "name": "Mohammadpur (Basila Road)",
+        "name_bn": "মোহাম্মদপুর (বসিলা রোড)",
+        "km": 20.11
+      },
+      {
+        "name": "Basila CNG Stand",
+        "name_bn": "বসিলা সিএনজি স্ট্যান্ড",
+        "km": 21.77
+      },
+      {
+        "name": "Washpur",
+        "name_bn": "ওয়াশপুর",
+        "km": 22.65
+      },
+      {
+        "name": "Ghatarchor",
+        "name_bn": "ঘাটেরচর",
+        "km": 23.6
+      }
+    ]
+  }
+]

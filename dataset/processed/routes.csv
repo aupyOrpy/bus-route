@@ -1,0 +1,113 @@
+﻿route_code,route_name,num_stops,route_length_km,start_stop,end_stop,avg_gap_km,full_fare_tk
+A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,14,28.8,Kalshi,Kanchpur Bridge,2.22,78
+A-102 No.,Pallabi to Sadarghat,11,16.9,Pallabi (Mirpur-12),Victoria Park,1.69,46
+A-103 No.,Pallabi (Duyaripara) to Dhakeswari,12,15.1,Duyaripara,Dhakeswari Mandir,1.37,41
+A-110 No.,Duyaripara to Gulistan,10,16.7,Duyaripara,Gulistan,1.86,45
+A-111 No.,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],10,17.0,Pallabi (Ceramic),Notre Dame College,1.89,46
+A-114 No.,Mirpur (Zoo) to Sayedabad,15,18.3,Zoo,Sayedabad,1.31,49
+A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari,15,17.6,Mirpur-1,Jatrabari,1.26,48
+A-122 No.,Mirpur-12 (ECB Chattar) to Azimpur,10,22.0,Mirpur-12,Azimpur,2.44,59
+A-127 No.,Mirpur Mazar Road to Azimpur,10,12.0,Mirpur Mazar Road,Azimpur,1.33,32
+A-129 No.,Mirpur-14 to Khilgaon Taltala,16,25.7,Mirpur(14),Khilgaon Taltala,1.71,69
+A-131 No.,Mirpur Zoo to Sadarghat,9,16.0,Zoo,Victoria Park,2.0,43
+A-132 No.,Baipail to Keraniganj (New Jail),16,47.5,Baipail,Keraniganj (New Jail),3.17,128
+A-137 No.,Balughat to Sayedabad,7,14.6,Sayedabad,Balughat,2.43,39
+A-138 No.,Uttara (Raniganj) to Sadarghat,7,23.3,Uttara (Raniganj),Victoria Park,3.88,63
+A-141 No.,Bonoshri to Mohammadpur Shia Mosque,6,18.2,Bonoshri,Mohammadpur Shia Mosque,3.64,49
+A-142 No.,Pirjangi Mazar to Natun Bazar,14,16.7,Pirjangi Mazar,Natun Bazar,1.28,45
+A-154 No.,Mirpur-14 to Signboard,17,26.5,Zoo,Signboard,1.66,72
+A-157 No.,Bonoshri to Mohammadpur,7,14.0,Bonoshri,Mohammadpur (Asad Avenue),2.33,38
+A-160 No.,Mohammadpur (Japan Garden City) to Postgola,10,16.2,Mohammadpur (Japan Garden City),Postgola,1.8,44
+A-161 No.,Ghatarchar to Dhupkhola,12,20.5,Ghatarchar,Dhupkhola,1.86,55
+A-166 No.,Mohammadpur (Bus Stand) to Uttara House Building,17,20.5,Mohammadpur,House Building,1.28,55
+A-173 No.,Babu Bazar Bridge to Dhowr Bridge,15,25.2,Babu Bazar Bridge,Dhowr Bridge,1.8,68
+A-181 No.,Savar to Badda Natun Bazar,7,27.8,Savar,Natun Bazar,4.63,75
+A-182 No.,Mirpur-14 to Chandra,13,42.5,Mirpur-14,Chandra,3.54,115
+A-190 No.,Savar EPZ to Narayanganj Link Road,8,46.2,EPZ,Link Road,6.6,125
+A-192 No.,Savar EPZ to Narayanganj Link Road,13,47.5,EPZ,Narayanganj Link Road,3.96,128
+A-202 No.,Savar to Amulia Staff Quarter,8,43.0,Savar,Amulia Staff Quarter,6.14,116
+A-207 No.,Tongi (Cherag Ali) to Dhakeshwari,8,28.0,Tongi,Dhakeshwari Etimkhana,4.0,76
+A-219 No.,Fulbaria to Kapasia,12,66.0,Fulbaria,Kapasia,6.0,178
+A-220 No.,Fulbaria to Sreepur,14,77.5,Fulbaria,Bomi,5.96,209
+A-222 No.,Fulbaria to Gazipur,9,41.5,Fulbaria,Gazipur,5.19,112
+A-224 No.,Fulbaria to Paturia,11,92.3,Fulbaria,Paturia,9.23,249
+A-225 No.,Sayedabad to Gazipur,10,42.0,Sayedabad,Gazipur,4.67,113
+A-228 No.,Sayedabad to Narayanganj,5,15.8,Sayedabad,Narayanganj,3.95,43
+A-234 No.,Madanganj to Azimpur,7,33.1,Madanganj,Azimpur,5.52,89
+A-236 No.,Sayedabad to Narayanganj,6,16.2,Sayedabad,Narayanganj,3.24,44
+A-240 No.,Kanchpur to Tongi Bastuhara,7,36.0,Kanchpur,Tongi Bastuhara,6.0,97
+A-243 No.,Dhaleswar to Tongi (Bastuhara),6,31.7,Dhaleswar,Tongi (Bastuhara),6.34,86
+A-245 No.,Madanpur to Abdullahpur,7,36.5,Madanpur,Abdullahpur,6.08,99
+A-249 No.,Fulbaria to Khasiakhali Beribadh,17,52.5,Fulbaria,Khasiakhali Beribadh,3.28,142
+A-252 No.,Bhulta to Science Lab,6,31.3,Bhulta,Science Lab,6.26,85
+A-256 No.,Chancharpul to Meghna Ghat,7,29.3,Chancharpul,Meghna Ghat,4.88,79
+A-257 No.,Kanchpur Bridge to Board Bazar,7,40.9,Kanchpur Bridge,Board Bazar,6.82,110
+A-259 No.,Palashi to Meghnaghat,7,33.4,Palashi,Meghnaghat,5.57,90
+A-260 No.,Fulbaria Path Hospital to Dhamrai,7,42.0,Fulbaria,Dhamrai,7.0,113
+A-264 No.,Mirpur (Zoo) to Keraniganj,7,17.2,Mirpur (Zoo),Keraniganj,2.87,46
+A-265 No.,Jagannath University to Chandra,12,55.3,Jagannath University,Chandra,5.03,149
+A-266 No.,Jagannath University to Chandra,12,55.3,Jagannath University,Chandra,5.03,149
+A-270 No.,Basila to Kamarpada,16,29.2,Basila,Kamarpada,1.95,79
+A-271 No.,Gabtoli to Gazipur,9,36.7,Gabtoli Bridge Par,Gazipur,4.59,99
+A-273 No.,Gabtoli to Rampura,14,26.5,Gabtoli Bridge Par,Meradia Bazar,2.04,72
+A-278 No.,Mirpur-1 (Sony Cinema Hall) to Beraid,10,21.0,Mirpur-1,Beraid,2.33,57
+A-280 No.,Mirpur DOHS to Motijheel,9,18.9,Mirpur DOHS,Motijheel,2.36,51
+A-285 No.,Zoo to Keraniganj (New Jail),12,21.0,Zoo,Keraniganj (New Jail),1.91,57
+A-288 No.,Mirpur-12 to Narayanganj,13,35.0,Mirpur-12,Narayanganj,2.92,94
+A-292 No.,Mohammadpur Shia Mosque to Nobinagar (Savar),12,40.0,Mohammadpur Shia Mosque,Nobinagar (Savar),3.64,108
+A-294 No.,Japan Garden City to Dhaur,8,25.2,Japan Garden City,Dhaur,3.6,68
+A-295 No.,Mirpur-12 to Mawa,7,53.0,Mirpur-12,Mawa Ferryghat,8.83,143
+A-299 No.,Ati Bazar to Dhaur,7,29.0,Ati Bazar,Dhaur,4.83,78
+A-301 No.,Japan Garden City to Dhaur,10,29.5,Japan Garden City,Dhaur,3.28,80
+A-302 No.,Bonsree (Meradia) to Savar,10,26.7,Bonsree (Meradia),Savar,2.97,72
+A-304 No.,Basila to Dhaur,17,32.2,Basila,Dhaur,2.01,87
+A-307 No.,Mirpur-14 to EPZ,8,32.7,Mirpur-14,EPZ,4.67,88
+A-309 No.,Sadarghat to EPZ,10,41.7,Sadarghat,EPZ,4.63,113
+A-310 No.,Mirpur Rupnagar to Sayedabad,13,19.9,Mirpur Rupnagar,Sayedabad,1.66,54
+A-314 No.,Hemayetpur to Demra Staff Quarter,14,38.8,Hemayetpur,Staff Quarter,2.98,105
+A-317 No.,Diabari to Postgola,12,27.3,Diabari Chourasta,Postgola,2.48,74
+A-319 No.,Mirpur-12 to Kanchpur Bridge,11,30.7,Mirpur-12,Kanchpur Bridge,3.07,83
+A-320 No.,Zoo to Jatrabari,16,25.0,Zoo,Jatrabari,1.67,68
+A-327 No.,Mirpur-14 to Motijheel,7,13.5,Mirpur-14,Motijheel,2.25,36
+A-329 No.,Basila to Signboard,11,20.8,Basila,Signboard,2.08,56
+A-330 No.,Narayanganj to Diabari,16,31.8,Narayanganj,Diabari,2.12,86
+A-331 No.,Nandan Park to Signboard,20,58.6,Nandan Park,Signboard,3.08,158
+A-333 No.,Mirpur-14 to Nandan Park,8,39.8,Mirpur-14,Nandan Park,5.69,107
+A-341 No.,Azimpur to Dhaur,8,27.3,Azimpur,Dhaur,3.9,74
+A-344 No.,Zoo to Ekuria,16,23.7,Zoo,Ekuria,1.58,64
+A-346 No.,Kamarpara to Notre Dame College,9,25.0,Kamar Para,Notre Dame College,3.12,68
+A-354 No.,Azimpur to Nandan Park,12,50.5,Azimpur,Nandan Park,4.59,136
+A-355 No.,Kuril Biswa Road to Azimpur,10,17.5,Kuril Biswa Road,Azimpur,1.94,47
+A-356 No.,Azimpur to Dhaur,15,29.9,Azimpur,Dhaur,2.14,81
+A-362 No.,Dhaur to Madanpur,12,38.5,Dhaur,Madanpur,3.5,104
+A-365 No.,Nabinagar to Dhaur,13,45.2,Nabinagar,Dhaur,3.77,122
+A-366 No.,Basila to Dhaur,16,32.4,Basila,Dhaur,2.16,87
+A-367 No.,Bhabantek to Nandan Park,11,44.8,Bhabantek,Nandan Park,4.48,121
+A-368 No.,Demra Staff Quarter to Basila,10,23.5,Demra Staff Quarter,Basila,2.61,63
+A-373 No.,Demra (Bridge) to Nabinagar,13,46.9,Demra Bridge,Nabinagar,3.91,127
+A-377 No.,Gabtoli to Rampura,14,26.5,Gabtoli Bridge Par,Meradia Bazar,2.04,72
+A-378 No.,Shialbari to Kamalapur (Pirjangi Mazar),13,21.3,Shialbari,Kamalapur (Pirjangi Mazar),1.78,58
+A-380 No.,Signboard to Fantasy Kingdom,18,46.3,Signboard,Fantasy Kingdom,2.72,125
+A-381 No.,Gulistan to Bhulta (Gausia),5,20.6,Gulistan,Bhulta (Gausia),5.15,56
+A-386 No.,Madanpur to Nandan Park,17,78.6,Madanpur,Nandan Park,4.91,212
+A-387 No.,Kalampur to Victoria Park,12,49.5,Kalampur,Victoria Park,4.5,134
+A-406 No.,Ghater Char to Sonargaon,17,39.4,Ghater Char,Sonargaon,2.46,106
+A-414 No.,Uttara Diabari to Ghater Char,14,32.1,Uttara Diabari,Ghater Char,2.47,87
+A-421 No.,Signboard to Nabinagar,14,45.5,Signboard,Nabinagar,3.5,123
+A-422 No.,Kamrangirchar (Beribadh) to Konabari,12,52.0,Kamrangirchar (Beribadh),Konabari,4.73,140
+A-424 No.,Signboard to Dhaur,15,33.0,Signboard,Dhaur,2.36,89
+A-426 No.,Kanchpur to Paturia,16,104.5,Kanchpur,Paturia,6.97,282
+A-429 No.,Savar to Signboard,14,34.0,Savar,Signboard,2.62,92
+A-430 No.,Bhawal Vita (South Keraniganj) to Diabari,19,35.1,Bhawal Vita (South Keraniganj),Diabari,1.95,95
+A-431 No.,Zoo to Khaisakhali Beribadh,18,53.8,Zoo,Beribadh,3.16,145
+A-432 No.,Kuril Biswa Road to Palashi,11,20.0,Kuril Biswa Road,Palashi,2.0,54
+A-436 No.,Sadarghat Victoria Park to Baipail,13,39.8,Sadarghat Victoria Park,Baipail,3.32,107
+A-439 No.,Khilgaon Khidma Hospital to Ghater Char,14,20.0,Khilgaon Khidma Hospital,Ghater Char,1.54,54
+A-441 No.,Nandan Park to Narayanganj Chasara,11,65.4,Nandan Park,Narayanganj Chasara,6.54,177
+A-453 No.,Nabinagar to Mawa Ghat,11,72.5,Nabinagar,Mawa Ghat,7.25,196
+A-458 No.,Mirpur-12 to Motijheel,11,15.3,Mirpur-12,Motijheel,1.53,41
+A-459,Manikdi (ECB Mor) to Azimpur,12,15.3,Manikdi (ECB Mor),Azimpur,1.39,41
+Piloting Route-1,Ghatarchor to Demra Staff Quarter,21,22.27,Ghatarchor,Demra Staff Quarter,1.11,60
+Piloting Route-2,Demra Staff Quarter to Ghatarchor,22,22.26,Demra Staff Quarter,Ghatarchor,1.06,60
+Piloting Route-3,Ghatarchor to Pagla Bazar,15,23.51,Ghatarchor,Pagla Bazar,1.68,63
+Piloting Route-4,Pagla Bazar to Ghatarchor,14,23.6,Pagla Bazar,Ghatarchor,1.82,64
