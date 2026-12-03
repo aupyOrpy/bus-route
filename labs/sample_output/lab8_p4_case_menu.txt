@@ -1,0 +1,82 @@
+$ bash labs/lab8/p4_case_menu.sh
+(input: 1 A-102 2 Shahbag 3 4 7.5 9 5)
+
+
+===== Dhaka Bus Route Finder =====
+1) Search a route by code
+2) Find routes that pass a stop
+3) Top 5 hub stops
+4) Fare for a distance
+5) Exit
+A-102 No.,Pallabi to Sadarghat,11,16.9,46
+
+===== Dhaka Bus Route Finder =====
+1) Search a route by code
+2) Find routes that pass a stop
+3) Top 5 hub stops
+4) Fare for a distance
+5) Exit
+A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge
+A-114 No.,Mirpur (Zoo) to Sayedabad
+A-115 No.,Mirpur-1 (Boishakhi Super Market) to Jatrabari
+A-129 No.,Mirpur-14 to Khilgaon Taltala
+A-132 No.,Baipail to Keraniganj (New Jail)
+A-137 No.,Balughat to Sayedabad
+A-154 No.,Mirpur-14 to Signboard
+A-157 No.,Bonoshri to Mohammadpur
+A-160 No.,Mohammadpur (Japan Garden City) to Postgola
+A-224 No.,Fulbaria to Paturia
+A-234 No.,Madanganj to Azimpur
+A-252 No.,Bhulta to Science Lab
+A-259 No.,Palashi to Meghnaghat
+A-280 No.,Mirpur DOHS to Motijheel
+A-288 No.,Mirpur-12 to Narayanganj
+A-309 No.,Sadarghat to EPZ
+A-327 No.,Mirpur-14 to Motijheel
+A-331 No.,Nandan Park to Signboard
+A-355 No.,Kuril Biswa Road to Azimpur
+A-373 No.,Demra (Bridge) to Nabinagar
+A-387 No.,Kalampur to Victoria Park
+A-406 No.,Ghater Char to Sonargaon
+A-429 No.,Savar to Signboard
+A-439 No.,Khilgaon Khidma Hospital to Ghater Char
+A-453 No.,Nabinagar to Mawa Ghat
+A-458 No.,Mirpur-12 to Motijheel
+Piloting Route-1,Ghatarchor to Demra Staff Quarter
+Piloting Route-2,Demra Staff Quarter to Ghatarchor
+
+===== Dhaka Bus Route Finder =====
+1) Search a route by code
+2) Find routes that pass a stop
+3) Top 5 hub stops
+4) Fare for a distance
+5) Exit
+  32 Farmgate
+  29 Airport
+  28 Shahbag
+  28 Mirpur-1
+  26 Mirpur-10
+
+===== Dhaka Bus Route Finder =====
+1) Search a route by code
+2) Find routes that pass a stop
+3) Top 5 hub stops
+4) Fare for a distance
+5) Exit
+BRTA fare: Tk 20
+
+===== Dhaka Bus Route Finder =====
+1) Search a route by code
+2) Find routes that pass a stop
+3) Top 5 hub stops
+4) Fare for a distance
+5) Exit
+Invalid option, try again.
+
+===== Dhaka Bus Route Finder =====
+1) Search a route by code
+2) Find routes that pass a stop
+3) Top 5 hub stops
+4) Fare for a distance
+5) Exit
+Goodbye!

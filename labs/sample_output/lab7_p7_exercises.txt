@@ -1,0 +1,36 @@
+$ bash labs/lab7/p7_exercises.sh
+
+1) Word count of routes.csv using shell variables
+   Word count: 680
+2) Line count of stops.csv
+   Line count of dataset/processed/stops.csv: 1312
+3) Current year and month (when this report is made)
+   Current year: 2026, current month: December
+4) Check if the feedback file exists
+   dataset/app_data/feedback.json exists.
+5) Show all files (including hidden) of the dataset folder
+.
+..
+app_data
+brta_pdf
+processed
+raw
+6) Sort the route lengths (first 5, shortest first)
+12.0
+13.5
+14.0
+14.6
+15.1
+7) Read routes.csv line by line, print only the route name (first 10)
+   Kalshi (Mirpur-12) to Kanchpur Bridge
+   Pallabi to Sadarghat
+   Pallabi (Duyaripara) to Dhakeswari
+   Duyaripara to Gulistan
+   Pallabi (Ceramic) to Dilkuasha [Sonali Bank]
+   Mirpur (Zoo) to Sayedabad
+   Mirpur-1 (Boishakhi Super Market) to Jatrabari
+   Mirpur-12 (ECB Chattar) to Azimpur
+   Mirpur Mazar Road to Azimpur
+   Mirpur-14 to Khilgaon Taltala
+8) Sum of series 5 + 55 + 555 ... (first 4 terms)
+   Sum = 6170

@@ -1,0 +1,6 @@
+$ bash labs/lab8/p1_if_elif_else.sh
+(input: A-426)
+
+Route  : A-426 (Kanchpur to Paturia)
+Length : 104.5 km
+Category: Long route

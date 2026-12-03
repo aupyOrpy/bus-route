@@ -1,0 +1,10 @@
+$ bash labs/lab7/p4_read_input.sh
+(input: Sadia a-101)
+
+Hello, Sadia! Welcome to the Dhaka Bus Route Finder.
+Route code  : A-101 No.
+Route name  : Kalshi (Mirpur-12) to Kanchpur Bridge
+From -> To  : Kalshi -> Kanchpur Bridge
+Stops       : 14
+Length (km) : 28.8
+Full fare   : Tk 78

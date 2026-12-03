@@ -1,0 +1,10 @@
+$ bash labs/lab8/p3_break_continue.sh
+(input: A-101 Farmgate)
+
+Stop 0: Kalshi (0.0 km)
+Stop 1: Mirpur-12 (2.2 km)
+Stop 2: Mirpur-10 (4.7 km)
+Stop 3: Kazipara (6.1 km)
+Stop 4: Shewrapara (6.8 km)
+Stop 5: Farmgate (11.4 km)
+Reached Farmgate after 11.4 km. BRTA fare: Tk 31

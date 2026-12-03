@@ -1,0 +1,31 @@
+$ bash labs/lab8/p2_loops.sh
+
+== for loop over files ==
+dataset/processed/routes.csv has 113 lines
+dataset/processed/stops.csv has 1312 lines
+
+== for loop over a list of hub stops ==
+Farmgate is served by 32 routes
+Shahbag is served by 28 routes
+Gulistan is served by 19 routes
+Mohakhali is served by 23 routes
+
+== while loop: count Short / Medium / Long routes ==
+Short (<15 km)   : 4
+Medium (15-30 km): 54
+Long (>=30 km)   : 54
+
+== C-style for loop: fare table for 1 to 10 km ==
+ 1 km -> Tk 10
+ 2 km -> Tk 10
+ 3 km -> Tk 10
+ 4 km -> Tk 11
+ 5 km -> Tk 14
+ 6 km -> Tk 16
+ 7 km -> Tk 19
+ 8 km -> Tk 22
+ 9 km -> Tk 24
+10 km -> Tk 27
+
+== until loop: how many km until the fare passes Tk 50? ==
+At 19 km the fare becomes Tk 51

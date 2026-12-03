@@ -1,0 +1,13 @@
+$ bash labs/lab7/p2_variables.sh
+
+Project       : Dhaka Bus Route Finder (Dhaka)
+Report date   : 2026-12-03
+Data file     : dataset/processed/routes.csv
+Backup name   : dataset/processed/routes.csv_backup
+Total routes  : 112
+Stop entries  : 1311
+Unique places : 387
+Fare rule     : Tk 2.70 per km, minimum Tk 10
+If one new route is added, total becomes: 113
+Child process can see COURSE = CSC 4162 Programming in Python
+After unset, city = ''

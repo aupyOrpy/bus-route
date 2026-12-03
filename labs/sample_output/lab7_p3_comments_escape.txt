@@ -1,0 +1,9 @@
+$ bash labs/lab7/p3_comments_escape.sh
+
+Route: A-101
+Full fare: Tk 78
+Single quotes print literally: $route
+Double quotes expand the value: A-101
+Backslash escapes the dollar: Fare is $78
+Quote inside a string: "Kalshi to Kanchpur Bridge"
+Tab separated:	code	fare
