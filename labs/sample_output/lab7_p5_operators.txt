@@ -1,4 +1,4 @@
-$ bash labs/lab7/p5_operators.sh
+$ bash labs/lab7/p5_operators.sh 
 (input: A-101 A-102)
 
 --- Arithmetic operators (stops) ---

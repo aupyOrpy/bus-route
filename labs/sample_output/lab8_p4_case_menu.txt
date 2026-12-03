@@ -1,4 +1,4 @@
-$ bash labs/lab8/p4_case_menu.sh
+$ bash labs/lab8/p4_case_menu.sh 
 (input: 1 A-102 2 Shahbag 3 4 7.5 9 5)
 
 

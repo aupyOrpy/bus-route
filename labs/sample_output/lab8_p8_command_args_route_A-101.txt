@@ -1,0 +1,3 @@
+$ bash labs/lab8/p8_command_args.sh route A-101
+
+A-101 No.,Kalshi (Mirpur-12) to Kanchpur Bridge,14,28.8,Kalshi,Kanchpur Bridge,2.22,78

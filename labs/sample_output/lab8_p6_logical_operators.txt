@@ -1,9 +1,8 @@
-$ bash labs/lab8/p6_logical_operators.sh
+$ bash labs/lab8/p6_logical_operators.sh 
 (input: 15 50 A-127)
 
 routes.csv exists
 cd failed (as expected)
-Created outputs/lab8
 Routes with >= 15 stops AND fare <= Tk 50 : 2
 Saved to outputs/lab8/filtered_routes.csv
 route_code,route_name,num_stops,full_fare_tk

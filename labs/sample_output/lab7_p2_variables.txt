@@ -1,4 +1,4 @@
-$ bash labs/lab7/p2_variables.sh
+$ bash labs/lab7/p2_variables.sh 
 
 Project       : Dhaka Bus Route Finder (Dhaka)
 Report date   : 2026-12-03
@@ -8,6 +8,8 @@ Total routes  : 112
 Stop entries  : 1311
 Unique places : 387
 Fare rule     : Tk 2.70 per km, minimum Tk 10
+stop=Farmgate, Stop=Shahbag, STOP=Gulistan
+Variable route_1 = A-101
 If one new route is added, total becomes: 113
 Child process can see COURSE = CSC 4162 Programming in Python
 After unset, city = ''

@@ -50,3 +50,26 @@ for ((i=1; i<=4; i++)); do
     term=$((term * 10 + 5))
 done
 echo "   Sum = $sum"
+
+echo "9) Show all contents (including hidden) of the user's home directory"
+#    full command is:  ls -a "$HOME"   (here only the first 5 are shown)
+echo "   Home directory: $HOME"
+ls -a "$HOME" | head -5
+
+echo "10) Print the calendar of the current month using shell variables"
+month_num=$(date +%m)
+year=$(date +%Y)
+cal "$month_num" "$year"
+
+# 11-13) "Write the output" questions from the slides.
+# The slides use {start..end..step}. Step in braces needs bash 4+,
+# so here the same loop is written C-style, which works on every bash.
+
+echo "11) Output of: for i in {1..15..3}; do echo \$((i+1)); done"
+for ((i=1; i<=15; i+=3)); do echo "   $((i+1))"; done
+
+echo "12) Output of: for i in {1..10..3}; do echo \$i; done"
+for ((i=1; i<=10; i+=3)); do echo "   $i"; done
+
+echo "13) Output of: for n in {1..15..3}; do echo \$n; done"
+for ((n=1; n<=15; n+=3)); do echo "   $n"; done

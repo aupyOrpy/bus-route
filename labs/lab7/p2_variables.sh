@@ -29,6 +29,14 @@ echo "Stop entries  : $total_stop_entries"
 echo "Unique places : $unique_places"
 echo "Fare rule     : Tk $FARE_PER_KM per km, minimum Tk $MIN_FARE"
 
+# --- variable rules ---
+# names: letters, numbers, underscore; must not start with a number
+route_1="A-101"          # valid   (1route="A-101" would be invalid)
+# names are case-sensitive: these are 3 different variables
+stop="Farmgate"; Stop="Shahbag"; STOP="Gulistan"
+echo "stop=$stop, Stop=$Stop, STOP=$STOP"
+echo "Variable route_1 = $route_1"
+
 # --- arithmetic expansion ---
 count=$total_routes
 count=$((count + 1))

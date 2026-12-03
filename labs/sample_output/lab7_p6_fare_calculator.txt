@@ -1,4 +1,4 @@
-$ bash labs/lab7/p6_fare_calculator.sh
+$ bash labs/lab7/p6_fare_calculator.sh 
 (input: 16.9 60)
 
 Distance       : 16.9 km

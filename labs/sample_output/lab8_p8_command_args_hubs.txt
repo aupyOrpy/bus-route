@@ -1,0 +1,8 @@
+$ bash labs/lab8/p8_command_args.sh hubs
+
+Top 5 hub stops (number of routes):
+  32 Farmgate
+  29 Airport
+  28 Shahbag
+  28 Mirpur-1
+  26 Mirpur-10

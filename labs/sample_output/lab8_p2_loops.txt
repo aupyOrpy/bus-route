@@ -1,4 +1,4 @@
-$ bash labs/lab8/p2_loops.sh
+$ bash labs/lab8/p2_loops.sh 
 
 == for loop over files ==
 dataset/processed/routes.csv has 113 lines

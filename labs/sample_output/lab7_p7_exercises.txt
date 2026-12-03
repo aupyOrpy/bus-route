@@ -1,4 +1,4 @@
-$ bash labs/lab7/p7_exercises.sh
+$ bash labs/lab7/p7_exercises.sh 
 
 1) Word count of routes.csv using shell variables
    Word count: 680
@@ -34,3 +34,36 @@ raw
    Mirpur-14 to Khilgaon Taltala
 8) Sum of series 5 + 55 + 555 ... (first 4 terms)
    Sum = 6170
+9) Show all contents (including hidden) of the user's home directory
+   Home directory: /Users/sadia
+.
+..
+.CFUserTextEncoding
+.DS_Store
+.IdentityService
+10) Print the calendar of the current month using shell variables
+   December 2026      
+Su Mo Tu We Th Fr Sa  
+       1  2  3  4  5  
+ 6  7  8  9 10 11 12  
+13 14 15 16 17 18 19  
+20 21 22 23 24 25 26  
+27 28 29 30 31        
+                      
+11) Output of: for i in {1..15..3}; do echo $((i+1)); done
+   2
+   5
+   8
+   11
+   14
+12) Output of: for i in {1..10..3}; do echo $i; done
+   1
+   4
+   7
+   10
+13) Output of: for n in {1..15..3}; do echo $n; done
+   1
+   4
+   7
+   10
+   13

@@ -1,4 +1,4 @@
-$ bash labs/lab7/p3_comments_escape.sh
+$ bash labs/lab7/p3_comments_escape.sh 
 
 Route: A-101
 Full fare: Tk 78

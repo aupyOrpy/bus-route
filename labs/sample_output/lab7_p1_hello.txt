@@ -1,4 +1,4 @@
-$ bash labs/lab7/p1_hello.sh
+$ bash labs/lab7/p1_hello.sh 
 
 Hello, Dhaka commuters!
 This is our first shell program for the Bus Route project.

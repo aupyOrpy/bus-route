@@ -23,3 +23,13 @@ case $rating in
     4|5) echo "Good - fair price." ;;
     *)   echo "Invalid rating." ;;
 esac
+
+# character patterns: what does the stop name start with?
+read -r -p "Enter a stop name (e.g. Farmgate, mirpur-10, 3 Rasta): " stop
+first=${stop:0:1}        # first character
+case $first in
+    [a-z]) echo "'$stop' starts with a lowercase letter" ;;
+    [A-Z]) echo "'$stop' starts with an uppercase letter" ;;
+    [0-9]) echo "'$stop' starts with a digit" ;;
+    *)     echo "'$stop' starts with some other character" ;;
+esac
