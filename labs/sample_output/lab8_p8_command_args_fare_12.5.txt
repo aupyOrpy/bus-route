@@ -1,3 +1,0 @@
-$ bash labs/lab8/p8_command_args.sh fare 12.5
-
-BRTA fare for 12.5 km: Tk 34

@@ -1,8 +1,0 @@
-$ bash labs/lab7/p6_fare_calculator.sh 
-(input: 16.9 60)
-
-Distance       : 16.9 km
-Exact fare     : Tk 45.63
-BRTA fare      : Tk 46
-You paid       : Tk 60
-Overcharged by : Tk 14 (30.43%)

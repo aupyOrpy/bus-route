@@ -1,6 +1,0 @@
-$ bash labs/lab8/p5_case_patterns.sh 
-(input: A-426 2 mirpur-10)
-
-A-426: Series A-400
-Bad - you may have been overcharged.
-'mirpur-10' starts with a lowercase letter

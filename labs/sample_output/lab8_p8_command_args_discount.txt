@@ -1,4 +1,0 @@
-$ bash labs/lab8/p8_command_args.sh discount
-(input: 21 y)
-
-Student half fare: you pay 50%
