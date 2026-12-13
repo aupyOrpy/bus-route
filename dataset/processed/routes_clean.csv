@@ -1,0 +1,113 @@
+route_code,route_name,num_stops,route_length_km,start_stop,end_stop,avg_gap_km,full_fare_tk,length_capped,hub_count,route_type,length_category,length_log,length_category_code
+A-101,Kalshi (Mirpur-12) to Kanchpur Bridge,14,28.8,Kalshi,Kanchpur Bridge,2.22,78,28.8,6,Regular,Medium,3.3945083935113587,1
+A-102,Pallabi to Sadarghat,11,16.9,Pallabi (Mirpur-12),Victoria Park,1.69,46,16.9,2,Regular,Short,2.884800712846709,0
+A-103,Pallabi (Duyaripara) to Dhakeswari,12,15.1,Duyaripara,Dhakeswari Mandir,1.37,41,15.1,1,Regular,Short,2.7788192719904172,0
+A-110,Duyaripara to Gulistan,10,16.7,Duyaripara,Gulistan,1.86,45,16.7,5,Regular,Short,2.8735646395797834,0
+A-111,Pallabi (Ceramic) to Dilkuasha [Sonali Bank],10,17.0,Pallabi (Ceramic),Notre Dame College,1.89,46,17.0,2,Regular,Short,2.8903717578961645,0
+A-114,Mirpur (Zoo) to Sayedabad,15,18.3,Zoo,Sayedabad,1.31,49,18.3,6,Regular,Short,2.9601050959108397,0
+A-115,Mirpur-1 (Boishakhi Super Market) to Jatrabari,15,17.6,Mirpur-1,Jatrabari,1.26,48,17.6,6,Regular,Short,2.9231615807191558,0
+A-122,Mirpur-12 (ECB Chattar) to Azimpur,10,22.0,Mirpur-12,Azimpur,2.44,59,22.0,1,Regular,Medium,3.1354942159291497,1
+A-127,Mirpur Mazar Road to Azimpur,10,12.0,Mirpur Mazar Road,Azimpur,1.33,32,12.0,4,Regular,Short,2.5649493574615367,0
+A-129,Mirpur-14 to Khilgaon Taltala,16,25.7,Mirpur-14,Khilgaon Taltala,1.71,69,25.7,6,Regular,Medium,3.2846635654062037,1
+A-131,Mirpur Zoo to Sadarghat,9,16.0,Zoo,Victoria Park,2.0,43,16.0,5,Regular,Short,2.833213344056216,0
+A-132,Baipail to Keraniganj (New Jail),16,47.5,Baipail,Keraniganj (New Jail),3.17,128,47.5,5,Regular,Long,3.8815637979434374,2
+A-137,Balughat to Sayedabad,7,14.6,Sayedabad,Balughat,2.43,39,14.6,3,Regular,Short,2.747270914255491,0
+A-138,Uttara (Raniganj) to Sadarghat,7,23.3,Uttara (Raniganj),Victoria Park,3.88,63,23.3,0,Regular,Medium,3.190476350346503,1
+A-141,Bonoshri to Mohammadpur Shia Mosque,6,18.2,Bonoshri,Mohammadpur Shia Mosque,3.64,49,18.2,1,Regular,Short,2.954910279033736,0
+A-142,Pirjangi Mazar to Natun Bazar,14,16.7,Pirjangi Mazar,Natun Bazar,1.28,45,16.7,2,Regular,Short,2.8735646395797834,0
+A-154,Mirpur-14 to Signboard,17,26.5,Zoo,Signboard,1.66,72,26.5,9,Regular,Medium,3.3141860046725258,1
+A-157,Bonoshri to Mohammadpur,7,14.0,Bonoshri,Mohammadpur (Asad Avenue),2.33,38,14.0,2,Regular,Short,2.70805020110221,0
+A-160,Mohammadpur (Japan Garden City) to Postgola,10,16.2,Mohammadpur (Japan Garden City),Postgola,1.8,44,16.2,4,Regular,Short,2.8449093838194073,0
+A-161,Ghatarchar to Dhupkhola,12,20.5,Ghatarchar,Dhupkhola,1.86,55,20.5,1,Regular,Medium,3.068052935133617,1
+A-166,Mohammadpur (Bus Stand) to Uttara House Building,17,20.5,Mohammadpur,House Building,1.28,55,20.5,3,Regular,Medium,3.068052935133617,1
+A-173,Babu Bazar Bridge to Dhowr Bridge,15,25.2,Babu Bazar Bridge,Dhowr Bridge,1.8,68,25.2,2,Regular,Medium,3.265759410767051,1
+A-181,Savar to Badda Natun Bazar,7,27.8,Savar,Natun Bazar,4.63,75,27.8,3,Regular,Medium,3.3603753871419,1
+A-182,Mirpur-14 to Chandra,13,42.5,Mirpur-14,Chandra,3.54,115,42.5,2,Regular,Long,3.7727609380946383,2
+A-190,Savar EPZ to Narayanganj Link Road,8,46.2,EPZ,Link Road,6.6,125,46.2,3,Regular,Long,3.8543938925915096,2
+A-192,Savar EPZ to Narayanganj Link Road,13,47.5,EPZ,Narayanganj Link Road,3.96,128,47.5,3,Regular,Long,3.8815637979434374,2
+A-202,Savar to Amulia Staff Quarter,8,43.0,Savar,Amulia Staff Quarter,6.14,116,43.0,4,Regular,Long,3.784189633918261,2
+A-207,Tongi (Cherag Ali) to Dhakeshwari,8,28.0,Tongi,Dhakeshwari Etimkhana,4.0,76,28.0,2,Regular,Medium,3.367295829986474,1
+A-219,Fulbaria to Kapasia,12,66.0,Fulbaria,Kapasia,6.0,178,66.0,2,Regular,Long,4.204692619390966,2
+A-220,Fulbaria to Sreepur,14,77.5,Fulbaria,Bomi,5.96,209,73.01250000000002,2,Regular,Long,4.363098624788363,2
+A-222,Fulbaria to Gazipur,9,41.5,Fulbaria,Gazipur,5.19,112,41.5,2,Regular,Long,3.7495040759303713,2
+A-224,Fulbaria to Paturia,11,92.3,Fulbaria,Paturia,9.23,249,73.01250000000002,5,Regular,Long,4.535820107853298,2
+A-225,Sayedabad to Gazipur,10,42.0,Sayedabad,Gazipur,4.67,113,42.0,3,Regular,Long,3.7612001156935624,2
+A-228,Sayedabad to Narayanganj,5,15.8,Sayedabad,Narayanganj,3.95,43,15.8,2,Regular,Short,2.8213788864092133,0
+A-234,Madanganj to Azimpur,7,33.1,Madanganj,Azimpur,5.52,89,33.1,3,Regular,Medium,3.529297384289471,1
+A-236,Sayedabad to Narayanganj,6,16.2,Sayedabad,Narayanganj,3.24,44,16.2,2,Regular,Short,2.8449093838194073,0
+A-240,Kanchpur to Tongi Bastuhara,7,36.0,Kanchpur,Tongi Bastuhara,6.0,97,36.0,2,Regular,Medium,3.6109179126442243,1
+A-243,Dhaleswar to Tongi (Bastuhara),6,31.7,Dhaleswar,Tongi Bastuhara,6.34,86,31.7,2,Regular,Medium,3.4873750779032076,1
+A-245,Madanpur to Abdullahpur,7,36.5,Madanpur,Abdullahpur,6.08,99,36.5,2,Regular,Medium,3.624340932976365,1
+A-249,Fulbaria to Khasiakhali Beribadh,17,52.5,Fulbaria,Khasiakhali Beribadh,3.28,142,52.5,0,Regular,Long,3.979681653901961,2
+A-252,Bhulta to Science Lab,6,31.3,Bhulta,Science Lab,6.26,85,31.3,4,Regular,Medium,3.475067230228611,1
+A-256,Chancharpul to Meghna Ghat,7,29.3,Chancharpul,Meghna Ghat,4.88,79,29.3,2,Regular,Medium,3.4111477125153233,1
+A-257,Kanchpur Bridge to Board Bazar,7,40.9,Kanchpur Bridge,Board Bazar,6.82,110,40.9,2,Regular,Long,3.735285826928092,2
+A-259,Palashi to Meghnaghat,7,33.4,Palashi,Meghna Ghat,5.57,90,33.4,3,Regular,Medium,3.5380565643793527,1
+A-260,Fulbaria Path Hospital to Dhamrai,7,42.0,Fulbaria,Dhamrai,7.0,113,42.0,3,Regular,Long,3.7612001156935624,2
+A-264,Mirpur (Zoo) to Keraniganj,7,17.2,Mirpur (Zoo),Keraniganj,2.87,46,17.2,2,Regular,Short,2.9014215940827497,0
+A-265,Jagannath University to Chandra,12,55.3,Jagannath University,Chandra,5.03,149,55.3,2,Regular,Long,4.030694535145645,2
+A-266,Jagannath University to Chandra,12,55.3,Jagannath University,Chandra,5.03,149,55.3,2,Regular,Long,4.030694535145645,2
+A-270,Basila to Kamarpada,16,29.2,Basila,Kamarpada,1.95,79,29.2,6,Regular,Medium,3.407841924380824,1
+A-271,Gabtoli to Gazipur,9,36.7,Gabtoli Bridge Par,Gazipur,4.59,99,36.7,4,Regular,Medium,3.629660094453965,1
+A-273,Gabtoli to Rampura,14,26.5,Gabtoli Bridge Par,Meradia Bazar,2.04,72,26.5,3,Regular,Medium,3.3141860046725258,1
+A-278,Mirpur-1 (Sony Cinema Hall) to Beraid,10,21.0,Mirpur-1,Beraid,2.33,57,21.0,1,Regular,Medium,3.091042453358316,1
+A-280,Mirpur DOHS to Motijheel,9,18.9,Mirpur DOHS,Motijheel,2.36,51,18.9,3,Regular,Short,2.990719731730447,0
+A-285,Zoo to Keraniganj (New Jail),12,21.0,Zoo,Keraniganj (New Jail),1.91,57,21.0,5,Regular,Medium,3.091042453358316,1
+A-288,Mirpur-12 to Narayanganj,13,35.0,Mirpur-12,Narayanganj,2.92,94,35.0,3,Regular,Medium,3.58351893845611,1
+A-292,Mohammadpur Shia Mosque to Nobinagar (Savar),12,40.0,Mohammadpur Shia Mosque,Nobinagar (Savar),3.64,108,40.0,4,Regular,Medium,3.713572066704308,1
+A-294,Japan Garden City to Dhaur,8,25.2,Japan Garden City,Dhaur,3.6,68,25.2,3,Regular,Medium,3.265759410767051,1
+A-295,Mirpur-12 to Mawa,7,53.0,Mirpur-12,Mawa Ferryghat,8.83,143,53.0,3,Regular,Long,3.9889840465642745,2
+A-299,Ati Bazar to Dhaur,7,29.0,Ati Bazar,Dhaur,4.83,78,29.0,2,Regular,Medium,3.4011973816621555,1
+A-301,Japan Garden City to Dhaur,10,29.5,Japan Garden City,Dhaur,3.28,80,29.5,3,Regular,Medium,3.417726683613366,1
+A-302,Bonsree (Meradia) to Savar,10,26.7,Bonsree (Meradia),Savar,2.97,72,26.7,3,Regular,Medium,3.3214324131932926,1
+A-304,Basila to Dhaur,17,32.2,Basila,Dhaur,2.01,87,32.2,6,Regular,Medium,3.502549875922443,1
+A-307,Mirpur-14 to EPZ,8,32.7,Mirpur-14,EPZ,4.67,88,32.7,3,Regular,Medium,3.517497837358316,1
+A-309,Sadarghat to EPZ,10,41.7,Sadarghat,EPZ,4.63,113,41.7,5,Regular,Long,3.754198920234579,2
+A-310,Mirpur Rupnagar to Sayedabad,13,19.9,Mirpur Rupnagar,Sayedabad,1.66,54,19.9,3,Regular,Short,3.039749158970765,0
+A-314,Hemayetpur to Demra Staff Quarter,14,38.8,Hemayetpur,Staff Quarter,2.98,105,38.8,3,Regular,Medium,3.6838669122903918,1
+A-317,Diabari to Postgola,12,27.3,Diabari Chourasta,Postgola,2.48,74,27.3,3,Regular,Medium,3.342861804649192,1
+A-319,Mirpur-12 to Kanchpur Bridge,11,30.7,Mirpur-12,Kanchpur Bridge,3.07,83,30.7,5,Regular,Medium,3.456316680883235,1
+A-320,Zoo to Jatrabari,16,25.0,Zoo,Jatrabari,1.67,68,25.0,3,Regular,Medium,3.258096538021482,1
+A-327,Mirpur-14 to Motijheel,7,13.5,Mirpur-14,Motijheel,2.25,36,13.5,3,Regular,Short,2.6741486494265287,0
+A-329,Basila to Signboard,11,20.8,Basila,Signboard,2.08,56,20.8,1,Regular,Medium,3.0819099697950434,1
+A-330,Narayanganj to Diabari,16,31.8,Narayanganj,Diabari,2.12,86,31.8,4,Regular,Medium,3.4904285153900982,1
+A-331,Nandan Park to Signboard,20,58.6,Nandan Park,Signboard,3.08,158,58.6,7,Regular,Long,4.087655574071304,2
+A-333,Mirpur-14 to Nandan Park,8,39.8,Mirpur-14,Nandan Park,5.69,107,39.8,2,Regular,Medium,3.708682081410116,1
+A-341,Azimpur to Dhaur,8,27.3,Azimpur,Dhaur,3.9,74,27.3,1,Regular,Medium,3.342861804649192,1
+A-344,Zoo to Ekuria,16,23.7,Zoo,Ekuria,1.58,64,23.7,4,Regular,Medium,3.2068032436339315,1
+A-346,Kamarpara to Notre Dame College,9,25.0,Kamarpara,Notre Dame College,3.12,68,25.0,3,Regular,Medium,3.258096538021482,1
+A-354,Azimpur to Nandan Park,12,50.5,Azimpur,Nandan Park,4.59,136,50.5,2,Regular,Long,3.9415818076696905,2
+A-355,Kuril Biswa Road to Azimpur,10,17.5,Kuril Biswa Road,Azimpur,1.94,47,17.5,4,Regular,Short,2.917770732084279,0
+A-356,Azimpur to Dhaur,15,29.9,Azimpur,Dhaur,2.14,81,29.9,6,Regular,Medium,3.4307561839036995,1
+A-362,Dhaur to Madanpur,12,38.5,Dhaur,Madanpur,3.5,104,38.5,2,Regular,Medium,3.676300671907076,1
+A-365,Nabinagar to Dhaur,13,45.2,Nabinagar,Dhaur,3.77,122,45.2,4,Regular,Long,3.832979798087693,2
+A-366,Basila to Dhaur,16,32.4,Basila,Dhaur,2.16,87,32.4,6,Regular,Medium,3.5085558999826545,1
+A-367,Bhabantek to Nandan Park,11,44.8,Bhabantek,Nandan Park,4.48,121,44.8,4,Regular,Long,3.824284091120139,2
+A-368,Demra Staff Quarter to Basila,10,23.5,Demra Staff Quarter,Basila,2.61,63,23.5,2,Regular,Medium,3.1986731175506815,1
+A-373,Demra (Bridge) to Nabinagar,13,46.9,Demra Bridge,Nabinagar,3.91,127,46.9,4,Regular,Long,3.8691155044168695,2
+A-377,Gabtoli to Rampura,14,26.5,Gabtoli Bridge Par,Meradia Bazar,2.04,72,26.5,3,Regular,Medium,3.3141860046725258,1
+A-378,Shialbari to Kamalapur (Pirjangi Mazar),13,21.3,Shialbari,Kamalapur (Pirjangi Mazar),1.78,58,21.3,1,Regular,Medium,3.104586678466073,1
+A-380,Signboard to Fantasy Kingdom,18,46.3,Signboard,Fantasy Kingdom,2.72,125,46.3,4,Regular,Long,3.856510295497887,2
+A-381,Gulistan to Bhulta (Gausia),5,20.6,Gulistan,Bhulta (Gausia),5.15,56,20.6,1,Regular,Medium,3.0726933146901194,1
+A-386,Madanpur to Nandan Park,17,78.6,Madanpur,Nandan Park,4.91,212,73.01250000000002,3,Regular,Long,4.377014092850337,2
+A-387,Kalampur to Victoria Park,12,49.5,Kalampur,Victoria Park,4.5,134,49.5,5,Regular,Long,3.9219733362813143,2
+A-406,Ghater Char to Sonargaon,17,39.4,Ghater Char,Sonargaon,2.46,106,39.4,4,Regular,Medium,3.698829784967104,1
+A-414,Uttara Diabari to Ghater Char,14,32.1,Uttara Diabari,Ghater Char,2.47,87,32.1,5,Regular,Medium,3.4995332823830174,1
+A-421,Signboard to Nabinagar,14,45.5,Signboard,Nabinagar,3.5,123,45.5,5,Regular,Long,3.8394523125933104,2
+A-422,Kamrangirchar (Beribadh) to Konabari,12,52.0,Kamrangirchar (Beribadh),Konabari,4.73,140,52.0,3,Regular,Long,3.970291913552122,2
+A-424,Signboard to Dhaur,15,33.0,Signboard,Dhaur,2.36,89,33.0,4,Regular,Medium,3.5263605246161616,1
+A-426,Kanchpur to Paturia,16,104.5,Kanchpur,Paturia,6.97,282,73.01250000000002,2,Regular,Long,4.658710952916121,2
+A-429,Savar to Signboard,14,34.0,Savar,Signboard,2.62,92,34.0,6,Regular,Medium,3.5553480614894135,1
+A-430,Bhawal Vita (South Keraniganj) to Diabari,19,35.1,Bhawal Vita (South Keraniganj),Diabari,1.95,95,35.1,1,Regular,Medium,3.586292865338835,1
+A-431,Zoo to Khaisakhali Beribadh,18,53.8,Zoo,Beribadh,3.16,145,53.8,4,Regular,Long,4.00369019395397,2
+A-432,Kuril Biswa Road to Palashi,11,20.0,Kuril Biswa Road,Palashi,2.0,54,20.0,1,Regular,Short,3.044522437723423,0
+A-436,Sadarghat Victoria Park to Baipail,13,39.8,Sadarghat Victoria Park,Baipail,3.32,107,39.8,2,Regular,Medium,3.708682081410116,1
+A-439,Khilgaon Khidma Hospital to Ghater Char,14,20.0,Khilgaon Khidma Hospital,Ghater Char,1.54,54,20.0,3,Regular,Short,3.044522437723423,0
+A-441,Nandan Park to Narayanganj Chasara,11,65.4,Nandan Park,Narayanganj Chasara,6.54,177,65.4,1,Regular,Long,4.1956970564823886,2
+A-453,Nabinagar to Mawa Ghat,11,72.5,Nabinagar,Mawa Ghat,7.25,196,72.5,4,Regular,Long,4.297285406218791,2
+A-458,Mirpur-12 to Motijheel,11,15.3,Mirpur-12,Motijheel,1.53,41,15.3,4,Regular,Short,2.791165107812717,0
+A-459,Manikdi (ECB Mor) to Azimpur,12,15.3,Manikdi (ECB Mor),Azimpur,1.39,41,15.3,1,Regular,Short,2.791165107812717,0
+Piloting Route-1,Ghatarchor to Demra Staff Quarter,21,22.27,Ghatarchor,Demra Staff Quarter,1.11,60,22.27,3,Piloting,Medium,3.1471649773142003,1
+Piloting Route-2,Demra Staff Quarter to Ghatarchor,22,22.26,Demra Staff Quarter,Ghatarchor,1.06,60,22.26,3,Piloting,Medium,3.1467351470905185,1
+Piloting Route-3,Ghatarchor to Pagla Bazar,15,23.51,Ghatarchor,Pagla Bazar,1.68,63,23.51,1,Piloting,Medium,3.1990811975400213,1
+Piloting Route-4,Pagla Bazar to Ghatarchor,14,23.6,Pagla Bazar,Ghatarchor,1.82,64,23.6,1,Piloting,Medium,3.202746442938317,1
