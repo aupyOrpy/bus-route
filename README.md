@@ -75,36 +75,45 @@ as asked by the course teacher. They are separate from the final project and are
 
 ## Team contribution
 
-The work was divided equally: each member did part of every lab, one notebook or connecting task,
-one app part, 3 report sections, 4 slides and one part of the demo, with one big task each.
+The work was shared equally between the three members. Each member completed part of every lab, one
+notebook or data task, one app part, three report sections, four slides and one part of the demo, and
+each member was responsible for one major task.
 
 ### Lab 7 and Lab 8 (16 programs)
 
-| Member | Easy | Hard | Medium | Total |
-|---|---|---|---|---|
-| Sadia Ahmed | L7 p1 hello | L7 p6 fare calculator | L7 p4 read input, L8 p1 if-elif-else, L8 p4 case menu, L8 p8 command args | 6 |
-| Orpyta Karmokar Aupy | L7 p2 variables | L8 p7 exercises | L7 p5 operators, L8 p2 loops, L8 p5 case patterns | 5 |
-| Samiul Hasan | L7 p3 comments/escape | L7 p7 exercises | L7 p8 read options, L8 p3 break/continue, L8 p6 logical operators | 5 |
+| Member | Programs | Total |
+|---|---|---|
+| Sadia Ahmed | Lab 7: p1 hello, p4 read input, p6 fare calculator · Lab 8: p1 if-elif-else, p4 case menu, p8 command args | 6 |
+| Orpyta Karmokar Aupy | Lab 7: p2 variables, p5 operators · Lab 8: p2 loops, p5 case patterns, p7 exercises | 5 |
+| Samiul Hasan | Lab 7: p3 comments/escape, p7 exercises, p8 read options · Lab 8: p3 break/continue, p6 logical operators | 5 |
 
-L7 = `labs/lab7`, L8 = `labs/lab8`.
+Lab 7 is in `labs/lab7` and Lab 8 is in `labs/lab8`.
 
 ### Lab 9 (`Checkpoint2_Data_Preprocessing.ipynb`)
 
 | Member | Sections |
 |---|---|
-| Sadia Ahmed | Problem 1 – Data Cleaning (1.1 missing values, 1.2 duplicates, 1.3 inconsistent values, 1.4 data types, 1.5 invalid values) and the Preprocessing Decision Log |
-| Orpyta Karmokar Aupy | Problem 2 – Outlier Treatment and Problem 3 – Feature Preparation (new features, log transform, encoding, overcharge feature) |
-| Samiul Hasan | Problem 4 – Split, Scaling and Export, and the ML Models (5 clustering models, preprocessing experiment, test check, cluster meaning) |
+| Sadia Ahmed | Problem 1: Data Cleaning (1.1 missing values, 1.2 duplicates, 1.3 inconsistent values, 1.4 data types, 1.5 invalid values) and the Preprocessing Decision Log |
+| Orpyta Karmokar Aupy | Problem 2: Outlier Treatment and Problem 3: Feature Preparation (new features, log transform, encoding, overcharge feature) |
+| Samiul Hasan | Problem 4: Split, Scaling and Export, and the ML Models (5 clustering models, preprocessing experiment, test check, cluster interpretation) |
 
 ### Final-term project
 
 | Work | Sadia Ahmed | Orpyta Karmokar Aupy | Samiul Hasan |
 |---|---|---|---|
-| Notebook / data | Checkpoint 3: EDA and findings | Checkpoint 1: data collection and understanding | `prepare_app_data.py` (cleaned data into the app) and README |
-| App part | Part 3: export, password hash, 27 tests | Part 1: smart search, bus change, recommendation, history | Part 2: statistics, charts, demand gap |
-| Report sections | 4 Cleaning, 5 EDA, 8 Findings | 2 Data Collection, 3 Data Understanding, 7 App Extension | 1 Problem, 6 Modeling, 9 Limitations |
-| Slides | 1, 5, 7, 12 | 3, 4, 6, 10 | 2, 8, 9, 11 |
-| Demo | Export and automatic tests | Passenger search and bus change | Admin statistics and demand gap |
+| Notebook / data | Checkpoint 3: EDA and Findings | Checkpoint 1: Data Collection and Understanding | `prepare_app_data.py` (cleaned data into the app) and README |
+| App part | Part 3: Export, password hashing, 27 tests | Part 1: Smart Search, bus change, recommendation, search history | Part 2: Statistics, charts, demand gap |
+| Report sections | 4. Cleaning, 5. EDA, 8. Findings | 2. Data Collection, 3. Data Understanding, 7. App Extension | 1. Problem, 6. Modeling, 9. Limitations |
+| Slides | 1 Title, 5 Cleaning, 7 Overcharge, 12 Key findings | 3 Problem, 4 Dataset, 6 EDA routes, 10 App | 2 Mid-term to final, 8 Model, 9 Clusters, 11 Demand gap |
+| Demo (slide 14) | Export and running the tests | Passenger search and bus change | Admin statistics and demand gap |
+
+### Summary
+
+| Member | Lab 7 + 8 | Lab 9 | Notebook / data | App part | Report | Slides | Major task |
+|---|---|---|---|---|---|---|---|
+| Sadia Ahmed | 6 programs | Problem 1 + Decision Log | Checkpoint 3 | Part 3 | 3 sections | 4 | Part 3 |
+| Orpyta Karmokar Aupy | 5 programs | Problems 2 + 3 | Checkpoint 1 | Part 1 | 3 sections | 4 | Part 1 |
+| Samiul Hasan | 5 programs | Problem 4 + ML Models | `prepare_app_data.py` + README | Part 2 | 3 sections | 4 | ML Models |
 
 ## Report and presentation
 
