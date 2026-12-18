@@ -1,0 +1,194 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Final-Term Project Report</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm; }
+  body { font-family: Helvetica, Arial, sans-serif; color: #000; font-size: 9.6pt; line-height: 1.38; margin: 0; }
+  h1 { color: #000; font-size: 17pt; margin: 0; }
+  h2 { color: #000; border-bottom: 1px solid #000; padding-bottom: 2px; margin: 12px 0 5px; font-size: 11.5pt; }
+  h3 { font-size: 10pt; margin: 7px 0 3px; }
+  h2, h3 { page-break-after: avoid; break-after: avoid; }
+  p { margin: 3px 0; }
+  ul { margin: 3px 0; padding-left: 18px; }
+  li { margin: 1px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 4px 0; font-size: 8.8pt; }
+  th { background: #fff; color: #000; border: 1px solid #000; font-weight: bold; text-align: left; padding: 3px 6px; }
+  td { border: 1px solid #000; padding: 3px 6px; vertical-align: top; }
+  tr:nth-child(even) td { background: #fff; }
+  code, pre { font-family: Menlo, monospace; font-size: 8.3pt; }
+  pre { background: #fff; border: 1px solid #000; padding: 6px 8px; border-radius: 4px; white-space: pre-wrap; margin: 4px 0; line-height: 1.3; }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+          border-bottom: 1.5px solid #000; padding-bottom: 8px; }
+  .head p { margin: 1px 0; color: #000; font-size: 9.2pt; }
+  .members { width: auto; margin: 0; font-size: 8.8pt; white-space: nowrap; flex-shrink: 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; page-break-inside: avoid; break-inside: avoid; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
+  img { width: 100%; border: 1px solid #000; border-radius: 4px; display: block; }
+  .cap { text-align: center; font-size: 8pt; color: #000; margin: 1px 0 3px; }
+  .shot, table, pre { page-break-inside: avoid; }
+  a { color: #000; }
+</style></head>
+<body>
+<div class="head">
+  <div>
+    <h1>Dhaka Bus Route Finder &amp; Fare Feedback System</h1>
+    <p><b>Final-Term Project Report</b> &nbsp;|&nbsp; CSC 4162 Programming in Python &nbsp;|&nbsp; Fall 2026–27</p>
+    <p>American International University-Bangladesh (AIUB)</p>
+    <p>Submitted to: <b>MD. KAMRUL ISLAM</b>, Course Teacher &nbsp;|&nbsp; Section: <b>B</b></p>
+  </div>
+  <table class="members">
+    <tr><th>Name</th><th>Student ID</th></tr>
+    <tr><td>Sadia Ahmed</td><td>23-55053-3</td></tr>
+    <tr><td>Orpyta Karmokar Aupy</td><td>23-55051-3</td></tr>
+    <tr><td>Samiul Hasan</td><td>23-55331-3</td></tr>
+  </table>
+</div>
+
+<h2>1. Introduction and Problem Definition</h2>
+<p><b>Original application (mid-term).</b> A Tkinter desktop app where a passenger searches a From → To stop, sees
+which buses go there, the number of stops and the official BRTA fare, and gives feedback; the app tells whether the
+conductor overcharged. An admin manages the routes and sees a NumPy report.</p>
+<p><b>Problem.</b> Dhaka has more than 100 bus routes but no simple way to know which bus to take, what the official fare
+is, or where the network is weak. Passengers are often overcharged. The route list exists only as PDFs, digitised with OCR,
+so the same place can be written in different ways.</p>
+<p><b>Final-term extension.</b> We added a Data Science workflow (three notebooks) on the BRTA data and on the data our app
+produces, and used the results inside the app.</p>
+<p><b>Analytical questions.</b> Q1. How long are the routes and how many stops do they have? Q2. Which stops connect the most
+routes (hubs)? Q3. Is there a relation between route length, number of stops and fare? Q4. How much are passengers overcharged,
+and on which routes more? Q5. Can the routes be grouped by how similar they are?</p>
+<table>
+  <tr><th style="width:16%">Workflow step</th><th>Where</th></tr>
+  <tr><td>Collection, Understanding</td><td><code>Checkpoint1_Data_Understanding.ipynb</code></td></tr>
+  <tr><td>Cleaning, Preparation, Modeling</td><td><code>Checkpoint2_Data_Preprocessing.ipynb</code> (5 clustering models)</td></tr>
+  <tr><td>EDA, Findings</td><td><code>Checkpoint3_EDA_Findings.ipynb</code></td></tr>
+  <tr><td>Application</td><td><code>main.py</code> and 8 modules; <code>prepare_app_data.py</code> moves the cleaned data into the app; 27 unit tests</td></tr>
+</table>
+
+<h2>2. Data Collection</h2>
+<table>
+  <tr><th>Dataset</th><th>Source</th><th>Size</th></tr>
+  <tr><td>BRTA Dhaka Metro Area Bus Fare List (primary)</td><td>Official BRTA PDF, brta.gov.bd (<code>dataset/brta_pdf/</code>)</td><td>5 PDF files</td></tr>
+  <tr><td>Digitised fare list (JSON)</td><td>github.com/imamhossain94/dhaka-metro-area-bus-fare-list (PDF → OCR → JSON)</td><td>112 routes, 1311 stop entries</td></tr>
+  <tr><td>Passenger feedback</td><td>Our app (<code>dataset/app_data/feedback.json</code>)</td><td>20 rows (sample)</td></tr>
+  <tr><td>Search history</td><td>Our app (<code>dataset/app_data/search_history.json</code>)</td><td>48 rows (sample)</td></tr>
+</table>
+<p>Fare rule: Government gazette, September 2026: Tk 2.70 per km, minimum Tk 10. The feedback and search history are
+sample data made for the demo; the route data is real.</p>
+
+<h2>3. Data Understanding</h2>
+<p>The raw JSON is nested (route → list of stops). We turned it into two tidy Pandas tables: <b>stops</b> (one row per stop
+of a route: route_code, route_name, stop_order, stop_name_en, stop_name_bn, distance_km) and <b>routes</b> (one row per route:
+num_stops, route_length_km, start/end stop, avg_gap_km, full_fare_tk). <code>info()</code> showed correct types and no missing
+values in all tables.</p>
+<div class="two">
+<table>
+  <tr><th>Variable</th><th>Mean</th><th>Median</th><th>Min</th><th>Max</th></tr>
+  <tr><td>Route length (km)</td><td>33.5</td><td>29.4</td><td>12.0</td><td>104.5</td></tr>
+  <tr><td>Stops per route</td><td>11.7</td><td>12</td><td>5</td><td>22</td></tr>
+  <tr><td>Avg gap between stops (km)</td><td>3.43</td><td>3.02</td><td>1.06</td><td>9.23</td></tr>
+  <tr><td>Full-route fare (Tk)</td><td>90.4</td><td>—</td><td>—</td><td>—</td></tr>
+</table>
+<div>
+<b>Quality issues found</b>
+<ul>
+  <li>Same place spelled differently (OCR): <code>Mirpur(10)</code> / <code>Mirpur-10</code>, <code>Banglamotor</code> / <code>Bangla Motor</code>: 11 places</li>
+  <li>Route code format not the same: <code>A-101 No.</code>, <code>A-459</code>, <code>Piloting Route-1</code></li>
+  <li>Distance stored as int and float; Bangla names differ for the same place (387 English vs 406 Bangla names)</li>
+  <li>1 duplicate feedback row</li>
+</ul>
+</div>
+</div>
+
+<h2>4. Data Cleaning and Preparation</h2>
+<table>
+  <tr><th style="width:20%">Issue</th><th>Technique and justification</th></tr>
+  <tr><td>Missing values</td><td>Checked all tables, none found, so no imputation (we did not apply a technique without need)</td></tr>
+  <tr><td>Duplicates</td><td>1 exact duplicate feedback (same trip, day and ratings) removed with <code>drop_duplicates()</code>: 20 → 19 rows</td></tr>
+  <tr><td>Inconsistent values</td><td>Removed " No." from route codes; mapped 11 spelling variants to one name: <b>387 → 376</b> unique places</td></tr>
+  <tr><td>Data types</td><td>Feedback date → datetime, paid fare → numeric (<code>errors="coerce"</code>)</td></tr>
+  <tr><td>Invalid values</td><td>Checked length &gt; 0, at least 2 stops, rating 1–5, fare ≥ 0, distance increasing inside a route: all valid</td></tr>
+  <tr><td>Outliers</td><td>IQR on route length found 4 routes above 73 km (e.g. Kanchpur–Paturia 104.5 km). They are real routes, so kept, but capped for clustering only</td></tr>
+  <tr><td>Features</td><td>New: hub_count (top-15 hubs on the route), route_type (Regular/Piloting, one-hot), length_category (Short/Medium/Long, ordinal 0/1/2), log of length, overcharge_tk for each feedback</td></tr>
+  <tr><td>Scaling</td><td>80:20 split first, then StandardScaler and MinMaxScaler fitted on train only (no data leakage)</td></tr>
+</table>
+<p>The cleaned tables are saved in <code>dataset/processed/</code>. <code>prepare_app_data.py</code> copies the cleaned stop names into the app's
+<code>data/buses.json</code>, so the app and the analysis use the same data.</p>
+
+<h2>5. Exploratory Data Analysis and Visualization</h2>
+<div class="grid">
+  <div class="shot"><img src="../outputs/04_route_length_category.png"><div class="cap">Fig 1: Route length is right-skewed; 57 Medium, 31 Long, 24 Short routes</div></div>
+  <div class="shot"><img src="../outputs/05_hubs_after_cleaning.png"><div class="cap">Fig 2: Hubs after cleaning: Farmgate 32, Mirpur-1 29, Airport 29 routes</div></div>
+  <div class="shot"><img src="../outputs/06_route_correlation.png"><div class="cap">Fig 3: Fare = length × 2.70 (r = 1.00); length vs stops only 0.21</div></div>
+  <div class="shot"><img src="../outputs/10_demand_gap.png"><div class="cap">Fig 4: App searches: 26 direct, 15 bus change, 7 not found</div></div>
+</div>
+<div class="shot"><img src="../outputs/07_overcharge.png" style="width:80%; margin:0 auto"><div class="cap">Fig 5: 10 of 19 trips overcharged (mean Tk 5.79); route A-160 is highest (Tk 15)</div></div>
+<p>Other EDA: ratings (cleanliness is lowest, 2.63/5), fare rating vs overcharge (r = −0.20), overcharge trend by date
+(+0.27 Tk/day). All figures are in <code>outputs/</code>.</p>
+
+<h2>6. Analytical Modeling and Evaluation</h2>
+<p>Because the routes have no labels, we used <b>unsupervised learning (clustering)</b> on 7 features (num_stops, capped length,
+avg_gap_km, hub_count, length_category, route_type one-hot). We compared <b>5 models</b> (K-Means, Agglomerative, GMM, DBSCAN, BIRCH)
+with 4 preprocessing versions and evaluated them with the <b>silhouette score</b> (−1 to 1, higher is better). k = 3 was chosen with the elbow method.</p>
+<div class="two">
+<table>
+  <tr><th>Preprocessing</th><th>K-Means</th><th>Agglo.</th><th>GMM</th><th>DBSCAN</th><th>BIRCH</th></tr>
+  <tr><td>No scaling</td><td>0.437</td><td>0.534</td><td>0.112</td><td>—</td><td>0.534</td></tr>
+  <tr><td>Min-Max</td><td>0.448</td><td>0.448</td><td>0.424</td><td>0.569*</td><td>0.303</td></tr>
+  <tr><td><b>Standard</b></td><td><b>0.375</b></td><td>0.364</td><td>0.363</td><td>0.203</td><td>0.375</td></tr>
+  <tr><td>Standard, no capping</td><td>0.374</td><td>0.363</td><td>0.260</td><td>0.192</td><td>0.334</td></tr>
+</table>
+<div>
+<p><b>Chosen: K-Means, standard scaling</b> (test silhouette 0.34, almost the same as train 0.375).
+"No scaling" scores higher only because length in km dominates the other features. *DBSCAN found only 2 groups
+(mostly Piloting vs Regular). K-Means uses all features equally and can place a new route in a group.</p>
+<table>
+  <tr><th>Cluster</th><th>Routes</th><th>Length</th><th>Stops</th><th>Gap</th></tr>
+  <tr><td>Regular cross-city</td><td>76</td><td>25.3 km</td><td>11.1</td><td>2.8 km</td></tr>
+  <tr><td>Long outer-Dhaka</td><td>32</td><td>54.4 km</td><td>12.2</td><td>5.2 km</td></tr>
+  <tr><td>Dense city</td><td>4</td><td>22.9 km</td><td>18.0</td><td>1.4 km</td></tr>
+</table>
+</div>
+</div>
+<div class="shot"><img src="../outputs/09_route_clusters.png" style="width:58%; margin:0 auto"><div class="cap">Fig 6: Route clusters (K-Means, k = 3)</div></div>
+
+<h2>7. Application Extension (Final Term)</h2>
+<div class="two">
+<div>
+<ul>
+  <li><b>Cleaned data in the app:</b> 376 places; Abdullahpur → Babu Bazar Bridge now finds 2 direct buses (before cleaning: none).</li>
+  <li><b>Smart stop search:</b> English, Bangla or partial names ("mirpur 10", "farm", "মিরপুর-১২").</li>
+  <li><b>Bus-change suggestion:</b> if no direct bus, finds one change at a common stop (set intersection), cheapest first.</li>
+  <li><b>Recommendation:</b> score = fare + stops + rating penalty (+10 for a change); best route marked ⭐.</li>
+  <li><b>Search history</b> saved for every search; it feeds the demand-gap analysis.</li>
+  <li><b>Admin analysis:</b> live statistics (mean, median, std, variance), correlation, trend (np.polyfit), demand gap and 5 matplotlib charts.</li>
+  <li><b>Export</b> to CSV/TXT/PNG, <b>SHA-256 password hash</b>, change password, 5 validation bugs fixed, <b>27 unit tests</b>.</li>
+</ul>
+</div>
+<div class="shot"><img src="../screenshots/final_2_bus_change.png"><div class="cap">Fig 7: No direct bus Mirpur-10 → Sadarghat: change at Shahbag, Tk 38 (⭐)</div></div>
+</div>
+
+<h2>8. Findings and Interpretation</h2>
+<table>
+  <tr><th style="width:9%">Q</th><th>Finding</th></tr>
+  <tr><td>Q1</td><td>A route is 33.5 km on average (12–104.5 km) with 11.7 stops. Length is right-skewed: 31 long routes go far outside Dhaka.</td></tr>
+  <tr><td>Q2</td><td>Farmgate (32 routes), Mirpur-1 (29), Airport (29), Shahbag (28) and Mirpur-10 (27) are the hubs. Cleaning changed the counts (Mirpur-10: 26 → 27), so dirty data under-counts hubs.</td></tr>
+  <tr><td>Q3</td><td>Fare depends only on length (r = 1.00). Long routes do not have many more stops (r = 0.21); their stops are further apart (length vs gap r = 0.70).</td></tr>
+  <tr><td>Q4</td><td>10 of 19 trips (53%) were overcharged, on average Tk 5.79, about 34% above the BRTA fare; highest on A-160. Cleanliness is the weakest rating (2.63/5).</td></tr>
+  <tr><td>Q5</td><td>Three meaningful groups: regular cross-city (76), long outer-Dhaka (32) and a few dense city routes (4).</td></tr>
+  <tr><td>App</td><td>Sadarghat is one of the most searched stops, but only 1 BRTA route passes through it: Mirpur-10 → Sadarghat needs a change and Uttara → Sadarghat has no option. These pairs are candidates for a new direct route.</td></tr>
+</table>
+<p><b>Conclusion.</b> Dhaka's bus network is built around a few hubs, so most trips without a direct bus can be done with one
+change at a hub, which the app now suggests. Overcharging is common in the feedback, so showing the official fare before
+the trip helps passengers. Cleaning the stop names was not only cosmetic: it changed the hub counts and let the app find
+direct buses that were hidden before. The demand-gap report gives BRTA and bus owners evidence of where a new route is needed.</p>
+
+<h2>9. Limitations and Future Work</h2>
+<ul>
+  <li>Feedback (19 rows) and search history (48 rows) are sample data; real conclusions need a passenger survey or real app use.</li>
+  <li>The OCR data may still have errors that our 11 fixes did not catch; Bangla names were not unified.</li>
+  <li>Clustering has no true labels, so it is judged only by the silhouette score and whether the groups make sense.</li>
+  <li>Only one bus change is suggested; the recommendation weights were chosen by us, not learned.</li>
+  <li>Future: collect real feedback through the app, predict overcharge risk per route with supervised learning when enough data exists.</li>
+</ul>
+<p><b>Sources:</b> BRTA Dhaka Metro Area Bus Fare List (brta.gov.bd); github.com/imamhossain94/dhaka-metro-area-bus-fare-list;
+Government gazette, September 2026 (Tk 2.70/km, minimum Tk 10); CSC 4162 Final-Term Project Requirements, Fall 2026–27.</p>
+</body></html>

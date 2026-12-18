@@ -1,0 +1,202 @@
+[
+  {
+    "route_code": "A-131",
+    "fare_rating": 1,
+    "driver_rating": 5,
+    "clean_rating": 1,
+    "from": "Darussalam",
+    "to": "Press Club",
+    "paid_fare": 24,
+    "date": "2026-11-01"
+  },
+  {
+    "route_code": "A-132",
+    "fare_rating": 1,
+    "driver_rating": 1,
+    "clean_rating": 4,
+    "from": "Kamarpara",
+    "to": "Babu Bazar Bridge",
+    "paid_fare": 72,
+    "date": "2026-11-02"
+  },
+  {
+    "route_code": "A-138",
+    "fare_rating": 5,
+    "driver_rating": 4,
+    "clean_rating": 1,
+    "from": "Uttara (Raniganj)",
+    "to": "Natun Bazar",
+    "paid_fare": 32,
+    "date": "2026-11-03"
+  },
+  {
+    "route_code": "A-202",
+    "fare_rating": 5,
+    "driver_rating": 5,
+    "clean_rating": 4,
+    "from": "Gabtoli",
+    "to": "Amulia Staff Quarter",
+    "paid_fare": 79,
+    "date": "2026-11-04"
+  },
+  {
+    "route_code": "A-102",
+    "fare_rating": 3,
+    "driver_rating": 4,
+    "clean_rating": 2,
+    "from": "Pallabi (Mirpur-12)",
+    "to": "Mirpur-11",
+    "paid_fare": 10,
+    "date": "2026-11-05"
+  },
+  {
+    "route_code": "A-157",
+    "fare_rating": 5,
+    "driver_rating": 2,
+    "clean_rating": 1,
+    "from": "Bonoshri",
+    "to": "Science Lab",
+    "paid_fare": 32,
+    "date": "2026-11-06"
+  },
+  {
+    "route_code": "A-160",
+    "fare_rating": 1,
+    "driver_rating": 5,
+    "clean_rating": 1,
+    "from": "Science Lab",
+    "to": "Postgola",
+    "paid_fare": 35,
+    "date": "2026-11-07"
+  },
+  {
+    "route_code": "A-160",
+    "fare_rating": 5,
+    "driver_rating": 4,
+    "clean_rating": 3,
+    "from": "Mohammadpur (Japan Garden City)",
+    "to": "Science Lab",
+    "paid_fare": 39,
+    "date": "2026-11-08"
+  },
+  {
+    "route_code": "A-141",
+    "fare_rating": 3,
+    "driver_rating": 2,
+    "clean_rating": 2,
+    "from": "Agargaon",
+    "to": "Shyamoli Ring Road",
+    "paid_fare": 20,
+    "date": "2026-11-09"
+  },
+  {
+    "route_code": "A-181",
+    "fare_rating": 5,
+    "driver_rating": 3,
+    "clean_rating": 5,
+    "from": "Hemayetpur",
+    "to": "Natun Bazar",
+    "paid_fare": 57,
+    "date": "2026-11-10"
+  },
+  {
+    "route_code": "A-142",
+    "fare_rating": 3,
+    "driver_rating": 5,
+    "clean_rating": 1,
+    "from": "Kakrail",
+    "to": "Gulshan-1",
+    "paid_fare": 46,
+    "date": "2026-11-01"
+  },
+  {
+    "route_code": "A-110",
+    "fare_rating": 3,
+    "driver_rating": 2,
+    "clean_rating": 4,
+    "from": "Asad Gate",
+    "to": "BUET",
+    "paid_fare": 18,
+    "date": "2026-11-02"
+  },
+  {
+    "route_code": "A-138",
+    "fare_rating": 5,
+    "driver_rating": 5,
+    "clean_rating": 3,
+    "from": "Uttara (Raniganj)",
+    "to": "Bangabandhu Avenue",
+    "paid_fare": 57,
+    "date": "2026-11-03"
+  },
+  {
+    "route_code": "A-131",
+    "fare_rating": 1,
+    "driver_rating": 1,
+    "clean_rating": 3,
+    "from": "Farmgate",
+    "to": "Gulistan",
+    "paid_fare": 33,
+    "date": "2026-11-04"
+  },
+  {
+    "route_code": "A-142",
+    "fare_rating": 1,
+    "driver_rating": 3,
+    "clean_rating": 5,
+    "from": "Mohakhali",
+    "to": "Gulshan-1",
+    "paid_fare": 10,
+    "date": "2026-11-05"
+  },
+  {
+    "route_code": "A-173",
+    "fare_rating": 4,
+    "driver_rating": 3,
+    "clean_rating": 1,
+    "from": "TV Center",
+    "to": "Abdullahpur",
+    "paid_fare": 42,
+    "date": "2026-11-06"
+  },
+  {
+    "route_code": "A-141",
+    "fare_rating": 4,
+    "driver_rating": 1,
+    "clean_rating": 2,
+    "from": "Rampura",
+    "to": "Mohakhali",
+    "paid_fare": 21,
+    "date": "2026-11-07"
+  },
+  {
+    "route_code": "A-190",
+    "fare_rating": 4,
+    "driver_rating": 4,
+    "clean_rating": 4,
+    "from": "Gabtoli",
+    "to": "Farmgate",
+    "paid_fare": 23,
+    "date": "2026-11-08"
+  },
+  {
+    "route_code": "A-101",
+    "fare_rating": 2,
+    "driver_rating": 4,
+    "clean_rating": 3,
+    "from": "Mirpur-12",
+    "to": "Mirpur-10",
+    "paid_fare": 20.0,
+    "date": "2026-11-11"
+  },
+  {
+    "route_code": "A-101",
+    "fare_rating": 2,
+    "driver_rating": 4,
+    "clean_rating": 3,
+    "from": "Mirpur-12",
+    "to": "Mirpur-10",
+    "paid_fare": 20.0,
+    "date": "2026-11-11"
+  }
+]
