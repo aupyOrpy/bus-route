@@ -79,3 +79,34 @@ as asked by the course teacher. They are separate from the final project and are
 - `report/Final_Presentation.pptx`: presentation slides
 - `report/mid_term/Mid_Term_Report.pdf`: mid-term report
 - `screenshots/`: app screenshots
+
+## Work distribution
+
+The work was divided so that each member had a similar amount: one larger task and one lighter or
+medium task in the project, plus lab programs, report sections, slides and a part of the demo.
+
+### Project
+
+| Task | Sadia Ahmed | Orpyta Karmokar Aupy | Samiul Hasan |
+|---|---|---|---|
+| Notebook | Checkpoint 3: EDA and Findings | Checkpoint 1: Data Collection and Understanding | Checkpoint 2: Cleaning and 5 clustering models |
+| App part | Part 3: Export, password hash, 27 tests | Part 1: Smart Search, bus change, recommendation, history | Part 2: Statistics, charts, demand gap |
+| Report sections | 5. EDA, 8. Findings, 9. Limitations | 2. Data Collection, 3. Data Understanding, 7. App Extension | 1. Problem, 4. Cleaning, 6. Modeling |
+| Slides | 1 Title, 2 Mid to Final, 7 Overcharge, 12 Key findings | 3 Problem, 4 Dataset, 6 EDA routes, 10 App | 5 Cleaning, 8 Model, 9 Clusters, 11 Demand gap |
+| Demo (slide 13) | Export and running the tests | Passenger search and bus change | Admin statistics and demand gap |
+
+### Lab 7 and Lab 8
+
+| Member | Programs | Total |
+|---|---|---|
+| Sadia Ahmed | Lab 7: p1 hello, p4 read input, p6 fare calculator · Lab 8: p1 if-elif-else, p4 case menu, p8 command args | 6 |
+| Orpyta Karmokar Aupy | Lab 7: p2 variables, p5 operators · Lab 8: p2 loops, p5 case patterns, p7 exercises | 5 |
+| Samiul Hasan | Lab 7: p3 comments/escape, p7 exercises, p8 read options · Lab 8: p3 break/continue, p6 logical operators | 5 |
+
+### Summary
+
+| Member | Lab programs | Notebook | App part | Report | Slides |
+|---|---|---|---|---|---|
+| Sadia Ahmed | 6 | Checkpoint 3 | Part 3 | 3 sections | 4 |
+| Orpyta Karmokar Aupy | 5 | Checkpoint 1 | Part 1 | 3 sections | 4 |
+| Samiul Hasan | 5 | Checkpoint 2 | Part 2 | 3 sections | 4 |
