@@ -18,7 +18,7 @@ collects passenger feedback (mid-term), extended in the final term with a **Data
 pip install -r requirements.txt      # Anaconda already has all of these
 python main.py                       # the app  (admin login: admin / admin123)
 jupyter notebook                     # open the 3 notebooks in order
-python -m unittest discover tests    # 27 automatic tests (use a copy of the data)
+python -m unittest discover tests    # 33 automatic tests (use a copy of the data)
 ```
 
 ## Data Science workflow (notebooks, run in this order)
@@ -45,10 +45,26 @@ Fare rate: Government gazette, September 2026: **Tk 2.70 per km, minimum Tk 10**
 > Note: the passenger feedback (20 rows) and search history (48 rows) are sample data made for the demo,
 > not real passengers. The BRTA route data is real.
 
+## App features
+
+| Feature | Where in the app |
+|---|---|
+| Route search with English, Bangla or partial stop names | Passenger → Route Search |
+| One or two bus changes when there is no direct bus, with clear trip text | Passenger → Route Search |
+| ⭐ Recommended route (fare + stops + rating) | Passenger → Route Search |
+| Journey line: stops drawn on a line, start/end and bus-change stops marked | Passenger → Route Search (below the table) |
+| Stop list with Bangla names, km, "buses here" (hub count) and route group | Passenger → Stop List |
+| Feedback with overcharge check | Passenger → Give Feedback |
+| Search history, search again, clear | Passenger → History |
+| Route add / update / delete, all routes with K-Means group | Admin → Manage Routes, All Routes |
+| Statistics, correlation, trend, 5 charts | Admin → Statistics & Charts |
+| Demand gap (searched but no direct bus) | Admin → Demand Gap |
+| CSV / TXT / PNG export, SHA-256 password, change password | Admin → Export & Security |
+
 ## Connection between the app and the analysis
 
 `prepare_app_data.py` copies the cleaned stop names from `dataset/processed/stops_clean.csv` into the app
-data (`data/buses.json`, 376 places instead of 387). Example: before cleaning, Abdullahpur → Babu Bazar Bridge
+data (`data/buses.json`, 376 places instead of 387), and the K-Means route group of every route from `dataset/processed/route_clusters.csv` (saved by Checkpoint 3). Example: before cleaning, Abdullahpur → Babu Bazar Bridge
 had no direct bus because the same place was spelled two ways; now the app finds 2 direct buses.
 The app's admin panel shows the same statistics, trend and demand gap live from new feedback and searches.
 
@@ -65,7 +81,7 @@ The app's admin panel shows the same statistics, trend and demand gap live from 
 | `gui.py` | Tkinter windows: Home, Passenger (4 tabs), Admin (6 tabs) |
 | `i18n.py` | English and Bangla text |
 | `prepare_app_data.py` | Puts the cleaned data into the app |
-| `tests/test_app.py` | 27 `unittest` tests |
+| `tests/test_app.py` | 33 `unittest` tests |
 | `data/` | The app's live data (routes, feedback, search history, admin password hash) |
 
 ## Lab work
@@ -76,8 +92,8 @@ as asked by the course teacher. They are separate from the final project and are
 ## Team contribution
 
 The work was shared equally between the three members. Each member completed part of every lab, one
-notebook or data task, one app part, three report sections, four slides and one part of the demo, and
-each member was responsible for one major task.
+notebook or data task, one app part, one extra app feature, three report sections, four slides and one
+part of the demo, and each member was responsible for one major task.
 
 ### Lab 7 and Lab 8 (16 programs)
 
@@ -102,10 +118,18 @@ Lab 7 is in `labs/lab7` and Lab 8 is in `labs/lab8`.
 | Work | Sadia Ahmed | Orpyta Karmokar Aupy | Samiul Hasan |
 |---|---|---|---|
 | Notebook / data | Checkpoint 3: EDA and Findings | Checkpoint 1: Data Collection and Understanding | `prepare_app_data.py` (cleaned data into the app) and README |
-| App part | Part 3: Export, password hashing, 27 tests | Part 1: Smart Search, bus change, recommendation, search history | Part 2: Statistics, charts, demand gap |
+| App part | Part 3: Export, password hashing, 33 tests | Part 1: Smart Search, bus change, recommendation, search history | Part 2: Statistics, charts, demand gap |
 | Report sections | 4. Cleaning, 5. EDA, 8. Findings | 2. Data Collection, 3. Data Understanding, 7. App Extension | 1. Problem, 6. Modeling, 9. Limitations |
 | Slides | 1 Title, 5 Cleaning, 7 Overcharge, 12 Key findings | 3 Problem, 4 Dataset, 6 EDA routes, 10 App | 2 Mid-term to final, 8 Model, 9 Clusters, 11 Demand gap |
 | Demo (slide 14) | Export and running the tests | Passenger search and bus change | Admin statistics and demand gap |
+
+### Additional app features
+
+| Member | Feature | Where in the app |
+|---|---|---|
+| Sadia Ahmed | Journey line: the stops of the trip are drawn on a line, with the start and end stops in green and bus-change stops in yellow | Passenger → Route Search (below the table) |
+| Orpyta Karmokar Aupy | Search with two bus changes, and a clear trip description (for example "A-458: Mirpur-10 → Shahbag, then A-309: Shahbag → Sadarghat") | Passenger → Route Search |
+| Samiul Hasan | K-Means route group for every route, and the number of buses that pass each stop (hub count) | Passenger → Stop List, Admin → All Routes |
 
 ### Summary
 

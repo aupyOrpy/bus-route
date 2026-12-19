@@ -84,7 +84,10 @@ class BusManager:
     def refresh_stops(self):
         self.all_stops = set()
         self.bn_to_en = {}
+        self.stop_route_count = {}   # {stop: koyta bus ei stop diye jay} (hub)
         for route in self.routes.values():
+            for name in set(route.stop_names()):
+                self.stop_route_count[name] = self.stop_route_count.get(name, 0) + 1
             for s in route.stops:
                 self.all_stops.add(s["name"])
                 # Bangla naam thakle dictionary-te rakhi (Bangla diye search korar jonno)
@@ -161,7 +164,8 @@ class BusManager:
         if code not in self.routes:
             raise ValueError(t("err_no_bus_code", code=code))
         self.validate_route(code, route_name, bus_type, stops)
-        self.routes[code] = BusRoute(code, route_name, operator, bus_type, stops)
+        old_group = self.routes[code].cluster        # update-e K-Means group hariye na jay
+        self.routes[code] = BusRoute(code, route_name, operator, bus_type, stops, old_group)
         self.refresh_stops()
         self.save_data()
 
@@ -234,6 +238,7 @@ class BusManager:
                     "distance": route.distance(frm, to),
                     "fare": route.calculate_fare(frm, to, student),
                     "change_at": "-",
+                    "legs": [(route.code, frm, to)],   # ekta bus-ei puro jatra
                 })
         results.sort(key=lambda r: r["fare"])   # default: kom bhara age
         return results
@@ -262,7 +267,8 @@ class BusManager:
                             "type": "transfer",
                             "code": a.code + " → " + b.code,
                             "codes": key,
-                            "route_name": a.route_name + " → " + b.route_name,
+                            "route_name": self.legs_text([(a.code, frm, x), (b.code, x, to)]),
+                            "legs": [(a.code, frm, x), (b.code, x, to)],
                             "change_at": x,
                             "stops": a.count_stops(frm, x) + b.count_stops(x, to),
                             "distance": round(a.distance(frm, x) + b.distance(x, to), 2),
@@ -271,6 +277,84 @@ class BusManager:
         results = list(best.values())
         results.sort(key=lambda r: r["fare"])   # kom bhara age
         return results[:10]                     # shudhu prothom 10 ta
+
+    def search_two_transfers(self, frm, to, student=False):
+        """Ekbar bodle-o na gele, duibar bus change kore jaoar upay (A -> B -> C)."""
+        frm = self.find_stop(frm)
+        to = self.find_stop(to)
+        best = {}   # {(A, B, C): shobcheye kom bhara-r option}
+        for a in self.routes.values():
+            if not a.has_stop(frm):
+                continue
+            for c in self.routes.values():
+                if c.code == a.code or not c.has_stop(to):
+                    continue
+                for b in self.routes.values():
+                    if b.code == a.code or b.code == c.code:
+                        continue
+                    # A-B-r common stop (x) ar B-C-r common stop (y)
+                    first = set(a.stop_names()) & set(b.stop_names())
+                    second = set(b.stop_names()) & set(c.stop_names())
+                    for x in first:
+                        for y in second:
+                            if x == y or x in (frm, to) or y in (frm, to):
+                                continue
+                            fare = (a.calculate_fare(frm, x, student) + b.calculate_fare(x, y, student)
+                                    + c.calculate_fare(y, to, student))
+                            key = (a.code, b.code, c.code)
+                            if key not in best or fare < best[key]["fare"]:
+                                legs = [(a.code, frm, x), (b.code, x, y), (c.code, y, to)]
+                                best[key] = {
+                                    "type": "transfer2",
+                                    "code": a.code + " → " + b.code + " → " + c.code,
+                                    "codes": key,
+                                    "route_name": self.legs_text(legs),
+                                    "legs": legs,
+                                    "change_at": x + ", " + y,
+                                    "stops": (a.count_stops(frm, x) + b.count_stops(x, y)
+                                              + c.count_stops(y, to)),
+                                    "distance": round(a.distance(frm, x) + b.distance(x, y)
+                                                      + c.distance(y, to), 2),
+                                    "fare": fare,
+                                }
+        results = list(best.values())
+        results.sort(key=lambda r: r["fare"])
+        return results[:10]
+
+    def legs_text(self, legs):
+        """[(code, from, to), ...] theke shohoj lekha, jemon:
+        A-458: Mirpur-10 → Shahbag, then A-309: Shahbag → Sadarghat"""
+        parts = []
+        for code, a, b in legs:
+            parts.append(code + ": " + a + " → " + b)
+        return (", " + t("then") + " ").join(parts)
+
+    def journey_stops(self, result):
+        """Ekta search result-er puro jatrar stop list, chobi akar jonno.
+        Return: [(stop, kind), ...]  kind = start / stop / change / end"""
+        journey = []
+        legs = result.get("legs", [])
+        for i, (code, a, b) in enumerate(legs):
+            route = self.routes.get(code)
+            if route is None or not route.has_stop(a) or not route.has_stop(b):
+                return []
+            names = route.stops_between(a, b)
+            if i > 0:
+                names = names[1:]          # change stop duibar na dekhai
+            for name in names:
+                journey.append([name, "stop"])
+        if len(journey) == 0:
+            return []
+        journey[0][1] = "start"
+        journey[-1][1] = "end"
+        for code, a, b in legs[1:]:        # protita notun leg-er shuru = change stop
+            for item in journey:
+                if item[0] == a and item[1] == "stop":
+                    item[1] = "change"
+        result_list = []
+        for name, kind in journey:
+            result_list.append((name, kind))
+        return result_list
 
     # ---------- Search history ----------
     def save_history_entry(self, frm, to, result_count, kind):

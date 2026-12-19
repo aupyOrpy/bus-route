@@ -60,7 +60,7 @@ and on which routes more? Q5. Can the routes be grouped by how similar they are?
   <tr><td>Collection, Understanding</td><td><code>Checkpoint1_Data_Understanding.ipynb</code></td></tr>
   <tr><td>Cleaning, Preparation, Modeling</td><td><code>Checkpoint2_Data_Preprocessing.ipynb</code> (5 clustering models)</td></tr>
   <tr><td>EDA, Findings</td><td><code>Checkpoint3_EDA_Findings.ipynb</code></td></tr>
-  <tr><td>Application</td><td><code>main.py</code> and 8 modules; <code>prepare_app_data.py</code> moves the cleaned data into the app; 27 unit tests</td></tr>
+  <tr><td>Application</td><td><code>main.py</code> and 8 modules; <code>prepare_app_data.py</code> moves the cleaned data and route groups into the app; 33 unit tests</td></tr>
 </table>
 
 <h2>2. Data Collection</h2>
@@ -118,7 +118,7 @@ values in all tables.</p>
   <div class="shot"><img src="../outputs/04_route_length_category.png"><div class="cap">Fig 1: Route length is right-skewed; 57 Medium, 31 Long, 24 Short routes</div></div>
   <div class="shot"><img src="../outputs/05_hubs_after_cleaning.png"><div class="cap">Fig 2: Hubs after cleaning: Farmgate 32, Mirpur-1 29, Airport 29 routes</div></div>
   <div class="shot"><img src="../outputs/06_route_correlation.png"><div class="cap">Fig 3: Fare = length × 2.70 (r = 1.00); length vs stops only 0.21</div></div>
-  <div class="shot"><img src="../outputs/10_demand_gap.png"><div class="cap">Fig 4: App searches: 26 direct, 15 bus change, 7 not found</div></div>
+  <div class="shot"><img src="../outputs/10_demand_gap.png"><div class="cap">Fig 4: App searches: 26 direct, 22 needed a bus change</div></div>
 </div>
 <div class="shot"><img src="../outputs/07_overcharge.png" style="width:80%; margin:0 auto"><div class="cap">Fig 5: 10 of 19 trips overcharged (mean Tk 5.79); route A-160 is highest (Tk 15)</div></div>
 <p>Other EDA: ratings (cleanliness is lowest, 2.63/5), fare rating vs overcharge (r = −0.20), overcharge trend by date
@@ -156,14 +156,15 @@ with 4 preprocessing versions and evaluated them with the <b>silhouette score</b
 <ul>
   <li><b>Cleaned data in the app:</b> 376 places; Abdullahpur → Babu Bazar Bridge now finds 2 direct buses (before cleaning: none).</li>
   <li><b>Smart stop search:</b> English, Bangla or partial names ("mirpur 10", "farm", "মিরপুর-১২").</li>
-  <li><b>Bus-change suggestion:</b> if no direct bus, finds one change at a common stop (set intersection), cheapest first.</li>
+  <li><b>Bus-change suggestion:</b> if no direct bus, finds one change at a common stop (set intersection), and if needed two changes; the trip is written clearly ("A-458: Mirpur-10 → Shahbag, then A-309: Shahbag → Sadarghat") and drawn as a <b>journey line</b>.</li>
+  <li><b>Model in the app:</b> each route shows its K-Means group, and each stop shows how many buses pass it (hub count).</li>
   <li><b>Recommendation:</b> score = fare + stops + rating penalty (+10 for a change); best route marked ⭐.</li>
   <li><b>Search history</b> saved for every search; it feeds the demand-gap analysis.</li>
   <li><b>Admin analysis:</b> live statistics (mean, median, std, variance), correlation, trend (np.polyfit), demand gap and 5 matplotlib charts.</li>
-  <li><b>Export</b> to CSV/TXT/PNG, <b>SHA-256 password hash</b>, change password, 5 validation bugs fixed, <b>27 unit tests</b>.</li>
+  <li><b>Export</b> to CSV/TXT/PNG, <b>SHA-256 password hash</b>, change password, 5 validation bugs fixed, <b>33 unit tests</b>.</li>
 </ul>
 </div>
-<div class="shot"><img src="../screenshots/final_2_bus_change.png"><div class="cap">Fig 7: No direct bus Mirpur-10 → Sadarghat: change at Shahbag, Tk 38 (⭐)</div></div>
+<div class="shot"><img src="../screenshots/final_2_bus_change.png"><div class="cap">Fig 7: Mirpur-10 → Sadarghat: change at Shahbag, Tk 38 (⭐), with the journey line</div></div>
 </div>
 
 <h2>8. Findings and Interpretation</h2>
@@ -174,7 +175,7 @@ with 4 preprocessing versions and evaluated them with the <b>silhouette score</b
   <tr><td>Q3</td><td>Fare depends only on length (r = 1.00). Long routes do not have many more stops (r = 0.21); their stops are further apart (length vs gap r = 0.70).</td></tr>
   <tr><td>Q4</td><td>10 of 19 trips (53%) were overcharged, on average Tk 5.79, about 34% above the BRTA fare; highest on A-160. Cleanliness is the weakest rating (2.63/5).</td></tr>
   <tr><td>Q5</td><td>Three meaningful groups: regular cross-city (76), long outer-Dhaka (32) and a few dense city routes (4).</td></tr>
-  <tr><td>App</td><td>Sadarghat is one of the most searched stops, but only 1 BRTA route passes through it: Mirpur-10 → Sadarghat needs a change and Uttara → Sadarghat has no option. These pairs are candidates for a new direct route.</td></tr>
+  <tr><td>App</td><td>Sadarghat is one of the most searched stops, but only 1 BRTA route passes through it: Mirpur-10 → Sadarghat needs one change and Uttara → Sadarghat needs two. These pairs are candidates for a new direct route.</td></tr>
 </table>
 <p><b>Conclusion.</b> Dhaka's bus network is built around a few hubs, so most trips without a direct bus can be done with one
 change at a hub, which the app now suggests. Overcharging is common in the feedback, so showing the official fare before
@@ -186,7 +187,8 @@ direct buses that were hidden before. The demand-gap report gives BRTA and bus o
   <li>Feedback (19 rows) and search history (48 rows) are sample data; real conclusions need a passenger survey or real app use.</li>
   <li>The OCR data may still have errors that our 11 fixes did not catch; Bangla names were not unified.</li>
   <li>Clustering has no true labels, so it is judged only by the silhouette score and whether the groups make sense.</li>
-  <li>Only one bus change is suggested; the recommendation weights were chosen by us, not learned.</li>
+  <li>At most two bus changes are searched; the recommendation weights were chosen by us, not learned.</li>
+  <li>Some spelling variants remain (e.g. Sheorapara / Shewrapara, Paltan / Palton).</li>
   <li>Future: collect real feedback through the app, predict overcharge risk per route with supervised learning when enough data exists.</li>
 </ul>
 <p><b>Sources:</b> BRTA Dhaka Metro Area Bus Fare List (brta.gov.bd); github.com/imamhossain94/dhaka-metro-area-bus-fare-list;

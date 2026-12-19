@@ -12,6 +12,7 @@ import os
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CLEAN_STOPS = os.path.join(BASE, "dataset", "processed", "stops_clean.csv")
+CLUSTERS = os.path.join(BASE, "dataset", "processed", "route_clusters.csv")
 BUS_FILE = os.path.join(BASE, "data", "buses.json")
 FEEDBACK_FILE = os.path.join(BASE, "data", "feedback.json")
 HISTORY_FILE = os.path.join(BASE, "data", "history.json")
@@ -48,6 +49,14 @@ def main():
             if stop["name"] != row["stop_name_en"]:
                 renamed[stop["name"]] = row["stop_name_en"]
                 stop["name"] = row["stop_name_en"]
+    # 2b) Checkpoint 3-er K-Means group protita route-e boshai
+    groups = {}
+    if os.path.exists(CLUSTERS):
+        with open(CLUSTERS, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                groups[row["route_code"]] = row["cluster_key"]
+    for route in routes:
+        route["cluster"] = groups.get(route["code"], "")
     write_json(BUS_FILE, routes)
 
     # 3) feedback ar history-te-o purono naam thakle bodlai
@@ -69,6 +78,7 @@ def main():
     for old in sorted(renamed):
         print("  ", old, "->", renamed[old])
     print("Unique stops in app now:", len(names))
+    print("Routes with a group (cluster):", len(groups))
 
 
 if __name__ == "__main__":

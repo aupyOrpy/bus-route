@@ -106,6 +106,51 @@ class TestRouteSearch(BaseTest):
         self.assertEqual(self.a.recommend_score(transfer), 40.0)   # + 10 bus change
 
 
+class TestExtraFeatures(BaseTest):
+    def test_two_bus_changes(self):
+        # Uttara -> Sadarghat: direct-o nai, ekbar bodle-o nai, duibar bodle ache
+        self.assertEqual(self.m.search_route("Uttara", "Sadarghat"), [])
+        self.assertEqual(self.m.search_transfer("Uttara", "Sadarghat"), [])
+        res = self.m.search_two_transfers("Uttara", "Sadarghat")
+        self.assertTrue(0 < len(res) <= 10)
+        self.assertEqual(len(res[0]["legs"]), 3)
+        self.assertEqual(res[0]["legs"][0][1], "Uttara")
+        self.assertEqual(res[0]["legs"][-1][2], "Sadarghat")
+        fares = [r["fare"] for r in res]
+        self.assertEqual(fares, sorted(fares))
+
+    def test_leg_text(self):
+        res = self.m.search_transfer("Mirpur-10", "Sadarghat")[0]
+        self.assertIn("Mirpur-10 → " + res["change_at"], res["route_name"])
+        self.assertIn(res["change_at"] + " → Sadarghat", res["route_name"])
+
+    def test_journey_stops(self):
+        direct = self.m.search_route("Mirpur-10", "Farmgate")[0]
+        journey = self.m.journey_stops(direct)
+        self.assertEqual(journey[0], ("Mirpur-10", "start"))
+        self.assertEqual(journey[-1], ("Farmgate", "end"))
+        transfer = self.m.search_transfer("Mirpur-10", "Sadarghat")[0]
+        kinds = [k for name, k in self.m.journey_stops(transfer)]
+        self.assertEqual(kinds.count("change"), 1)
+
+    def test_stops_between_reverse(self):
+        route = list(self.m.routes.values())[0]
+        names = route.stop_names()
+        self.assertEqual(route.stops_between(names[2], names[0]), [names[2], names[1], names[0]])
+
+    def test_hub_count_and_groups(self):
+        self.assertEqual(self.m.stop_route_count["Farmgate"], 32)
+        groups = [r.cluster for r in self.m.routes.values()]
+        self.assertEqual(groups.count(""), 0)                  # shob route-er group ache
+        self.assertEqual(groups.count("dense"), 4)
+
+    def test_update_keeps_group(self):
+        route = list(self.m.routes.values())[0]
+        old = route.cluster
+        self.m.update_route(route.code, route.route_name, route.operator, route.bus_type, route.stops)
+        self.assertEqual(self.m.routes[route.code].cluster, old)
+
+
 class TestRouteCRUD(BaseTest):
     def stops(self, *pairs):
         return [{"name": n, "name_bn": "", "km": k} for n, k in pairs]

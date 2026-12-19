@@ -124,8 +124,8 @@
     "to": "Sadarghat",
     "date": "2026-11-24",
     "time": "20:06",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   },
   {
     "from": "Abdullahpur",
@@ -196,8 +196,8 @@
     "to": "Sadarghat",
     "date": "2026-12-01",
     "time": "09:16",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   },
   {
     "from": "Abdullahpur",
@@ -268,8 +268,8 @@
     "to": "Sadarghat",
     "date": "2026-12-07",
     "time": "17:46",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   },
   {
     "from": "Mirpur-10",
@@ -300,8 +300,8 @@
     "to": "Sadarghat",
     "date": "2026-12-10",
     "time": "15:48",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   },
   {
     "from": "Mirpur-10",
@@ -332,8 +332,8 @@
     "to": "Sadarghat",
     "date": "2026-12-13",
     "time": "16:20",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   },
   {
     "from": "Mirpur-10",
@@ -348,8 +348,8 @@
     "to": "Sadarghat",
     "date": "2026-12-14",
     "time": "10:03",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   },
   {
     "from": "Rampura",
@@ -380,7 +380,7 @@
     "to": "Sadarghat",
     "date": "2026-12-17",
     "time": "11:33",
-    "results": 0,
-    "kind": "none"
+    "results": 10,
+    "kind": "transfer"
   }
 ]

@@ -10,13 +10,15 @@ RATING_RANGE = (1, 5)                            # tuple (min, max)
 class BusRoute:
     """Ekta bus route: code, naam, operator, type ar stop list."""
 
-    def __init__(self, code, route_name, operator="", bus_type="Local", stops=None):
+    def __init__(self, code, route_name, operator="", bus_type="Local", stops=None, cluster=""):
         self.code = code
         self.route_name = route_name
         self.operator = operator
         self.bus_type = bus_type
         # stops = list of dict: {"name": .., "name_bn": .., "km": ..}
         self.stops = stops if stops is not None else []
+        # Checkpoint 3-er K-Means group: "regular" / "long" / "dense" (na thakle "")
+        self.cluster = cluster
 
     def stop_names(self):
         return [s["name"] for s in self.stops]
@@ -29,6 +31,17 @@ class BusRoute:
             if s["name"] == name:
                 return float(s["km"])
         return None
+
+    def stops_between(self, frm, to):
+        """frm theke to porjonto stop-er naam, jei dike bus jabe shei kromey."""
+        names = self.stop_names()
+        i = names.index(frm)
+        j = names.index(to)
+        if i <= j:
+            return names[i:j + 1]
+        part = names[j:i + 1]
+        part.reverse()           # ulta dike gele list ulte dei
+        return part
 
     def count_stops(self, frm, to):
         names = self.stop_names()
@@ -50,12 +63,13 @@ class BusRoute:
             "operator": self.operator,
             "bus_type": self.bus_type,
             "stops": self.stops,
+            "cluster": self.cluster,
         }
 
     @staticmethod
     def from_dict(d):
         return BusRoute(d["code"], d["route_name"], d.get("operator", ""),
-                        d.get("bus_type", "Local"), d.get("stops", []))
+                        d.get("bus_type", "Local"), d.get("stops", []), d.get("cluster", ""))
 
 
 class Feedback:

@@ -199,7 +199,7 @@ class App:
 
     # ================= PASSENGER =================
     def open_passenger(self):
-        win = self.new_window("passenger", t("passenger"), "1000x680", self.open_passenger)
+        win = self.new_window("passenger", t("passenger"), "1100x800", self.open_passenger)
         header(win, t("passenger"), t("passenger_subtitle"), self.change_language)
         tabs = ttk.Notebook(win)
         tabs.pack(fill="both", expand=True)
@@ -254,12 +254,72 @@ class App:
                            style="Muted.TLabel")
         status.grid(row=3, column=0, columnspan=3, sticky="w", pady=(10, 0))
 
+        # Final: jatrar chobi, stop gula ekta line-e (table-er niche)
+        line_card = ttk.Frame(tab, style="Card.TFrame", padding=10)
+        line_card.pack(side="bottom", fill="x", padx=15, pady=(8, 15))
+        line_title = ttk.Label(line_card, text=t("journey_hint"), style="Muted.TLabel")
+        line_title.pack(anchor="w")
+        canvas = tk.Canvas(line_card, height=130, bg=CARD, highlightthickness=0)
+        canvas.pack(fill="x")
+
         area = ttk.Frame(tab)
-        area.pack(fill="both", expand=True, padx=15, pady=(0, 15))
+        area.pack(fill="both", expand=True, padx=15)
         table = make_table(area, (t("col_code"), t("col_route"), t("col_change_at"),
                                  t("col_stops"), t("col_km"), t("col_fare")),
-                           (130, 420, 130, 60, 60, 80))
+                           (150, 470, 140, 60, 60, 70), height=8)
         results = []   # search result list (sort-er jonno rakha)
+
+        def draw_journey(result):
+            """Ekta result-er stop gula line-e ake. Shuru/shesh sobuj, bus change holud."""
+            canvas.delete("all")
+            stops_list = self.manager.journey_stops(result)
+            if len(stops_list) == 0:
+                return
+            line_title.config(text=t("journey_title", code=result["code"],
+                                     n=result["stops"], fare=result["fare"]))
+            width = canvas.winfo_width()
+            if width < 300:            # window ekhono akano na hole
+                width = 1000
+            left = 50
+            right = width - 50
+            y = 55
+            canvas.create_line(left, y, right, y, width=3, fill="#CBD5E1")
+            gap = (right - left) / max(len(stops_list) - 1, 1)
+            for i, (name, kind) in enumerate(stops_list):
+                x = left + i * gap
+                if kind == "start" or kind == "end":
+                    color, size = PRIMARY, 9
+                elif kind == "change":
+                    color, size = ACCENT, 9
+                else:
+                    color, size = "#94A3B8", 6
+                canvas.create_oval(x - size, y - size, x + size, y + size,
+                                   fill=color, outline="white", width=2)
+                # naam ekbar upore, ekbar niche: jate lekha ek-ta arekta-r upor na pore
+                if i % 2 == 0:
+                    text_y = y - 22
+                else:
+                    text_y = y + 22
+                weight = "normal"
+                if kind != "stop":
+                    weight = "bold"
+                canvas.create_text(x, text_y, text=name, font=(FONT, 9, weight), fill=TEXT)
+            # legend (rong-er mane)
+            legend = ((PRIMARY, t("legend_start")), (ACCENT, t("legend_change")),
+                      ("#94A3B8", t("legend_stop")))
+            lx = left
+            for color, label in legend:
+                canvas.create_oval(lx, 108, lx + 10, 118, fill=color, outline=color)
+                canvas.create_text(lx + 16, 113, text=label, anchor="w",
+                                   font=(FONT, 9), fill=MUTED)
+                lx = lx + 130
+
+        def row_selected(event=None):
+            selected = table.selection()
+            if len(selected) > 0:
+                draw_journey(results[table.index(selected[0])])
+
+        table.bind("<<TreeviewSelect>>", row_selected)
 
         def show(rows):
             clear_table(table)
@@ -291,6 +351,10 @@ class App:
                 if len(found) == 0:
                     found = self.manager.search_transfer(frm, to, student.get())
                     kind = "transfer"
+                # ekbar bodle-o na gele duibar bus change (Final)
+                if len(found) == 0:
+                    found = self.manager.search_two_transfers(frm, to, student.get())
+                    kind = "transfer2"
                 if len(found) == 0:
                     kind = "none"
             except ValueError as e:
@@ -310,6 +374,8 @@ class App:
             results.extend(found)
             show(results)
 
+            canvas.delete("all")
+            line_title.config(text=t("journey_hint"))
             if kind == "none":
                 status.config(text=t("no_bus"))
             else:
@@ -319,13 +385,20 @@ class App:
                         best = r
                 if kind == "direct":
                     text = t("found_buses", n=len(found), fare=found[0]["fare"])
-                else:
+                elif kind == "transfer":
                     text = t("transfer_found", n=len(found), fare=found[0]["fare"])
+                else:
+                    text = t("transfer2_found", n=len(found), fare=found[0]["fare"])
                 status.config(text=text + "\n" + t("recommended_status", code=best["code"]))
+                tab.update_idletasks()
+                draw_journey(best)          # recommended route-er chobi
 
             # search history-te save (kichu na paoa search-o)
             try:
-                self.manager.save_history_entry(frm, to, len(found), kind)
+                saved_kind = kind
+                if kind == "transfer2":
+                    saved_kind = "transfer"     # history-te duibar bodol-o "bus change"
+                self.manager.save_history_entry(frm, to, len(found), saved_kind)
             except OSError as e:
                 messagebox.showerror(t("error"), t("err_save", e=e), parent=tab)
 
@@ -412,11 +485,14 @@ class App:
         rating = ttk.Label(form, text="", style="Card.TLabel", font=(FONT, 12, "bold"),
                            foreground=PRIMARY)
         rating.pack(anchor="w", pady=(4, 0))
+        group = ttk.Label(form, text="", style="Card.TLabel", font=(FONT, 12))
+        group.pack(anchor="w", pady=(4, 0))
 
         area = ttk.Frame(tab)
         area.pack(fill="both", expand=True, padx=15, pady=(0, 15))
-        table = make_table(area, (t("col_no"), t("col_stop"), t("col_bangla"), t("col_km")),
-                           (50, 300, 300, 100))
+        table = make_table(area, (t("col_no"), t("col_stop"), t("col_bangla"), t("col_km"),
+                                  t("col_buses_here")),
+                           (50, 280, 280, 90, 110))
 
         def show_stops(event=None):
             code = route_box.get().split(" | ")[0]
@@ -426,8 +502,11 @@ class App:
                 return
             clear_table(table)
             for i, s in enumerate(route.stops, 1):
+                # koyta bus ei stop diye jay (hub hole beshi)
+                buses = self.manager.stop_route_count.get(s["name"], 0)
                 table.insert("", "end", tags=("odd" if i % 2 == 0 else "",),
-                             values=(i, s["name"], s.get("name_bn", ""), s["km"]))
+                             values=(i, s["name"], s.get("name_bn", ""), s["km"], buses))
+            group.config(text=t("route_group", group=t("cluster_" + (route.cluster or "none"))))
             info.config(text=t("route_info", operator=route.operator or "-",
                                 type=route.bus_type, n=len(route.stops)))
             avg = self.analyzer.route_avg_rating(code)
@@ -650,14 +729,15 @@ class App:
         area = ttk.Frame(tab)
         area.pack(fill="both", expand=True, padx=15, pady=15)
         table = make_table(area, (t("col_code"), t("col_route_name"), t("col_operator"),
-                                 t("col_type"), t("col_stops")),
-                           (80, 480, 160, 80, 70), height=20)
+                                 t("col_type"), t("col_stops"), t("col_group")),
+                           (80, 420, 140, 80, 60, 220), height=20)
 
         def refresh():
             clear_table(table)
             for i, r in enumerate(self.manager.routes.values()):
                 table.insert("", "end", tags=("odd" if i % 2 else "",),
-                             values=(r.code, r.route_name, r.operator or "-", r.bus_type, len(r.stops)))
+                             values=(r.code, r.route_name, r.operator or "-", r.bus_type, len(r.stops),
+                                     t("cluster_" + (r.cluster or "none"))))
         refresh()
         return refresh
 

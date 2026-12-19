@@ -160,6 +160,22 @@ STRINGS = {
         "err_select_history": "Please select a search from the table first",
         "history_cleared": "History cleared",
 
+        # ----- Extra features (Final) -----
+        "then": "then",
+        "transfer2_found": "🔁🔁 No direct bus or single change. Options with 2 bus changes ({n}). Cheapest: Tk {fare}",
+        "col_buses_here": "Buses here",
+        "col_group": "Group",
+        "route_group": "Route group (K-Means): {group}",
+        "cluster_regular": "Regular cross-city route",
+        "cluster_long": "Long outer-Dhaka route",
+        "cluster_dense": "Dense city route (many stops)",
+        "cluster_none": "Not grouped (new route)",
+        "journey_title": "Journey: {code}   ·   {n} stops   ·   Tk {fare}",
+        "journey_hint": "Click a result to see its stops on the line",
+        "legend_start": "Start / end",
+        "legend_change": "Bus change",
+        "legend_stop": "Stop",
+
         # ----- Advanced Analysis (Final Part 2) -----
         "corr_none": "not enough data",
         "corr_strong_neg": "strong negative relation",
@@ -390,6 +406,22 @@ STRINGS = {
         "confirm_clear_history": "সব খোঁজের ইতিহাস মুছবেন?",
         "err_select_history": "আগে টেবিল থেকে একটি খোঁজ বেছে নিন",
         "history_cleared": "ইতিহাস মুছে ফেলা হয়েছে",
+
+        # ----- Extra features (Final) -----
+        "then": "তারপর",
+        "transfer2_found": "🔁🔁 সরাসরি বা একবার বদলে বাস নেই। দুইবার বাস বদলের উপায় ({n}টি)। সবচেয়ে কম: {fare} টাকা",
+        "col_buses_here": "এখানে বাস",
+        "col_group": "ধরন",
+        "route_group": "রুটের ধরন (K-Means): {group}",
+        "cluster_regular": "সাধারণ শহরের রুট",
+        "cluster_long": "ঢাকার বাইরের লম্বা রুট",
+        "cluster_dense": "ঘন স্টপের শহুরে রুট",
+        "cluster_none": "ধরন নেই (নতুন রুট)",
+        "journey_title": "যাত্রা: {code}   ·   {n}টি স্টপ   ·   {fare} টাকা",
+        "journey_hint": "কোনো ফলাফলে ক্লিক করলে তার স্টপগুলো লাইনে দেখাবে",
+        "legend_start": "শুরু / শেষ",
+        "legend_change": "বাস বদল",
+        "legend_stop": "স্টপ",
 
         # ----- Advanced Analysis (Final Part 2) -----
         "corr_none": "যথেষ্ট ডেটা নেই",

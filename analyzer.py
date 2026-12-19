@@ -38,7 +38,7 @@ class Analyzer:
     def recommend_score(self, result):
         """Search result-er score. Score jot kom, route toto bhalo."""
         # transfer hole duita route-er code, direct hole ekta
-        if result.get("type") == "transfer":
+        if result.get("type") in ("transfer", "transfer2"):
             codes = result["codes"]
         else:
             codes = (result["code"],)
@@ -57,6 +57,8 @@ class Analyzer:
         score = result["fare"] + result["stops"] * 1 + rating_penalty
         if result.get("type") == "transfer":
             score = score + 10                            # bus change korar jhamela
+        elif result.get("type") == "transfer2":
+            score = score + 20                            # duibar bus change
         return round(float(score), 2)
 
     def overcharge_list(self):
